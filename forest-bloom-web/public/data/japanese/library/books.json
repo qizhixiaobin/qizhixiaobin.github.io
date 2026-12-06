@@ -45,6 +45,23 @@
         4,
         5
       ]
+    },
+    {
+      "id": "gojuon",
+      "name": "五十音",
+      "subtitle": "平假名 · 片假名 · 罗马音",
+      "cover": null,
+      "coverTitle": "五十音",
+      "coverSubtitle": "ひらがな · カタカナ",
+      "coverColor": "#e8e3f2",
+      "data": "books/gojuon.json",
+      "levels": [
+        1
+      ],
+      "levelCaption": "学习范围",
+      "levelLabels": {
+        "1": "五十音基础"
+      }
     }
   ]
 }

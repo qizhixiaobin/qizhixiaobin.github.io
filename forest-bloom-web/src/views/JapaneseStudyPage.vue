@@ -5,9 +5,10 @@ import JapaneseRubyText from '../components/JapaneseRubyText.vue'
 import { profile } from '../data/profile'
 
 type BookId = string
-type BookOption = { id: BookId; name: string; subtitle: string; cover?: string; coverTitle?: string; coverSubtitle?: string; coverColor?: string; data: string; levels: number[] }
+type BookOption = { id: BookId; name: string; subtitle: string; cover?: string; coverTitle?: string; coverSubtitle?: string; coverColor?: string; data: string; levels: number[]; levelLabels?: Record<string, string>; levelCaption?: string }
 type RecordKind = 'vocabulary' | 'grammar'
 type StudyExample = { text?: string; ja?: string; zh?: string; tag?: string }
+type StudyTable = { title: string; headers: string[]; rows: string[][] }
 type StudyRecord = {
   id: string
   sourceId: string
@@ -27,6 +28,8 @@ type StudyRecord = {
   connections?: string[]
   explanations?: string[]
   notes?: string[]
+  tables?: StudyTable[]
+  studyEligible?: boolean
   search: { meaningZh: string[]; kana: string[]; written: string[] }
 }
 
@@ -277,6 +280,8 @@ function isSpeechActive(key: string) {
 
 function selectBook(book: BookId) {
   selectedBook.value = book
+  const option = bookOptions.value.find(item => item.id === book)
+  if (option && !option.levels.includes(selectedLevel.value)) selectedLevel.value = option.levels[0] ?? 1
   bookSelectionExpanded.value = false
 }
 
@@ -728,7 +733,7 @@ function startStudy(
   book: BookId = selectedBook.value,
   level = selectedLevel.value,
 ) {
-  const sourceRecords = candidates ?? filteredRecords.value
+  const sourceRecords = (candidates ?? filteredRecords.value).filter(record => record.studyEligible !== false)
   studyCandidates.value = [...sourceRecords]
   studyBook.value = book
   studyLevel.value = level
@@ -777,18 +782,22 @@ function restartStudy() {
 }
 
 function selectStudyBook(book: BookId) {
+  const option = bookOptions.value.find(item => item.id === book)
+  const level = option?.levels.includes(studyLevel.value) ? studyLevel.value : option?.levels[0]
+  if (!option || level === undefined) return
   if (book === studyBook.value) {
+    if (level !== studyLevel.value) void loadStudyDeck(book, level)
     studyBookSelectionExpanded.value = false
     return
   }
-  void loadStudyDeck(book, studyLevel.value).then(loaded => {
+  void loadStudyDeck(book, level).then(loaded => {
     if (loaded) studyBookSelectionExpanded.value = false
   })
 }
 
 function onStudyLevelChange(event: Event) {
   const level = Number((event.currentTarget as HTMLSelectElement).value)
-  if (levelOptions.value.includes(level) && level !== studyLevel.value) {
+  if (selectedStudyBookOption.value.levels.includes(level) && level !== studyLevel.value) {
     void loadStudyDeck(studyBook.value, level)
   }
 }
@@ -979,9 +988,9 @@ function exportBackup() {
           <button type="button" @click="bookSelectionExpanded = true">更换教材</button>
         </div>
         <div class="control-row">
-          <label>JLPT 等级
+          <label>{{ selectedBookOption.levelCaption || 'JLPT 等级' }}
             <select v-model.number="selectedLevel" aria-label="选择 JLPT 等级">
-              <option v-for="level in levelOptions" :key="level" :value="level">N{{ level }}</option>
+              <option v-for="level in levelOptions" :key="level" :value="level">{{ selectedBookOption.levelLabels?.[String(level)] || `N${level}` }}</option>
             </select>
           </label>
           <label>搜索范围
@@ -1066,9 +1075,9 @@ function exportBackup() {
               <button type="button" :disabled="studyBookLoading" @click="studyBookSelectionExpanded = true">更换教材</button>
             </div>
           </div>
-          <label class="study-book-picker study-level-picker">JLPT 等级
+          <label class="study-book-picker study-level-picker">{{ selectedStudyBookOption.levelCaption || 'JLPT 等级' }}
             <select :value="studyLevel" :disabled="studyBookLoading" aria-label="选择背词 JLPT 等级" @change="onStudyLevelChange">
-              <option v-for="level in levelOptions" :key="level" :value="level">N{{ level }}</option>
+              <option v-for="level in selectedStudyBookOption.levels" :key="level" :value="level">{{ selectedStudyBookOption.levelLabels?.[String(level)] || `N${level}` }}</option>
             </select>
           </label>
           <div class="study-search" role="search">
@@ -1254,6 +1263,10 @@ function exportBackup() {
                 <p v-if="!meaningHidden" class="detail-meaning">{{ record.meaningZh }}</p>
                 <p v-else class="hidden-meaning">释义已隐藏，试着先回想一下。</p>
               </section>
+              <section v-for="(table, tableIndex) in record.tables ?? []" :key="tableIndex" class="detail-section">
+                <h3>{{ table.title }}</h3>
+                <div class="study-data-table-wrap"><table class="study-data-table"><thead><tr><th v-for="(header, index) in table.headers" :key="index">{{ header }}</th></tr></thead><tbody><tr v-for="(row, rowIndex) in table.rows" :key="rowIndex"><td v-for="(cell, cellIndex) in row" :key="cellIndex" lang="ja">{{ cell }}</td></tr></tbody></table></div>
+              </section>
               <section v-if="record.connections?.length" class="detail-section">
                 <h3>接续方式</h3>
                 <ul class="connection-list"><li v-for="connection in record.connections" :key="connection">{{ connection }}</li></ul>
@@ -1313,6 +1326,10 @@ function exportBackup() {
             <p v-if="!meaningHidden" class="detail-meaning">{{ selectedRecord.meaningZh }}</p>
             <p v-else class="hidden-meaning">释义已隐藏，试着先回想一下。</p>
           </section>
+          <section v-for="(table, tableIndex) in selectedRecord.tables ?? []" :key="tableIndex" class="detail-section">
+            <h3>{{ table.title }}</h3>
+            <div class="study-data-table-wrap"><table class="study-data-table"><thead><tr><th v-for="(header, index) in table.headers" :key="index">{{ header }}</th></tr></thead><tbody><tr v-for="(row, rowIndex) in table.rows" :key="rowIndex"><td v-for="(cell, cellIndex) in row" :key="cellIndex" lang="ja">{{ cell }}</td></tr></tbody></table></div>
+          </section>
           <section v-if="selectedRecord.connections?.length" class="detail-section">
             <h3>接续方式</h3>
             <ul class="connection-list"><li v-for="connection in selectedRecord.connections" :key="connection">{{ connection }}</li></ul>
@@ -1369,7 +1386,7 @@ function exportBackup() {
 .speech-row { display: flex; align-items: center; justify-content: center; gap: 10px; }.speech-control { flex: none; display: inline-flex; align-items: center; gap: 7px; }.speech-button { position: relative; z-index: 0; width: 38px; height: 38px; padding: 0; display: inline-grid; place-items: center; border: 1px solid #d9e5e2; border-radius: 50%; color: #52798a; background: linear-gradient(145deg,#fff,#f2f7f5); box-shadow: 0 2px 6px rgba(38,59,71,.08),inset 0 1px 0 #fff; cursor: pointer; transition: transform .18s ease,border-color .18s ease,color .18s ease,background .18s ease,box-shadow .18s ease; }.speech-button:hover { transform: translateY(-1px); border-color: #a8c3c4; color: #3d7180; background: #f1f8f6; box-shadow: 0 4px 10px rgba(38,59,71,.12); }.speech-button:active { transform: scale(.94); }.speech-button:focus-visible { outline: 3px solid rgba(106,144,166,.4); outline-offset: 3px; }.speech-button svg { width: 19px; height: 19px; overflow: visible; }.speaker-body { fill: currentColor; }.speaker-wave { fill: none; stroke: currentColor; stroke-width: 1.7; stroke-linecap: round; transition: opacity .16s ease; }.speaker-stop { display: none; fill: currentColor; }.speech-button.active { border-color: #a7c7bc; color: #3d786b; background: linear-gradient(145deg,#eff8f3,#dcefe5); box-shadow: 0 0 0 3px rgba(105,157,137,.12),0 3px 8px rgba(38,59,71,.08); }.speech-button.active::after { position: absolute; z-index: -1; inset: -4px; border: 1px solid rgba(105,157,137,.42); border-radius: 50%; content: ''; animation: speech-ring 1.5s ease-out infinite; }.speech-button.active .speaker-wave { display: none; }.speech-button.active .speaker-stop { display: block; }.speech-row .memorize-term,.speech-row .kana-answer { margin: 10px 0 0; }.speech-playing { display: inline-flex; align-items: center; gap: 5px; color: #4b7869; font-size: 10px; white-space: nowrap; }.speech-playing i { width: 7px; height: 7px; border-radius: 50%; background: #6aab91; box-shadow: 0 0 0 3px rgba(106,171,145,.14); animation: speech-pulse .8s ease-in-out infinite alternate; }@keyframes speech-pulse { to { opacity: .35; transform: scale(.7); } }@keyframes speech-ring { to { transform: scale(1.16); opacity: 0; } }
 .example-japanese-row { display: flex; align-items: flex-start; gap: 10px; }.example-japanese-row > p { flex: 1; min-width: 0; }.example-japanese-row .speech-button { width: 34px; height: 34px; margin-top: 1px; }
 .browse-panel,.results-panel,.detail-panel { border: 1px solid rgba(38,59,71,.1); border-radius: 18px; background: #fffdfb; box-shadow: 0 10px 32px rgba(38,59,71,.035); }.browse-panel { padding: 20px; }.control-row { display: grid; grid-template-columns: repeat(4,minmax(0,1fr)); gap: 12px; }.control-row label,.pos-filter { display: grid; gap: 6px; color: #68787d; font-size: 11px; }.control-row select,.pos-filter select { min-width: 0; width: 100%; padding: 10px 11px; border: 1px solid #dce3e2; border-radius: 9px; color: #354d58; background: white; font: inherit; }
-.book-picker { margin-bottom: 18px; padding-bottom: 18px; border-bottom: 1px solid #e8eeea; }.book-picker-heading { display: flex; align-items: flex-end; justify-content: space-between; gap: 12px; margin-bottom: 13px; }.book-picker-heading .eyebrow { margin-bottom: 5px; }.book-picker-heading h2 { margin: 0; color: #304a56; font: 600 19px 'Noto Serif SC',serif; }.book-picker-heading>span { color: #899593; font-size: 11px; }.book-card-grid { display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); gap: 12px; max-width: 610px; }.book-card { position: relative; min-width: 0; padding: 9px; display: flex; flex-direction: column; align-items: center; gap: 8px; border: 1px solid #e2e8e4; border-radius: 13px; color: #354d58; background: #fff; text-align: left; cursor: pointer; transition: border-color .18s ease,background .18s ease,box-shadow .18s ease,transform .18s ease; }.book-card:hover { border-color: #9cb8c0; background: #f8fbf9; transform: translateY(-2px); }.book-card.selected { border-color: #6a90a6; background: #f0f6f4; box-shadow: 0 0 0 2px #6a90a622; }.book-card>img,.greenbook-cover { width: min(100%,126px); aspect-ratio: 2 / 3; border-radius: 5px; object-fit: cover; box-shadow: 0 4px 10px #263b4720; }.greenbook-cover { display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 12px; padding: 9px; background: linear-gradient(145deg,#71917a,#dce5c8 48%,#718c67); color: #fffdf4; text-align: center; }.greenbook-cover b { font: 700 20px 'Noto Serif SC',serif; writing-mode: vertical-rl; letter-spacing: .12em; }.greenbook-cover small { font-size: 8px; }.book-card-caption { width: min(100%,126px); display: flex; flex-direction: column; gap: 3px; }.book-card-caption strong { font: 600 13px 'Noto Serif SC',serif; }.book-card-caption small { color: #879391; font-size: 10px; }.book-selected-mark { position: absolute; top: 14px; right: 14px; width: 22px; height: 22px; display: grid; place-items: center; border: 2px solid #fff; border-radius: 50%; color: #fff; background: #527d72; box-shadow: 0 2px 6px #263b4733; font-size: 13px; }.selected-book-bar { min-height: 54px; margin-bottom: 15px; padding: 7px 10px; display: flex; align-items: center; gap: 10px; border: 1px solid #e5ebe7; border-radius: 11px; background: #f7f9f6; }.selected-book-bar>img { width: 27px; height: 38px; border-radius: 3px; object-fit: cover; box-shadow: 0 2px 5px #263b471a; }.selected-greenbook-mark { width: 27px; height: 38px; display: grid; place-items: center; border-radius: 3px; color: #fff; background: #78927a; font: 600 14px 'Noto Serif SC',serif; writing-mode: vertical-rl; }.selected-book-bar>span:not(.selected-greenbook-mark) { display: flex; flex-direction: column; gap: 2px; }.selected-book-bar small { color: #879391; font-size: 9px; }.selected-book-bar strong { color: #354d58; font: 600 12px 'Noto Serif SC',serif; }.selected-book-bar button { margin-left: auto; padding: 7px 11px; border: 1px solid #d7e3df; border-radius: 999px; color: #527589; background: #fff; font-size: 11px; cursor: pointer; }.selected-book-bar button:hover { border-color: #9cb8c0; background: #edf4f2; }.book-card:focus-visible,.selected-book-bar button:focus-visible { outline: 2px solid #527d72; outline-offset: 3px; }
+.book-picker { margin-bottom: 18px; padding-bottom: 18px; border-bottom: 1px solid #e8eeea; }.book-picker-heading { display: flex; align-items: flex-end; justify-content: space-between; gap: 12px; margin-bottom: 13px; }.book-picker-heading .eyebrow { margin-bottom: 5px; }.book-picker-heading h2 { margin: 0; color: #304a56; font: 600 19px 'Noto Serif SC',serif; }.book-picker-heading>span { color: #899593; font-size: 11px; }.book-card-grid { display: grid; grid-template-columns: repeat(4,minmax(0,1fr)); gap: 12px; max-width: 900px; }.book-card { position: relative; min-width: 0; padding: 9px; display: flex; flex-direction: column; align-items: center; gap: 8px; border: 1px solid #e2e8e4; border-radius: 13px; color: #354d58; background: #fff; text-align: left; cursor: pointer; transition: border-color .18s ease,background .18s ease,box-shadow .18s ease,transform .18s ease; }.book-card:hover { border-color: #9cb8c0; background: #f8fbf9; transform: translateY(-2px); }.book-card.selected { border-color: #6a90a6; background: #f0f6f4; box-shadow: 0 0 0 2px #6a90a622; }.book-card>img,.greenbook-cover { width: min(100%,126px); aspect-ratio: 2 / 3; border-radius: 5px; object-fit: cover; box-shadow: 0 4px 10px #263b4720; }.greenbook-cover { display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 12px; padding: 9px; background: linear-gradient(145deg,#71917a,#dce5c8 48%,#718c67); color: #fffdf4; text-align: center; }.greenbook-cover b { font: 700 20px 'Noto Serif SC',serif; writing-mode: vertical-rl; letter-spacing: .12em; }.greenbook-cover small { font-size: 8px; }.book-card-caption { width: min(100%,126px); display: flex; flex-direction: column; gap: 3px; }.book-card-caption strong { font: 600 13px 'Noto Serif SC',serif; }.book-card-caption small { color: #879391; font-size: 10px; }.book-selected-mark { position: absolute; top: 14px; right: 14px; width: 22px; height: 22px; display: grid; place-items: center; border: 2px solid #fff; border-radius: 50%; color: #fff; background: #527d72; box-shadow: 0 2px 6px #263b4733; font-size: 13px; }.selected-book-bar { min-height: 54px; margin-bottom: 15px; padding: 7px 10px; display: flex; align-items: center; gap: 10px; border: 1px solid #e5ebe7; border-radius: 11px; background: #f7f9f6; }.selected-book-bar>img { width: 27px; height: 38px; border-radius: 3px; object-fit: cover; box-shadow: 0 2px 5px #263b471a; }.selected-greenbook-mark { width: 27px; height: 38px; display: grid; place-items: center; border-radius: 3px; color: #fff; background: #78927a; font: 600 14px 'Noto Serif SC',serif; writing-mode: vertical-rl; }.selected-book-bar>span:not(.selected-greenbook-mark) { display: flex; flex-direction: column; gap: 2px; }.selected-book-bar small { color: #879391; font-size: 9px; }.selected-book-bar strong { color: #354d58; font: 600 12px 'Noto Serif SC',serif; }.selected-book-bar button { margin-left: auto; padding: 7px 11px; border: 1px solid #d7e3df; border-radius: 999px; color: #527589; background: #fff; font-size: 11px; cursor: pointer; }.selected-book-bar button:hover { border-color: #9cb8c0; background: #edf4f2; }.book-card:focus-visible,.selected-book-bar button:focus-visible { outline: 2px solid #527d72; outline-offset: 3px; }
 .search-box { min-height: 48px; margin-top: 15px; padding: 0 14px; display: flex; align-items: center; gap: 10px; border: 1px solid #dce3e2; border-radius: 11px; background: white; }.search-box > span { color: #6a90a6; font-size: 24px; }.search-box input { flex: 1; min-width: 0; border: 0; outline: 0; color: #304a56; background: transparent; font: inherit; font-size: 13px; }.search-box input::placeholder { color: #9aa5a4; }.clear-search,.export-button { padding: 6px 10px; border: 0; border-radius: 7px; color: #648291; background: #edf4f3; font-size: 11px; }
 .clear-study-progress,.clear-record-progress { padding: 6px 10px; border: 1px solid #ead4cf; border-radius: 7px; color: #9c6259; background: #fff7f4; font-size: 11px; }.clear-study-progress:hover:not(:disabled),.clear-record-progress:hover { background: #ffede8; }.clear-study-progress:disabled { opacity: .5; cursor: not-allowed; }.clear-record-progress { white-space: nowrap; }
 .book-picker-actions { display: flex; align-items: center; gap: 10px; }.book-picker-actions > span { color: #82908f; font-size: 11px; }.book-picker-actions .clear-study-progress { white-space: nowrap; }
@@ -1444,7 +1461,10 @@ function exportBackup() {
   .study-progress-legend { justify-content: flex-start; }
 }
 .book-cover-placeholder{width:min(100%,126px);aspect-ratio:2/3;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:10px;padding:10px;border-radius:5px;color:#405861;background:var(--cover-color,#e7eee8);text-align:center;box-shadow:0 4px 10px #263b4720}.book-cover-placeholder b{font:700 20px 'Noto Serif SC',serif;writing-mode:vertical-rl;letter-spacing:.12em}.book-cover-placeholder small{font-size:8px}.selected-book-cover-placeholder{width:27px;height:38px;display:grid;place-items:center;overflow:hidden;border-radius:3px;color:#405861;background:var(--cover-color,#e7eee8);font:600 11px 'Noto Serif SC',serif;writing-mode:vertical-rl}
+.study-data-table-wrap{width:100%;overflow-x:auto;border:1px solid #e5ebe7;border-radius:10px}.study-data-table{width:100%;border-collapse:collapse;background:#fffdfb;font-size:12px}.study-data-table th,.study-data-table td{min-width:54px;padding:9px 7px;border-right:1px solid #e9eeea;border-bottom:1px solid #e9eeea;text-align:center;white-space:pre-line}.study-data-table th{color:#557688;background:#f1f6f3;font-weight:600}.study-data-table td:first-child{color:#557688;background:#f8f8f3;font-weight:600}.study-data-table tr:last-child td{border-bottom:0}.study-data-table th:last-child,.study-data-table td:last-child{border-right:0}
 </style>
+
+
 
 
 

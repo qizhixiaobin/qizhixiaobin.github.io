@@ -1,0 +1,6954 @@
+{
+  "version": 1,
+  "id": "gojuon",
+  "levels": {
+    "1": [
+      {
+        "id": "gojuon-basic-summary",
+        "sourceId": "",
+        "book": "gojuon",
+        "level": "基础",
+        "kind": "vocabulary",
+        "term": "五十音",
+        "reading": "",
+        "writtenForms": [
+          "五十音",
+          "ごじゅうおん"
+        ],
+        "partOfSpeech": [
+          "汇总"
+        ],
+        "sourcePartOfSpeech": [],
+        "meaningZh": "平假名 / 片假名 / 罗马音对照。",
+        "examples": [],
+        "tables": [
+          {
+            "title": "清音与拨音对照",
+            "headers": [
+              "行",
+              "a",
+              "i",
+              "u",
+              "e",
+              "o"
+            ],
+            "rows": [
+              [
+                "あ行",
+                "あ / ア\na",
+                "い / イ\ni",
+                "う / ウ\nu",
+                "え / エ\ne",
+                "お / オ\no"
+              ],
+              [
+                "か行",
+                "か / カ\nka",
+                "き / キ\nki",
+                "く / ク\nku",
+                "け / ケ\nke",
+                "こ / コ\nko"
+              ],
+              [
+                "さ行",
+                "さ / サ\nsa",
+                "し / シ\nshi",
+                "す / ス\nsu",
+                "せ / セ\nse",
+                "そ / ソ\nso"
+              ],
+              [
+                "た行",
+                "た / タ\nta",
+                "ち / チ\nchi",
+                "つ / ツ\ntsu",
+                "て / テ\nte",
+                "と / ト\nto"
+              ],
+              [
+                "な行",
+                "な / ナ\nna",
+                "に / ニ\nni",
+                "ぬ / ヌ\nnu",
+                "ね / ネ\nne",
+                "の / ノ\nno"
+              ],
+              [
+                "は行",
+                "は / ハ\nha",
+                "ひ / ヒ\nhi",
+                "ふ / フ\nfu",
+                "へ / ヘ\nhe",
+                "ほ / ホ\nho"
+              ],
+              [
+                "ま行",
+                "ま / マ\nma",
+                "み / ミ\nmi",
+                "む / ム\nmu",
+                "め / メ\nme",
+                "も / モ\nmo"
+              ],
+              [
+                "や行",
+                "や / ヤ\nya",
+                "",
+                "ゆ / ユ\nyu",
+                "",
+                "よ / ヨ\nyo"
+              ],
+              [
+                "ら行",
+                "ら / ラ\nra",
+                "り / リ\nri",
+                "る / ル\nru",
+                "れ / レ\nre",
+                "ろ / ロ\nro"
+              ],
+              [
+                "わ行",
+                "わ / ワ\nwa",
+                "",
+                "",
+                "",
+                "を / ヲ\nwo"
+              ],
+              [
+                "拨音",
+                "ん / ン\nn",
+                "",
+                "",
+                "",
+                ""
+              ]
+            ]
+          }
+        ],
+        "search": {
+          "meaningZh": [
+            "五十音",
+            "平假名 / 片假名 / 罗马音对照。"
+          ],
+          "kana": [],
+          "written": [
+            "五十音",
+            "ごじゅうおん"
+          ]
+        },
+        "studyEligible": false
+      },
+      {
+        "id": "gojuon-dakuon-summary",
+        "sourceId": "",
+        "book": "gojuon",
+        "level": "基础",
+        "kind": "vocabulary",
+        "term": "浊音・半浊音",
+        "reading": "",
+        "writtenForms": [
+          "浊音・半浊音",
+          "だくおん・はんだくおん"
+        ],
+        "partOfSpeech": [
+          "汇总"
+        ],
+        "sourcePartOfSpeech": [],
+        "meaningZh": "か、さ、た、は行加浊点；は行加半浊点。",
+        "examples": [],
+        "tables": [
+          {
+            "title": "浊音与半浊音",
+            "headers": [
+              "行",
+              "a",
+              "i",
+              "u",
+              "e",
+              "o"
+            ],
+            "rows": [
+              [
+                "が行",
+                "が / ガ\nga",
+                "ぎ / ギ\ngi",
+                "ぐ / グ\ngu",
+                "げ / ゲ\nge",
+                "ご / ゴ\ngo"
+              ],
+              [
+                "ざ行",
+                "ざ / ザ\nza",
+                "じ / ジ\nji",
+                "ず / ズ\nzu",
+                "ぜ / ゼ\nze",
+                "ぞ / ゾ\nzo"
+              ],
+              [
+                "だ行",
+                "だ / ダ\nda",
+                "ぢ / ヂ\nji*",
+                "づ / ヅ\nzu*",
+                "で / デ\nde",
+                "ど / ド\ndo"
+              ],
+              [
+                "ば行",
+                "ば / バ\nba",
+                "び / ビ\nbi",
+                "ぶ / ブ\nbu",
+                "べ / ベ\nbe",
+                "ぼ / ボ\nbo"
+              ],
+              [
+                "ぱ行",
+                "ぱ / パ\npa",
+                "ぴ / ピ\npi",
+                "ぷ / プ\npu",
+                "ぺ / ペ\npe",
+                "ぽ / ポ\npo"
+              ]
+            ]
+          }
+        ],
+        "search": {
+          "meaningZh": [
+            "浊音・半浊音",
+            "か、さ、た、は行加浊点；は行加半浊点。"
+          ],
+          "kana": [],
+          "written": [
+            "浊音・半浊音",
+            "だくおん・はんだくおん"
+          ]
+        },
+        "studyEligible": false
+      },
+      {
+        "id": "gojuon-yoon-summary",
+        "sourceId": "",
+        "book": "gojuon",
+        "level": "基础",
+        "kind": "vocabulary",
+        "term": "拗音",
+        "reading": "",
+        "writtenForms": [
+          "拗音",
+          "ようおん"
+        ],
+        "partOfSpeech": [
+          "汇总"
+        ],
+        "sourcePartOfSpeech": [],
+        "meaningZh": "い段假名与小ゃ／ゅ／ょ组合，合读一拍。",
+        "examples": [],
+        "tables": [
+          {
+            "title": "拗音对照",
+            "headers": [
+              "行",
+              "a",
+              "i",
+              "u",
+              "e",
+              "o"
+            ],
+            "rows": [
+              [
+                "き行",
+                "きゃ / キャ\nka",
+                "",
+                "きゅ / キュ\nku",
+                "",
+                "きょ / キョ\nko"
+              ],
+              [
+                "し行",
+                "しゃ / シャ\nsha",
+                "",
+                "しゅ / シュ\nshu",
+                "",
+                "しょ / ショ\nsho"
+              ],
+              [
+                "ち行",
+                "ちゃ / チャ\ncha",
+                "",
+                "ちゅ / チュ\nchu",
+                "",
+                "ちょ / チョ\ncho"
+              ],
+              [
+                "に行",
+                "にゃ / ニャ\nna",
+                "",
+                "にゅ / ニュ\nnu",
+                "",
+                "にょ / ニョ\nno"
+              ],
+              [
+                "ひ行",
+                "ひゃ / ヒャ\nha",
+                "",
+                "ひゅ / ヒュ\nhu",
+                "",
+                "ひょ / ヒョ\nho"
+              ],
+              [
+                "み行",
+                "みゃ / ミャ\nma",
+                "",
+                "みゅ / ミュ\nmu",
+                "",
+                "みょ / ミョ\nmo"
+              ],
+              [
+                "り行",
+                "りゃ / リャ\nra",
+                "",
+                "りゅ / リュ\nru",
+                "",
+                "りょ / リョ\nro"
+              ],
+              [
+                "ぎ行",
+                "ぎゃ / ギャ\nga",
+                "",
+                "ぎゅ / ギュ\ngu",
+                "",
+                "ぎょ / ギョ\ngo"
+              ],
+              [
+                "じ行",
+                "じゃ / ジャ\nja",
+                "",
+                "じゅ / ジュ\nju",
+                "",
+                "じょ / ジョ\njo"
+              ],
+              [
+                "び行",
+                "びゃ / ビャ\nba",
+                "",
+                "びゅ / ビュ\nbu",
+                "",
+                "びょ / ビョ\nbo"
+              ],
+              [
+                "ぴ行",
+                "ぴゃ / ピャ\npa",
+                "",
+                "ぴゅ / ピュ\npu",
+                "",
+                "ぴょ / ピョ\npo"
+              ]
+            ]
+          }
+        ],
+        "search": {
+          "meaningZh": [
+            "拗音",
+            "い段假名与小ゃ／ゅ／ょ组合，合读一拍。"
+          ],
+          "kana": [],
+          "written": [
+            "拗音",
+            "ようおん"
+          ]
+        },
+        "studyEligible": false
+      },
+      {
+        "id": "gojuon-special-summary",
+        "sourceId": "",
+        "book": "gojuon",
+        "level": "基础",
+        "kind": "vocabulary",
+        "term": "特殊假名",
+        "reading": "",
+        "writtenForms": [
+          "特殊假名",
+          "とくしゅかな"
+        ],
+        "partOfSpeech": [
+          "汇总"
+        ],
+        "sourcePartOfSpeech": [],
+        "meaningZh": "特殊假名不属于标准清音五十音表，主要用于外来语转写、促音、历史假名或固定助数写法。不同形式的使用规则如下。",
+        "examples": [
+          {
+            "ja": "ファイル・ウィンドウ・ティー",
+            "zh": "外来语中使用小ァ、小ィ等组合音。"
+          },
+          {
+            "ja": "きって（切手）・がっこう（学校）",
+            "zh": "っ表示促音停顿，并使后续辅音紧促。"
+          },
+          {
+            "ja": "ゐる → いる；ゑ（历史写法）",
+            "zh": "ゐ、ゑ是历史假名，现代通常写作い、え。"
+          },
+          {
+            "ja": "ヴァイオリン；バイオリン",
+            "zh": "ヴ可表示 v 音，但同一外来词也可能采用バ行惯用写法。"
+          },
+          {
+            "ja": "一ヶ月・一ヵ月・三ヶ月",
+            "zh": "ヶ／ヵ见于固定数量表达，读作か／がつ。"
+          }
+        ],
+        "tables": [
+          {
+            "title": "小假名与其他特殊形式",
+            "headers": [
+              "行",
+              "a",
+              "i",
+              "u",
+              "e",
+              "o"
+            ],
+            "rows": [
+              [
+                "小假名",
+                "ぁ / ァ\nxa",
+                "ぃ / ィ\nxi",
+                "ぅ / ゥ\nxu",
+                "ぇ / ェ\nxe",
+                "ぉ / ォ\nxo"
+              ],
+              [
+                "拗音小假名",
+                "ゃ / ャ\nya",
+                "",
+                "ゅ / ュ\nyu",
+                "",
+                "ょ / ョ\nyo"
+              ],
+              [
+                "历史假名",
+                "",
+                "ゐ / ヰ\nwi",
+                "",
+                "ゑ / ヱ\nwe",
+                ""
+              ],
+              [
+                "其他",
+                "",
+                "ゔ / ヴ\nvu",
+                "っ / ッ\n促音",
+                "",
+                "ゕ・ゖ / ヵ・ヶ\nka・ke"
+              ]
+            ]
+          }
+        ],
+        "search": {
+          "meaningZh": [
+            "特殊假名",
+            "小假名常见于外来语、促音和组合音；ゐ、ゑ为历史假名；ゔ/ヴ用于外来语 v 音，ゕ/ゖ及ヵ/ヶ见于少数固定写法。"
+          ],
+          "kana": [],
+          "written": [
+            "特殊假名",
+            "とくしゅかな"
+          ]
+        },
+        "notes": [
+          "小假名（ぁぃぅぇぉ）：常与其他假名组合，补写日语传统音节中没有的外来语音。例：ファイル（fairu，文件）中的ァ与「フ」组合表示 fa；ウィンドウ（窗口）中的ィ与「ウ」组合表示 wi；ティー（tea，茶）中的ィ用于近似 ti。具体组合读音由整个音节决定，小假名不总是单独发音。",
+          "促音「っ／ッ」：表示短暂停顿，并使后一个辅音读得紧促或加倍，通常占一拍。例：きって（切手，邮票）读 kit-te；がっこう（学校）读 gak-kō。词尾「っ」也可出现在口语、拟声词或表达强调的写法中。",
+          "历史假名「ゐ／ヰ、ゑ／ヱ」：旧假名遣中分别对应现代的「い／イ、え／エ」，现代一般不用于普通书写。例：历史写法「ゐる」对应现代「いる」；「ゑ」可见于历史文献、传统名称或特意保留旧拼写的店名。",
+          "「ゔ／ヴ」：用于标记外来语中的 v 音，如ヴァイオリン（violin，小提琴）、ヴェニス（Venice，威尼斯）。日语中并非所有外来词都采用ヴ，常见词也可能用バ行近似，如バイオリン；实际写法以词典和惯用拼写为准。",
+          "「ヵ／ヶ」及平假名小写「ゕ／ゖ」：属于少见的约定写法，多出现在数量表达、地名或专名中，不是一般词语里随意替换「か／け」的方式。例：一ヶ月／一ヵ月（いっかげつ，一个月）、三ヶ月（さんかげつ，三个月）；「ヶ」在这些表达中通常读作「か／が」，不是「け」。"
+        ],
+        "studyEligible": false
+      },
+      {
+        "id": "gojuon-001",
+        "sourceId": "",
+        "book": "gojuon",
+        "level": "基础",
+        "kind": "vocabulary",
+        "term": "あ / ア",
+        "reading": "あ",
+        "writtenForms": [
+          "あ",
+          "ア",
+          "a"
+        ],
+        "partOfSpeech": [
+          "清音"
+        ],
+        "sourcePartOfSpeech": [],
+        "meaningZh": "罗马音：a",
+        "examples": [],
+        "tables": [
+          {
+            "title": "读音对照",
+            "headers": [
+              "平假名",
+              "片假名",
+              "罗马音"
+            ],
+            "rows": [
+              [
+                "あ",
+                "ア",
+                "a"
+              ]
+            ]
+          }
+        ],
+        "search": {
+          "meaningZh": [
+            "a",
+            "清音"
+          ],
+          "kana": [
+            "あ",
+            "ア"
+          ],
+          "written": [
+            "あ",
+            "ア",
+            "a"
+          ]
+        }
+      },
+      {
+        "id": "gojuon-002",
+        "sourceId": "",
+        "book": "gojuon",
+        "level": "基础",
+        "kind": "vocabulary",
+        "term": "い / イ",
+        "reading": "い",
+        "writtenForms": [
+          "い",
+          "イ",
+          "i"
+        ],
+        "partOfSpeech": [
+          "清音"
+        ],
+        "sourcePartOfSpeech": [],
+        "meaningZh": "罗马音：i",
+        "examples": [],
+        "tables": [
+          {
+            "title": "读音对照",
+            "headers": [
+              "平假名",
+              "片假名",
+              "罗马音"
+            ],
+            "rows": [
+              [
+                "い",
+                "イ",
+                "i"
+              ]
+            ]
+          }
+        ],
+        "search": {
+          "meaningZh": [
+            "i",
+            "清音"
+          ],
+          "kana": [
+            "い",
+            "イ"
+          ],
+          "written": [
+            "い",
+            "イ",
+            "i"
+          ]
+        }
+      },
+      {
+        "id": "gojuon-003",
+        "sourceId": "",
+        "book": "gojuon",
+        "level": "基础",
+        "kind": "vocabulary",
+        "term": "う / ウ",
+        "reading": "う",
+        "writtenForms": [
+          "う",
+          "ウ",
+          "u"
+        ],
+        "partOfSpeech": [
+          "清音"
+        ],
+        "sourcePartOfSpeech": [],
+        "meaningZh": "罗马音：u",
+        "examples": [],
+        "tables": [
+          {
+            "title": "读音对照",
+            "headers": [
+              "平假名",
+              "片假名",
+              "罗马音"
+            ],
+            "rows": [
+              [
+                "う",
+                "ウ",
+                "u"
+              ]
+            ]
+          }
+        ],
+        "search": {
+          "meaningZh": [
+            "u",
+            "清音"
+          ],
+          "kana": [
+            "う",
+            "ウ"
+          ],
+          "written": [
+            "う",
+            "ウ",
+            "u"
+          ]
+        }
+      },
+      {
+        "id": "gojuon-004",
+        "sourceId": "",
+        "book": "gojuon",
+        "level": "基础",
+        "kind": "vocabulary",
+        "term": "え / エ",
+        "reading": "え",
+        "writtenForms": [
+          "え",
+          "エ",
+          "e"
+        ],
+        "partOfSpeech": [
+          "清音"
+        ],
+        "sourcePartOfSpeech": [],
+        "meaningZh": "罗马音：e",
+        "examples": [],
+        "tables": [
+          {
+            "title": "读音对照",
+            "headers": [
+              "平假名",
+              "片假名",
+              "罗马音"
+            ],
+            "rows": [
+              [
+                "え",
+                "エ",
+                "e"
+              ]
+            ]
+          }
+        ],
+        "search": {
+          "meaningZh": [
+            "e",
+            "清音"
+          ],
+          "kana": [
+            "え",
+            "エ"
+          ],
+          "written": [
+            "え",
+            "エ",
+            "e"
+          ]
+        }
+      },
+      {
+        "id": "gojuon-005",
+        "sourceId": "",
+        "book": "gojuon",
+        "level": "基础",
+        "kind": "vocabulary",
+        "term": "お / オ",
+        "reading": "お",
+        "writtenForms": [
+          "お",
+          "オ",
+          "o"
+        ],
+        "partOfSpeech": [
+          "清音"
+        ],
+        "sourcePartOfSpeech": [],
+        "meaningZh": "罗马音：o",
+        "examples": [],
+        "tables": [
+          {
+            "title": "读音对照",
+            "headers": [
+              "平假名",
+              "片假名",
+              "罗马音"
+            ],
+            "rows": [
+              [
+                "お",
+                "オ",
+                "o"
+              ]
+            ]
+          }
+        ],
+        "search": {
+          "meaningZh": [
+            "o",
+            "清音"
+          ],
+          "kana": [
+            "お",
+            "オ"
+          ],
+          "written": [
+            "お",
+            "オ",
+            "o"
+          ]
+        }
+      },
+      {
+        "id": "gojuon-006",
+        "sourceId": "",
+        "book": "gojuon",
+        "level": "基础",
+        "kind": "vocabulary",
+        "term": "か / カ",
+        "reading": "か",
+        "writtenForms": [
+          "か",
+          "カ",
+          "ka"
+        ],
+        "partOfSpeech": [
+          "清音"
+        ],
+        "sourcePartOfSpeech": [],
+        "meaningZh": "罗马音：ka",
+        "examples": [],
+        "tables": [
+          {
+            "title": "读音对照",
+            "headers": [
+              "平假名",
+              "片假名",
+              "罗马音"
+            ],
+            "rows": [
+              [
+                "か",
+                "カ",
+                "ka"
+              ]
+            ]
+          }
+        ],
+        "search": {
+          "meaningZh": [
+            "ka",
+            "清音"
+          ],
+          "kana": [
+            "か",
+            "カ"
+          ],
+          "written": [
+            "か",
+            "カ",
+            "ka"
+          ]
+        }
+      },
+      {
+        "id": "gojuon-007",
+        "sourceId": "",
+        "book": "gojuon",
+        "level": "基础",
+        "kind": "vocabulary",
+        "term": "き / キ",
+        "reading": "き",
+        "writtenForms": [
+          "き",
+          "キ",
+          "ki"
+        ],
+        "partOfSpeech": [
+          "清音"
+        ],
+        "sourcePartOfSpeech": [],
+        "meaningZh": "罗马音：ki",
+        "examples": [],
+        "tables": [
+          {
+            "title": "读音对照",
+            "headers": [
+              "平假名",
+              "片假名",
+              "罗马音"
+            ],
+            "rows": [
+              [
+                "き",
+                "キ",
+                "ki"
+              ]
+            ]
+          }
+        ],
+        "search": {
+          "meaningZh": [
+            "ki",
+            "清音"
+          ],
+          "kana": [
+            "き",
+            "キ"
+          ],
+          "written": [
+            "き",
+            "キ",
+            "ki"
+          ]
+        }
+      },
+      {
+        "id": "gojuon-008",
+        "sourceId": "",
+        "book": "gojuon",
+        "level": "基础",
+        "kind": "vocabulary",
+        "term": "く / ク",
+        "reading": "く",
+        "writtenForms": [
+          "く",
+          "ク",
+          "ku"
+        ],
+        "partOfSpeech": [
+          "清音"
+        ],
+        "sourcePartOfSpeech": [],
+        "meaningZh": "罗马音：ku",
+        "examples": [],
+        "tables": [
+          {
+            "title": "读音对照",
+            "headers": [
+              "平假名",
+              "片假名",
+              "罗马音"
+            ],
+            "rows": [
+              [
+                "く",
+                "ク",
+                "ku"
+              ]
+            ]
+          }
+        ],
+        "search": {
+          "meaningZh": [
+            "ku",
+            "清音"
+          ],
+          "kana": [
+            "く",
+            "ク"
+          ],
+          "written": [
+            "く",
+            "ク",
+            "ku"
+          ]
+        }
+      },
+      {
+        "id": "gojuon-009",
+        "sourceId": "",
+        "book": "gojuon",
+        "level": "基础",
+        "kind": "vocabulary",
+        "term": "け / ケ",
+        "reading": "け",
+        "writtenForms": [
+          "け",
+          "ケ",
+          "ke"
+        ],
+        "partOfSpeech": [
+          "清音"
+        ],
+        "sourcePartOfSpeech": [],
+        "meaningZh": "罗马音：ke",
+        "examples": [],
+        "tables": [
+          {
+            "title": "读音对照",
+            "headers": [
+              "平假名",
+              "片假名",
+              "罗马音"
+            ],
+            "rows": [
+              [
+                "け",
+                "ケ",
+                "ke"
+              ]
+            ]
+          }
+        ],
+        "search": {
+          "meaningZh": [
+            "ke",
+            "清音"
+          ],
+          "kana": [
+            "け",
+            "ケ"
+          ],
+          "written": [
+            "け",
+            "ケ",
+            "ke"
+          ]
+        }
+      },
+      {
+        "id": "gojuon-010",
+        "sourceId": "",
+        "book": "gojuon",
+        "level": "基础",
+        "kind": "vocabulary",
+        "term": "こ / コ",
+        "reading": "こ",
+        "writtenForms": [
+          "こ",
+          "コ",
+          "ko"
+        ],
+        "partOfSpeech": [
+          "清音"
+        ],
+        "sourcePartOfSpeech": [],
+        "meaningZh": "罗马音：ko",
+        "examples": [],
+        "tables": [
+          {
+            "title": "读音对照",
+            "headers": [
+              "平假名",
+              "片假名",
+              "罗马音"
+            ],
+            "rows": [
+              [
+                "こ",
+                "コ",
+                "ko"
+              ]
+            ]
+          }
+        ],
+        "search": {
+          "meaningZh": [
+            "ko",
+            "清音"
+          ],
+          "kana": [
+            "こ",
+            "コ"
+          ],
+          "written": [
+            "こ",
+            "コ",
+            "ko"
+          ]
+        }
+      },
+      {
+        "id": "gojuon-011",
+        "sourceId": "",
+        "book": "gojuon",
+        "level": "基础",
+        "kind": "vocabulary",
+        "term": "さ / サ",
+        "reading": "さ",
+        "writtenForms": [
+          "さ",
+          "サ",
+          "sa"
+        ],
+        "partOfSpeech": [
+          "清音"
+        ],
+        "sourcePartOfSpeech": [],
+        "meaningZh": "罗马音：sa",
+        "examples": [],
+        "tables": [
+          {
+            "title": "读音对照",
+            "headers": [
+              "平假名",
+              "片假名",
+              "罗马音"
+            ],
+            "rows": [
+              [
+                "さ",
+                "サ",
+                "sa"
+              ]
+            ]
+          }
+        ],
+        "search": {
+          "meaningZh": [
+            "sa",
+            "清音"
+          ],
+          "kana": [
+            "さ",
+            "サ"
+          ],
+          "written": [
+            "さ",
+            "サ",
+            "sa"
+          ]
+        }
+      },
+      {
+        "id": "gojuon-012",
+        "sourceId": "",
+        "book": "gojuon",
+        "level": "基础",
+        "kind": "vocabulary",
+        "term": "し / シ",
+        "reading": "し",
+        "writtenForms": [
+          "し",
+          "シ",
+          "shi"
+        ],
+        "partOfSpeech": [
+          "清音"
+        ],
+        "sourcePartOfSpeech": [],
+        "meaningZh": "罗马音：shi",
+        "examples": [],
+        "tables": [
+          {
+            "title": "读音对照",
+            "headers": [
+              "平假名",
+              "片假名",
+              "罗马音"
+            ],
+            "rows": [
+              [
+                "し",
+                "シ",
+                "shi"
+              ]
+            ]
+          }
+        ],
+        "search": {
+          "meaningZh": [
+            "shi",
+            "清音"
+          ],
+          "kana": [
+            "し",
+            "シ"
+          ],
+          "written": [
+            "し",
+            "シ",
+            "shi"
+          ]
+        }
+      },
+      {
+        "id": "gojuon-013",
+        "sourceId": "",
+        "book": "gojuon",
+        "level": "基础",
+        "kind": "vocabulary",
+        "term": "す / ス",
+        "reading": "す",
+        "writtenForms": [
+          "す",
+          "ス",
+          "su"
+        ],
+        "partOfSpeech": [
+          "清音"
+        ],
+        "sourcePartOfSpeech": [],
+        "meaningZh": "罗马音：su",
+        "examples": [],
+        "tables": [
+          {
+            "title": "读音对照",
+            "headers": [
+              "平假名",
+              "片假名",
+              "罗马音"
+            ],
+            "rows": [
+              [
+                "す",
+                "ス",
+                "su"
+              ]
+            ]
+          }
+        ],
+        "search": {
+          "meaningZh": [
+            "su",
+            "清音"
+          ],
+          "kana": [
+            "す",
+            "ス"
+          ],
+          "written": [
+            "す",
+            "ス",
+            "su"
+          ]
+        }
+      },
+      {
+        "id": "gojuon-014",
+        "sourceId": "",
+        "book": "gojuon",
+        "level": "基础",
+        "kind": "vocabulary",
+        "term": "せ / セ",
+        "reading": "せ",
+        "writtenForms": [
+          "せ",
+          "セ",
+          "se"
+        ],
+        "partOfSpeech": [
+          "清音"
+        ],
+        "sourcePartOfSpeech": [],
+        "meaningZh": "罗马音：se",
+        "examples": [],
+        "tables": [
+          {
+            "title": "读音对照",
+            "headers": [
+              "平假名",
+              "片假名",
+              "罗马音"
+            ],
+            "rows": [
+              [
+                "せ",
+                "セ",
+                "se"
+              ]
+            ]
+          }
+        ],
+        "search": {
+          "meaningZh": [
+            "se",
+            "清音"
+          ],
+          "kana": [
+            "せ",
+            "セ"
+          ],
+          "written": [
+            "せ",
+            "セ",
+            "se"
+          ]
+        }
+      },
+      {
+        "id": "gojuon-015",
+        "sourceId": "",
+        "book": "gojuon",
+        "level": "基础",
+        "kind": "vocabulary",
+        "term": "そ / ソ",
+        "reading": "そ",
+        "writtenForms": [
+          "そ",
+          "ソ",
+          "so"
+        ],
+        "partOfSpeech": [
+          "清音"
+        ],
+        "sourcePartOfSpeech": [],
+        "meaningZh": "罗马音：so",
+        "examples": [],
+        "tables": [
+          {
+            "title": "读音对照",
+            "headers": [
+              "平假名",
+              "片假名",
+              "罗马音"
+            ],
+            "rows": [
+              [
+                "そ",
+                "ソ",
+                "so"
+              ]
+            ]
+          }
+        ],
+        "search": {
+          "meaningZh": [
+            "so",
+            "清音"
+          ],
+          "kana": [
+            "そ",
+            "ソ"
+          ],
+          "written": [
+            "そ",
+            "ソ",
+            "so"
+          ]
+        }
+      },
+      {
+        "id": "gojuon-016",
+        "sourceId": "",
+        "book": "gojuon",
+        "level": "基础",
+        "kind": "vocabulary",
+        "term": "た / タ",
+        "reading": "た",
+        "writtenForms": [
+          "た",
+          "タ",
+          "ta"
+        ],
+        "partOfSpeech": [
+          "清音"
+        ],
+        "sourcePartOfSpeech": [],
+        "meaningZh": "罗马音：ta",
+        "examples": [],
+        "tables": [
+          {
+            "title": "读音对照",
+            "headers": [
+              "平假名",
+              "片假名",
+              "罗马音"
+            ],
+            "rows": [
+              [
+                "た",
+                "タ",
+                "ta"
+              ]
+            ]
+          }
+        ],
+        "search": {
+          "meaningZh": [
+            "ta",
+            "清音"
+          ],
+          "kana": [
+            "た",
+            "タ"
+          ],
+          "written": [
+            "た",
+            "タ",
+            "ta"
+          ]
+        }
+      },
+      {
+        "id": "gojuon-017",
+        "sourceId": "",
+        "book": "gojuon",
+        "level": "基础",
+        "kind": "vocabulary",
+        "term": "ち / チ",
+        "reading": "ち",
+        "writtenForms": [
+          "ち",
+          "チ",
+          "chi"
+        ],
+        "partOfSpeech": [
+          "清音"
+        ],
+        "sourcePartOfSpeech": [],
+        "meaningZh": "罗马音：chi",
+        "examples": [],
+        "tables": [
+          {
+            "title": "读音对照",
+            "headers": [
+              "平假名",
+              "片假名",
+              "罗马音"
+            ],
+            "rows": [
+              [
+                "ち",
+                "チ",
+                "chi"
+              ]
+            ]
+          }
+        ],
+        "search": {
+          "meaningZh": [
+            "chi",
+            "清音"
+          ],
+          "kana": [
+            "ち",
+            "チ"
+          ],
+          "written": [
+            "ち",
+            "チ",
+            "chi"
+          ]
+        }
+      },
+      {
+        "id": "gojuon-018",
+        "sourceId": "",
+        "book": "gojuon",
+        "level": "基础",
+        "kind": "vocabulary",
+        "term": "つ / ツ",
+        "reading": "つ",
+        "writtenForms": [
+          "つ",
+          "ツ",
+          "tsu"
+        ],
+        "partOfSpeech": [
+          "清音"
+        ],
+        "sourcePartOfSpeech": [],
+        "meaningZh": "罗马音：tsu",
+        "examples": [],
+        "tables": [
+          {
+            "title": "读音对照",
+            "headers": [
+              "平假名",
+              "片假名",
+              "罗马音"
+            ],
+            "rows": [
+              [
+                "つ",
+                "ツ",
+                "tsu"
+              ]
+            ]
+          }
+        ],
+        "search": {
+          "meaningZh": [
+            "tsu",
+            "清音"
+          ],
+          "kana": [
+            "つ",
+            "ツ"
+          ],
+          "written": [
+            "つ",
+            "ツ",
+            "tsu"
+          ]
+        }
+      },
+      {
+        "id": "gojuon-019",
+        "sourceId": "",
+        "book": "gojuon",
+        "level": "基础",
+        "kind": "vocabulary",
+        "term": "て / テ",
+        "reading": "て",
+        "writtenForms": [
+          "て",
+          "テ",
+          "te"
+        ],
+        "partOfSpeech": [
+          "清音"
+        ],
+        "sourcePartOfSpeech": [],
+        "meaningZh": "罗马音：te",
+        "examples": [],
+        "tables": [
+          {
+            "title": "读音对照",
+            "headers": [
+              "平假名",
+              "片假名",
+              "罗马音"
+            ],
+            "rows": [
+              [
+                "て",
+                "テ",
+                "te"
+              ]
+            ]
+          }
+        ],
+        "search": {
+          "meaningZh": [
+            "te",
+            "清音"
+          ],
+          "kana": [
+            "て",
+            "テ"
+          ],
+          "written": [
+            "て",
+            "テ",
+            "te"
+          ]
+        }
+      },
+      {
+        "id": "gojuon-020",
+        "sourceId": "",
+        "book": "gojuon",
+        "level": "基础",
+        "kind": "vocabulary",
+        "term": "と / ト",
+        "reading": "と",
+        "writtenForms": [
+          "と",
+          "ト",
+          "to"
+        ],
+        "partOfSpeech": [
+          "清音"
+        ],
+        "sourcePartOfSpeech": [],
+        "meaningZh": "罗马音：to",
+        "examples": [],
+        "tables": [
+          {
+            "title": "读音对照",
+            "headers": [
+              "平假名",
+              "片假名",
+              "罗马音"
+            ],
+            "rows": [
+              [
+                "と",
+                "ト",
+                "to"
+              ]
+            ]
+          }
+        ],
+        "search": {
+          "meaningZh": [
+            "to",
+            "清音"
+          ],
+          "kana": [
+            "と",
+            "ト"
+          ],
+          "written": [
+            "と",
+            "ト",
+            "to"
+          ]
+        }
+      },
+      {
+        "id": "gojuon-021",
+        "sourceId": "",
+        "book": "gojuon",
+        "level": "基础",
+        "kind": "vocabulary",
+        "term": "な / ナ",
+        "reading": "な",
+        "writtenForms": [
+          "な",
+          "ナ",
+          "na"
+        ],
+        "partOfSpeech": [
+          "清音"
+        ],
+        "sourcePartOfSpeech": [],
+        "meaningZh": "罗马音：na",
+        "examples": [],
+        "tables": [
+          {
+            "title": "读音对照",
+            "headers": [
+              "平假名",
+              "片假名",
+              "罗马音"
+            ],
+            "rows": [
+              [
+                "な",
+                "ナ",
+                "na"
+              ]
+            ]
+          }
+        ],
+        "search": {
+          "meaningZh": [
+            "na",
+            "清音"
+          ],
+          "kana": [
+            "な",
+            "ナ"
+          ],
+          "written": [
+            "な",
+            "ナ",
+            "na"
+          ]
+        }
+      },
+      {
+        "id": "gojuon-022",
+        "sourceId": "",
+        "book": "gojuon",
+        "level": "基础",
+        "kind": "vocabulary",
+        "term": "に / ニ",
+        "reading": "に",
+        "writtenForms": [
+          "に",
+          "ニ",
+          "ni"
+        ],
+        "partOfSpeech": [
+          "清音"
+        ],
+        "sourcePartOfSpeech": [],
+        "meaningZh": "罗马音：ni",
+        "examples": [],
+        "tables": [
+          {
+            "title": "读音对照",
+            "headers": [
+              "平假名",
+              "片假名",
+              "罗马音"
+            ],
+            "rows": [
+              [
+                "に",
+                "ニ",
+                "ni"
+              ]
+            ]
+          }
+        ],
+        "search": {
+          "meaningZh": [
+            "ni",
+            "清音"
+          ],
+          "kana": [
+            "に",
+            "ニ"
+          ],
+          "written": [
+            "に",
+            "ニ",
+            "ni"
+          ]
+        }
+      },
+      {
+        "id": "gojuon-023",
+        "sourceId": "",
+        "book": "gojuon",
+        "level": "基础",
+        "kind": "vocabulary",
+        "term": "ぬ / ヌ",
+        "reading": "ぬ",
+        "writtenForms": [
+          "ぬ",
+          "ヌ",
+          "nu"
+        ],
+        "partOfSpeech": [
+          "清音"
+        ],
+        "sourcePartOfSpeech": [],
+        "meaningZh": "罗马音：nu",
+        "examples": [],
+        "tables": [
+          {
+            "title": "读音对照",
+            "headers": [
+              "平假名",
+              "片假名",
+              "罗马音"
+            ],
+            "rows": [
+              [
+                "ぬ",
+                "ヌ",
+                "nu"
+              ]
+            ]
+          }
+        ],
+        "search": {
+          "meaningZh": [
+            "nu",
+            "清音"
+          ],
+          "kana": [
+            "ぬ",
+            "ヌ"
+          ],
+          "written": [
+            "ぬ",
+            "ヌ",
+            "nu"
+          ]
+        }
+      },
+      {
+        "id": "gojuon-024",
+        "sourceId": "",
+        "book": "gojuon",
+        "level": "基础",
+        "kind": "vocabulary",
+        "term": "ね / ネ",
+        "reading": "ね",
+        "writtenForms": [
+          "ね",
+          "ネ",
+          "ne"
+        ],
+        "partOfSpeech": [
+          "清音"
+        ],
+        "sourcePartOfSpeech": [],
+        "meaningZh": "罗马音：ne",
+        "examples": [],
+        "tables": [
+          {
+            "title": "读音对照",
+            "headers": [
+              "平假名",
+              "片假名",
+              "罗马音"
+            ],
+            "rows": [
+              [
+                "ね",
+                "ネ",
+                "ne"
+              ]
+            ]
+          }
+        ],
+        "search": {
+          "meaningZh": [
+            "ne",
+            "清音"
+          ],
+          "kana": [
+            "ね",
+            "ネ"
+          ],
+          "written": [
+            "ね",
+            "ネ",
+            "ne"
+          ]
+        }
+      },
+      {
+        "id": "gojuon-025",
+        "sourceId": "",
+        "book": "gojuon",
+        "level": "基础",
+        "kind": "vocabulary",
+        "term": "の / ノ",
+        "reading": "の",
+        "writtenForms": [
+          "の",
+          "ノ",
+          "no"
+        ],
+        "partOfSpeech": [
+          "清音"
+        ],
+        "sourcePartOfSpeech": [],
+        "meaningZh": "罗马音：no",
+        "examples": [],
+        "tables": [
+          {
+            "title": "读音对照",
+            "headers": [
+              "平假名",
+              "片假名",
+              "罗马音"
+            ],
+            "rows": [
+              [
+                "の",
+                "ノ",
+                "no"
+              ]
+            ]
+          }
+        ],
+        "search": {
+          "meaningZh": [
+            "no",
+            "清音"
+          ],
+          "kana": [
+            "の",
+            "ノ"
+          ],
+          "written": [
+            "の",
+            "ノ",
+            "no"
+          ]
+        }
+      },
+      {
+        "id": "gojuon-026",
+        "sourceId": "",
+        "book": "gojuon",
+        "level": "基础",
+        "kind": "vocabulary",
+        "term": "は / ハ",
+        "reading": "は",
+        "writtenForms": [
+          "は",
+          "ハ",
+          "ha"
+        ],
+        "partOfSpeech": [
+          "清音"
+        ],
+        "sourcePartOfSpeech": [],
+        "meaningZh": "罗马音：ha",
+        "examples": [],
+        "tables": [
+          {
+            "title": "读音对照",
+            "headers": [
+              "平假名",
+              "片假名",
+              "罗马音"
+            ],
+            "rows": [
+              [
+                "は",
+                "ハ",
+                "ha"
+              ]
+            ]
+          }
+        ],
+        "search": {
+          "meaningZh": [
+            "ha",
+            "清音"
+          ],
+          "kana": [
+            "は",
+            "ハ"
+          ],
+          "written": [
+            "は",
+            "ハ",
+            "ha"
+          ]
+        }
+      },
+      {
+        "id": "gojuon-027",
+        "sourceId": "",
+        "book": "gojuon",
+        "level": "基础",
+        "kind": "vocabulary",
+        "term": "ひ / ヒ",
+        "reading": "ひ",
+        "writtenForms": [
+          "ひ",
+          "ヒ",
+          "hi"
+        ],
+        "partOfSpeech": [
+          "清音"
+        ],
+        "sourcePartOfSpeech": [],
+        "meaningZh": "罗马音：hi",
+        "examples": [],
+        "tables": [
+          {
+            "title": "读音对照",
+            "headers": [
+              "平假名",
+              "片假名",
+              "罗马音"
+            ],
+            "rows": [
+              [
+                "ひ",
+                "ヒ",
+                "hi"
+              ]
+            ]
+          }
+        ],
+        "search": {
+          "meaningZh": [
+            "hi",
+            "清音"
+          ],
+          "kana": [
+            "ひ",
+            "ヒ"
+          ],
+          "written": [
+            "ひ",
+            "ヒ",
+            "hi"
+          ]
+        }
+      },
+      {
+        "id": "gojuon-028",
+        "sourceId": "",
+        "book": "gojuon",
+        "level": "基础",
+        "kind": "vocabulary",
+        "term": "ふ / フ",
+        "reading": "ふ",
+        "writtenForms": [
+          "ふ",
+          "フ",
+          "fu"
+        ],
+        "partOfSpeech": [
+          "清音"
+        ],
+        "sourcePartOfSpeech": [],
+        "meaningZh": "罗马音：fu",
+        "examples": [],
+        "tables": [
+          {
+            "title": "读音对照",
+            "headers": [
+              "平假名",
+              "片假名",
+              "罗马音"
+            ],
+            "rows": [
+              [
+                "ふ",
+                "フ",
+                "fu"
+              ]
+            ]
+          }
+        ],
+        "search": {
+          "meaningZh": [
+            "fu",
+            "清音"
+          ],
+          "kana": [
+            "ふ",
+            "フ"
+          ],
+          "written": [
+            "ふ",
+            "フ",
+            "fu"
+          ]
+        }
+      },
+      {
+        "id": "gojuon-029",
+        "sourceId": "",
+        "book": "gojuon",
+        "level": "基础",
+        "kind": "vocabulary",
+        "term": "へ / ヘ",
+        "reading": "へ",
+        "writtenForms": [
+          "へ",
+          "ヘ",
+          "he"
+        ],
+        "partOfSpeech": [
+          "清音"
+        ],
+        "sourcePartOfSpeech": [],
+        "meaningZh": "罗马音：he",
+        "examples": [],
+        "tables": [
+          {
+            "title": "读音对照",
+            "headers": [
+              "平假名",
+              "片假名",
+              "罗马音"
+            ],
+            "rows": [
+              [
+                "へ",
+                "ヘ",
+                "he"
+              ]
+            ]
+          }
+        ],
+        "search": {
+          "meaningZh": [
+            "he",
+            "清音"
+          ],
+          "kana": [
+            "へ",
+            "ヘ"
+          ],
+          "written": [
+            "へ",
+            "ヘ",
+            "he"
+          ]
+        }
+      },
+      {
+        "id": "gojuon-030",
+        "sourceId": "",
+        "book": "gojuon",
+        "level": "基础",
+        "kind": "vocabulary",
+        "term": "ほ / ホ",
+        "reading": "ほ",
+        "writtenForms": [
+          "ほ",
+          "ホ",
+          "ho"
+        ],
+        "partOfSpeech": [
+          "清音"
+        ],
+        "sourcePartOfSpeech": [],
+        "meaningZh": "罗马音：ho",
+        "examples": [],
+        "tables": [
+          {
+            "title": "读音对照",
+            "headers": [
+              "平假名",
+              "片假名",
+              "罗马音"
+            ],
+            "rows": [
+              [
+                "ほ",
+                "ホ",
+                "ho"
+              ]
+            ]
+          }
+        ],
+        "search": {
+          "meaningZh": [
+            "ho",
+            "清音"
+          ],
+          "kana": [
+            "ほ",
+            "ホ"
+          ],
+          "written": [
+            "ほ",
+            "ホ",
+            "ho"
+          ]
+        }
+      },
+      {
+        "id": "gojuon-031",
+        "sourceId": "",
+        "book": "gojuon",
+        "level": "基础",
+        "kind": "vocabulary",
+        "term": "ま / マ",
+        "reading": "ま",
+        "writtenForms": [
+          "ま",
+          "マ",
+          "ma"
+        ],
+        "partOfSpeech": [
+          "清音"
+        ],
+        "sourcePartOfSpeech": [],
+        "meaningZh": "罗马音：ma",
+        "examples": [],
+        "tables": [
+          {
+            "title": "读音对照",
+            "headers": [
+              "平假名",
+              "片假名",
+              "罗马音"
+            ],
+            "rows": [
+              [
+                "ま",
+                "マ",
+                "ma"
+              ]
+            ]
+          }
+        ],
+        "search": {
+          "meaningZh": [
+            "ma",
+            "清音"
+          ],
+          "kana": [
+            "ま",
+            "マ"
+          ],
+          "written": [
+            "ま",
+            "マ",
+            "ma"
+          ]
+        }
+      },
+      {
+        "id": "gojuon-032",
+        "sourceId": "",
+        "book": "gojuon",
+        "level": "基础",
+        "kind": "vocabulary",
+        "term": "み / ミ",
+        "reading": "み",
+        "writtenForms": [
+          "み",
+          "ミ",
+          "mi"
+        ],
+        "partOfSpeech": [
+          "清音"
+        ],
+        "sourcePartOfSpeech": [],
+        "meaningZh": "罗马音：mi",
+        "examples": [],
+        "tables": [
+          {
+            "title": "读音对照",
+            "headers": [
+              "平假名",
+              "片假名",
+              "罗马音"
+            ],
+            "rows": [
+              [
+                "み",
+                "ミ",
+                "mi"
+              ]
+            ]
+          }
+        ],
+        "search": {
+          "meaningZh": [
+            "mi",
+            "清音"
+          ],
+          "kana": [
+            "み",
+            "ミ"
+          ],
+          "written": [
+            "み",
+            "ミ",
+            "mi"
+          ]
+        }
+      },
+      {
+        "id": "gojuon-033",
+        "sourceId": "",
+        "book": "gojuon",
+        "level": "基础",
+        "kind": "vocabulary",
+        "term": "む / ム",
+        "reading": "む",
+        "writtenForms": [
+          "む",
+          "ム",
+          "mu"
+        ],
+        "partOfSpeech": [
+          "清音"
+        ],
+        "sourcePartOfSpeech": [],
+        "meaningZh": "罗马音：mu",
+        "examples": [],
+        "tables": [
+          {
+            "title": "读音对照",
+            "headers": [
+              "平假名",
+              "片假名",
+              "罗马音"
+            ],
+            "rows": [
+              [
+                "む",
+                "ム",
+                "mu"
+              ]
+            ]
+          }
+        ],
+        "search": {
+          "meaningZh": [
+            "mu",
+            "清音"
+          ],
+          "kana": [
+            "む",
+            "ム"
+          ],
+          "written": [
+            "む",
+            "ム",
+            "mu"
+          ]
+        }
+      },
+      {
+        "id": "gojuon-034",
+        "sourceId": "",
+        "book": "gojuon",
+        "level": "基础",
+        "kind": "vocabulary",
+        "term": "め / メ",
+        "reading": "め",
+        "writtenForms": [
+          "め",
+          "メ",
+          "me"
+        ],
+        "partOfSpeech": [
+          "清音"
+        ],
+        "sourcePartOfSpeech": [],
+        "meaningZh": "罗马音：me",
+        "examples": [],
+        "tables": [
+          {
+            "title": "读音对照",
+            "headers": [
+              "平假名",
+              "片假名",
+              "罗马音"
+            ],
+            "rows": [
+              [
+                "め",
+                "メ",
+                "me"
+              ]
+            ]
+          }
+        ],
+        "search": {
+          "meaningZh": [
+            "me",
+            "清音"
+          ],
+          "kana": [
+            "め",
+            "メ"
+          ],
+          "written": [
+            "め",
+            "メ",
+            "me"
+          ]
+        }
+      },
+      {
+        "id": "gojuon-035",
+        "sourceId": "",
+        "book": "gojuon",
+        "level": "基础",
+        "kind": "vocabulary",
+        "term": "も / モ",
+        "reading": "も",
+        "writtenForms": [
+          "も",
+          "モ",
+          "mo"
+        ],
+        "partOfSpeech": [
+          "清音"
+        ],
+        "sourcePartOfSpeech": [],
+        "meaningZh": "罗马音：mo",
+        "examples": [],
+        "tables": [
+          {
+            "title": "读音对照",
+            "headers": [
+              "平假名",
+              "片假名",
+              "罗马音"
+            ],
+            "rows": [
+              [
+                "も",
+                "モ",
+                "mo"
+              ]
+            ]
+          }
+        ],
+        "search": {
+          "meaningZh": [
+            "mo",
+            "清音"
+          ],
+          "kana": [
+            "も",
+            "モ"
+          ],
+          "written": [
+            "も",
+            "モ",
+            "mo"
+          ]
+        }
+      },
+      {
+        "id": "gojuon-036",
+        "sourceId": "",
+        "book": "gojuon",
+        "level": "基础",
+        "kind": "vocabulary",
+        "term": "や / ヤ",
+        "reading": "や",
+        "writtenForms": [
+          "や",
+          "ヤ",
+          "ya"
+        ],
+        "partOfSpeech": [
+          "清音"
+        ],
+        "sourcePartOfSpeech": [],
+        "meaningZh": "罗马音：ya",
+        "examples": [],
+        "tables": [
+          {
+            "title": "读音对照",
+            "headers": [
+              "平假名",
+              "片假名",
+              "罗马音"
+            ],
+            "rows": [
+              [
+                "や",
+                "ヤ",
+                "ya"
+              ]
+            ]
+          }
+        ],
+        "search": {
+          "meaningZh": [
+            "ya",
+            "清音"
+          ],
+          "kana": [
+            "や",
+            "ヤ"
+          ],
+          "written": [
+            "や",
+            "ヤ",
+            "ya"
+          ]
+        }
+      },
+      {
+        "id": "gojuon-037",
+        "sourceId": "",
+        "book": "gojuon",
+        "level": "基础",
+        "kind": "vocabulary",
+        "term": "ゆ / ユ",
+        "reading": "ゆ",
+        "writtenForms": [
+          "ゆ",
+          "ユ",
+          "yu"
+        ],
+        "partOfSpeech": [
+          "清音"
+        ],
+        "sourcePartOfSpeech": [],
+        "meaningZh": "罗马音：yu",
+        "examples": [],
+        "tables": [
+          {
+            "title": "读音对照",
+            "headers": [
+              "平假名",
+              "片假名",
+              "罗马音"
+            ],
+            "rows": [
+              [
+                "ゆ",
+                "ユ",
+                "yu"
+              ]
+            ]
+          }
+        ],
+        "search": {
+          "meaningZh": [
+            "yu",
+            "清音"
+          ],
+          "kana": [
+            "ゆ",
+            "ユ"
+          ],
+          "written": [
+            "ゆ",
+            "ユ",
+            "yu"
+          ]
+        }
+      },
+      {
+        "id": "gojuon-038",
+        "sourceId": "",
+        "book": "gojuon",
+        "level": "基础",
+        "kind": "vocabulary",
+        "term": "よ / ヨ",
+        "reading": "よ",
+        "writtenForms": [
+          "よ",
+          "ヨ",
+          "yo"
+        ],
+        "partOfSpeech": [
+          "清音"
+        ],
+        "sourcePartOfSpeech": [],
+        "meaningZh": "罗马音：yo",
+        "examples": [],
+        "tables": [
+          {
+            "title": "读音对照",
+            "headers": [
+              "平假名",
+              "片假名",
+              "罗马音"
+            ],
+            "rows": [
+              [
+                "よ",
+                "ヨ",
+                "yo"
+              ]
+            ]
+          }
+        ],
+        "search": {
+          "meaningZh": [
+            "yo",
+            "清音"
+          ],
+          "kana": [
+            "よ",
+            "ヨ"
+          ],
+          "written": [
+            "よ",
+            "ヨ",
+            "yo"
+          ]
+        }
+      },
+      {
+        "id": "gojuon-039",
+        "sourceId": "",
+        "book": "gojuon",
+        "level": "基础",
+        "kind": "vocabulary",
+        "term": "ら / ラ",
+        "reading": "ら",
+        "writtenForms": [
+          "ら",
+          "ラ",
+          "ra"
+        ],
+        "partOfSpeech": [
+          "清音"
+        ],
+        "sourcePartOfSpeech": [],
+        "meaningZh": "罗马音：ra",
+        "examples": [],
+        "tables": [
+          {
+            "title": "读音对照",
+            "headers": [
+              "平假名",
+              "片假名",
+              "罗马音"
+            ],
+            "rows": [
+              [
+                "ら",
+                "ラ",
+                "ra"
+              ]
+            ]
+          }
+        ],
+        "search": {
+          "meaningZh": [
+            "ra",
+            "清音"
+          ],
+          "kana": [
+            "ら",
+            "ラ"
+          ],
+          "written": [
+            "ら",
+            "ラ",
+            "ra"
+          ]
+        }
+      },
+      {
+        "id": "gojuon-040",
+        "sourceId": "",
+        "book": "gojuon",
+        "level": "基础",
+        "kind": "vocabulary",
+        "term": "り / リ",
+        "reading": "り",
+        "writtenForms": [
+          "り",
+          "リ",
+          "ri"
+        ],
+        "partOfSpeech": [
+          "清音"
+        ],
+        "sourcePartOfSpeech": [],
+        "meaningZh": "罗马音：ri",
+        "examples": [],
+        "tables": [
+          {
+            "title": "读音对照",
+            "headers": [
+              "平假名",
+              "片假名",
+              "罗马音"
+            ],
+            "rows": [
+              [
+                "り",
+                "リ",
+                "ri"
+              ]
+            ]
+          }
+        ],
+        "search": {
+          "meaningZh": [
+            "ri",
+            "清音"
+          ],
+          "kana": [
+            "り",
+            "リ"
+          ],
+          "written": [
+            "り",
+            "リ",
+            "ri"
+          ]
+        }
+      },
+      {
+        "id": "gojuon-041",
+        "sourceId": "",
+        "book": "gojuon",
+        "level": "基础",
+        "kind": "vocabulary",
+        "term": "る / ル",
+        "reading": "る",
+        "writtenForms": [
+          "る",
+          "ル",
+          "ru"
+        ],
+        "partOfSpeech": [
+          "清音"
+        ],
+        "sourcePartOfSpeech": [],
+        "meaningZh": "罗马音：ru",
+        "examples": [],
+        "tables": [
+          {
+            "title": "读音对照",
+            "headers": [
+              "平假名",
+              "片假名",
+              "罗马音"
+            ],
+            "rows": [
+              [
+                "る",
+                "ル",
+                "ru"
+              ]
+            ]
+          }
+        ],
+        "search": {
+          "meaningZh": [
+            "ru",
+            "清音"
+          ],
+          "kana": [
+            "る",
+            "ル"
+          ],
+          "written": [
+            "る",
+            "ル",
+            "ru"
+          ]
+        }
+      },
+      {
+        "id": "gojuon-042",
+        "sourceId": "",
+        "book": "gojuon",
+        "level": "基础",
+        "kind": "vocabulary",
+        "term": "れ / レ",
+        "reading": "れ",
+        "writtenForms": [
+          "れ",
+          "レ",
+          "re"
+        ],
+        "partOfSpeech": [
+          "清音"
+        ],
+        "sourcePartOfSpeech": [],
+        "meaningZh": "罗马音：re",
+        "examples": [],
+        "tables": [
+          {
+            "title": "读音对照",
+            "headers": [
+              "平假名",
+              "片假名",
+              "罗马音"
+            ],
+            "rows": [
+              [
+                "れ",
+                "レ",
+                "re"
+              ]
+            ]
+          }
+        ],
+        "search": {
+          "meaningZh": [
+            "re",
+            "清音"
+          ],
+          "kana": [
+            "れ",
+            "レ"
+          ],
+          "written": [
+            "れ",
+            "レ",
+            "re"
+          ]
+        }
+      },
+      {
+        "id": "gojuon-043",
+        "sourceId": "",
+        "book": "gojuon",
+        "level": "基础",
+        "kind": "vocabulary",
+        "term": "ろ / ロ",
+        "reading": "ろ",
+        "writtenForms": [
+          "ろ",
+          "ロ",
+          "ro"
+        ],
+        "partOfSpeech": [
+          "清音"
+        ],
+        "sourcePartOfSpeech": [],
+        "meaningZh": "罗马音：ro",
+        "examples": [],
+        "tables": [
+          {
+            "title": "读音对照",
+            "headers": [
+              "平假名",
+              "片假名",
+              "罗马音"
+            ],
+            "rows": [
+              [
+                "ろ",
+                "ロ",
+                "ro"
+              ]
+            ]
+          }
+        ],
+        "search": {
+          "meaningZh": [
+            "ro",
+            "清音"
+          ],
+          "kana": [
+            "ろ",
+            "ロ"
+          ],
+          "written": [
+            "ろ",
+            "ロ",
+            "ro"
+          ]
+        }
+      },
+      {
+        "id": "gojuon-044",
+        "sourceId": "",
+        "book": "gojuon",
+        "level": "基础",
+        "kind": "vocabulary",
+        "term": "わ / ワ",
+        "reading": "わ",
+        "writtenForms": [
+          "わ",
+          "ワ",
+          "wa"
+        ],
+        "partOfSpeech": [
+          "清音"
+        ],
+        "sourcePartOfSpeech": [],
+        "meaningZh": "罗马音：wa",
+        "examples": [],
+        "tables": [
+          {
+            "title": "读音对照",
+            "headers": [
+              "平假名",
+              "片假名",
+              "罗马音"
+            ],
+            "rows": [
+              [
+                "わ",
+                "ワ",
+                "wa"
+              ]
+            ]
+          }
+        ],
+        "search": {
+          "meaningZh": [
+            "wa",
+            "清音"
+          ],
+          "kana": [
+            "わ",
+            "ワ"
+          ],
+          "written": [
+            "わ",
+            "ワ",
+            "wa"
+          ]
+        }
+      },
+      {
+        "id": "gojuon-045",
+        "sourceId": "",
+        "book": "gojuon",
+        "level": "基础",
+        "kind": "vocabulary",
+        "term": "を / ヲ",
+        "reading": "を",
+        "writtenForms": [
+          "を",
+          "ヲ",
+          "wo"
+        ],
+        "partOfSpeech": [
+          "清音"
+        ],
+        "sourcePartOfSpeech": [],
+        "meaningZh": "罗马音：wo",
+        "examples": [],
+        "tables": [
+          {
+            "title": "读音对照",
+            "headers": [
+              "平假名",
+              "片假名",
+              "罗马音"
+            ],
+            "rows": [
+              [
+                "を",
+                "ヲ",
+                "wo"
+              ]
+            ]
+          }
+        ],
+        "search": {
+          "meaningZh": [
+            "wo",
+            "清音"
+          ],
+          "kana": [
+            "を",
+            "ヲ"
+          ],
+          "written": [
+            "を",
+            "ヲ",
+            "wo"
+          ]
+        }
+      },
+      {
+        "id": "gojuon-046",
+        "sourceId": "",
+        "book": "gojuon",
+        "level": "基础",
+        "kind": "vocabulary",
+        "term": "ん / ン",
+        "reading": "ん",
+        "writtenForms": [
+          "ん",
+          "ン",
+          "n"
+        ],
+        "partOfSpeech": [
+          "清音"
+        ],
+        "sourcePartOfSpeech": [],
+        "meaningZh": "罗马音：n",
+        "examples": [],
+        "tables": [
+          {
+            "title": "读音对照",
+            "headers": [
+              "平假名",
+              "片假名",
+              "罗马音"
+            ],
+            "rows": [
+              [
+                "ん",
+                "ン",
+                "n"
+              ]
+            ]
+          }
+        ],
+        "search": {
+          "meaningZh": [
+            "n",
+            "清音"
+          ],
+          "kana": [
+            "ん",
+            "ン"
+          ],
+          "written": [
+            "ん",
+            "ン",
+            "n"
+          ]
+        }
+      },
+      {
+        "id": "gojuon-047",
+        "sourceId": "",
+        "book": "gojuon",
+        "level": "基础",
+        "kind": "vocabulary",
+        "term": "が / ガ",
+        "reading": "が",
+        "writtenForms": [
+          "が",
+          "ガ",
+          "ga"
+        ],
+        "partOfSpeech": [
+          "浊音"
+        ],
+        "sourcePartOfSpeech": [],
+        "meaningZh": "罗马音：ga",
+        "examples": [],
+        "tables": [
+          {
+            "title": "读音对照",
+            "headers": [
+              "平假名",
+              "片假名",
+              "罗马音"
+            ],
+            "rows": [
+              [
+                "が",
+                "ガ",
+                "ga"
+              ]
+            ]
+          }
+        ],
+        "search": {
+          "meaningZh": [
+            "ga",
+            "浊音"
+          ],
+          "kana": [
+            "が",
+            "ガ"
+          ],
+          "written": [
+            "が",
+            "ガ",
+            "ga"
+          ]
+        },
+        "notes": [
+          "在か、さ、た、は行假名的右上方加浊点「゛」，形成浊音。常见读音变化：か行→が行、さ行→ざ行、た行→だ行、は行→ば行。例：か→が、し→じ。"
+        ]
+      },
+      {
+        "id": "gojuon-048",
+        "sourceId": "",
+        "book": "gojuon",
+        "level": "基础",
+        "kind": "vocabulary",
+        "term": "ぎ / ギ",
+        "reading": "ぎ",
+        "writtenForms": [
+          "ぎ",
+          "ギ",
+          "gi"
+        ],
+        "partOfSpeech": [
+          "浊音"
+        ],
+        "sourcePartOfSpeech": [],
+        "meaningZh": "罗马音：gi",
+        "examples": [],
+        "tables": [
+          {
+            "title": "读音对照",
+            "headers": [
+              "平假名",
+              "片假名",
+              "罗马音"
+            ],
+            "rows": [
+              [
+                "ぎ",
+                "ギ",
+                "gi"
+              ]
+            ]
+          }
+        ],
+        "search": {
+          "meaningZh": [
+            "gi",
+            "浊音"
+          ],
+          "kana": [
+            "ぎ",
+            "ギ"
+          ],
+          "written": [
+            "ぎ",
+            "ギ",
+            "gi"
+          ]
+        },
+        "notes": [
+          "在か、さ、た、は行假名的右上方加浊点「゛」，形成浊音。常见读音变化：か行→が行、さ行→ざ行、た行→だ行、は行→ば行。例：か→が、し→じ。"
+        ]
+      },
+      {
+        "id": "gojuon-049",
+        "sourceId": "",
+        "book": "gojuon",
+        "level": "基础",
+        "kind": "vocabulary",
+        "term": "ぐ / グ",
+        "reading": "ぐ",
+        "writtenForms": [
+          "ぐ",
+          "グ",
+          "gu"
+        ],
+        "partOfSpeech": [
+          "浊音"
+        ],
+        "sourcePartOfSpeech": [],
+        "meaningZh": "罗马音：gu",
+        "examples": [],
+        "tables": [
+          {
+            "title": "读音对照",
+            "headers": [
+              "平假名",
+              "片假名",
+              "罗马音"
+            ],
+            "rows": [
+              [
+                "ぐ",
+                "グ",
+                "gu"
+              ]
+            ]
+          }
+        ],
+        "search": {
+          "meaningZh": [
+            "gu",
+            "浊音"
+          ],
+          "kana": [
+            "ぐ",
+            "グ"
+          ],
+          "written": [
+            "ぐ",
+            "グ",
+            "gu"
+          ]
+        },
+        "notes": [
+          "在か、さ、た、は行假名的右上方加浊点「゛」，形成浊音。常见读音变化：か行→が行、さ行→ざ行、た行→だ行、は行→ば行。例：か→が、し→じ。"
+        ]
+      },
+      {
+        "id": "gojuon-050",
+        "sourceId": "",
+        "book": "gojuon",
+        "level": "基础",
+        "kind": "vocabulary",
+        "term": "げ / ゲ",
+        "reading": "げ",
+        "writtenForms": [
+          "げ",
+          "ゲ",
+          "ge"
+        ],
+        "partOfSpeech": [
+          "浊音"
+        ],
+        "sourcePartOfSpeech": [],
+        "meaningZh": "罗马音：ge",
+        "examples": [],
+        "tables": [
+          {
+            "title": "读音对照",
+            "headers": [
+              "平假名",
+              "片假名",
+              "罗马音"
+            ],
+            "rows": [
+              [
+                "げ",
+                "ゲ",
+                "ge"
+              ]
+            ]
+          }
+        ],
+        "search": {
+          "meaningZh": [
+            "ge",
+            "浊音"
+          ],
+          "kana": [
+            "げ",
+            "ゲ"
+          ],
+          "written": [
+            "げ",
+            "ゲ",
+            "ge"
+          ]
+        },
+        "notes": [
+          "在か、さ、た、は行假名的右上方加浊点「゛」，形成浊音。常见读音变化：か行→が行、さ行→ざ行、た行→だ行、は行→ば行。例：か→が、し→じ。"
+        ]
+      },
+      {
+        "id": "gojuon-051",
+        "sourceId": "",
+        "book": "gojuon",
+        "level": "基础",
+        "kind": "vocabulary",
+        "term": "ご / ゴ",
+        "reading": "ご",
+        "writtenForms": [
+          "ご",
+          "ゴ",
+          "go"
+        ],
+        "partOfSpeech": [
+          "浊音"
+        ],
+        "sourcePartOfSpeech": [],
+        "meaningZh": "罗马音：go",
+        "examples": [],
+        "tables": [
+          {
+            "title": "读音对照",
+            "headers": [
+              "平假名",
+              "片假名",
+              "罗马音"
+            ],
+            "rows": [
+              [
+                "ご",
+                "ゴ",
+                "go"
+              ]
+            ]
+          }
+        ],
+        "search": {
+          "meaningZh": [
+            "go",
+            "浊音"
+          ],
+          "kana": [
+            "ご",
+            "ゴ"
+          ],
+          "written": [
+            "ご",
+            "ゴ",
+            "go"
+          ]
+        },
+        "notes": [
+          "在か、さ、た、は行假名的右上方加浊点「゛」，形成浊音。常见读音变化：か行→が行、さ行→ざ行、た行→だ行、は行→ば行。例：か→が、し→じ。"
+        ]
+      },
+      {
+        "id": "gojuon-052",
+        "sourceId": "",
+        "book": "gojuon",
+        "level": "基础",
+        "kind": "vocabulary",
+        "term": "ざ / ザ",
+        "reading": "ざ",
+        "writtenForms": [
+          "ざ",
+          "ザ",
+          "za"
+        ],
+        "partOfSpeech": [
+          "浊音"
+        ],
+        "sourcePartOfSpeech": [],
+        "meaningZh": "罗马音：za",
+        "examples": [],
+        "tables": [
+          {
+            "title": "读音对照",
+            "headers": [
+              "平假名",
+              "片假名",
+              "罗马音"
+            ],
+            "rows": [
+              [
+                "ざ",
+                "ザ",
+                "za"
+              ]
+            ]
+          }
+        ],
+        "search": {
+          "meaningZh": [
+            "za",
+            "浊音"
+          ],
+          "kana": [
+            "ざ",
+            "ザ"
+          ],
+          "written": [
+            "ざ",
+            "ザ",
+            "za"
+          ]
+        },
+        "notes": [
+          "在か、さ、た、は行假名的右上方加浊点「゛」，形成浊音。常见读音变化：か行→が行、さ行→ざ行、た行→だ行、は行→ば行。例：か→が、し→じ。"
+        ]
+      },
+      {
+        "id": "gojuon-053",
+        "sourceId": "",
+        "book": "gojuon",
+        "level": "基础",
+        "kind": "vocabulary",
+        "term": "じ / ジ",
+        "reading": "じ",
+        "writtenForms": [
+          "じ",
+          "ジ",
+          "ji"
+        ],
+        "partOfSpeech": [
+          "浊音"
+        ],
+        "sourcePartOfSpeech": [],
+        "meaningZh": "罗马音：ji",
+        "examples": [],
+        "tables": [
+          {
+            "title": "读音对照",
+            "headers": [
+              "平假名",
+              "片假名",
+              "罗马音"
+            ],
+            "rows": [
+              [
+                "じ",
+                "ジ",
+                "ji"
+              ]
+            ]
+          }
+        ],
+        "search": {
+          "meaningZh": [
+            "ji",
+            "浊音"
+          ],
+          "kana": [
+            "じ",
+            "ジ"
+          ],
+          "written": [
+            "じ",
+            "ジ",
+            "ji"
+          ]
+        },
+        "notes": [
+          "在か、さ、た、は行假名的右上方加浊点「゛」，形成浊音。常见读音变化：か行→が行、さ行→ざ行、た行→だ行、は行→ば行。例：か→が、し→じ。"
+        ]
+      },
+      {
+        "id": "gojuon-054",
+        "sourceId": "",
+        "book": "gojuon",
+        "level": "基础",
+        "kind": "vocabulary",
+        "term": "ず / ズ",
+        "reading": "ず",
+        "writtenForms": [
+          "ず",
+          "ズ",
+          "zu"
+        ],
+        "partOfSpeech": [
+          "浊音"
+        ],
+        "sourcePartOfSpeech": [],
+        "meaningZh": "罗马音：zu",
+        "examples": [],
+        "tables": [
+          {
+            "title": "读音对照",
+            "headers": [
+              "平假名",
+              "片假名",
+              "罗马音"
+            ],
+            "rows": [
+              [
+                "ず",
+                "ズ",
+                "zu"
+              ]
+            ]
+          }
+        ],
+        "search": {
+          "meaningZh": [
+            "zu",
+            "浊音"
+          ],
+          "kana": [
+            "ず",
+            "ズ"
+          ],
+          "written": [
+            "ず",
+            "ズ",
+            "zu"
+          ]
+        },
+        "notes": [
+          "在か、さ、た、は行假名的右上方加浊点「゛」，形成浊音。常见读音变化：か行→が行、さ行→ざ行、た行→だ行、は行→ば行。例：か→が、し→じ。"
+        ]
+      },
+      {
+        "id": "gojuon-055",
+        "sourceId": "",
+        "book": "gojuon",
+        "level": "基础",
+        "kind": "vocabulary",
+        "term": "ぜ / ゼ",
+        "reading": "ぜ",
+        "writtenForms": [
+          "ぜ",
+          "ゼ",
+          "ze"
+        ],
+        "partOfSpeech": [
+          "浊音"
+        ],
+        "sourcePartOfSpeech": [],
+        "meaningZh": "罗马音：ze",
+        "examples": [],
+        "tables": [
+          {
+            "title": "读音对照",
+            "headers": [
+              "平假名",
+              "片假名",
+              "罗马音"
+            ],
+            "rows": [
+              [
+                "ぜ",
+                "ゼ",
+                "ze"
+              ]
+            ]
+          }
+        ],
+        "search": {
+          "meaningZh": [
+            "ze",
+            "浊音"
+          ],
+          "kana": [
+            "ぜ",
+            "ゼ"
+          ],
+          "written": [
+            "ぜ",
+            "ゼ",
+            "ze"
+          ]
+        },
+        "notes": [
+          "在か、さ、た、は行假名的右上方加浊点「゛」，形成浊音。常见读音变化：か行→が行、さ行→ざ行、た行→だ行、は行→ば行。例：か→が、し→じ。"
+        ]
+      },
+      {
+        "id": "gojuon-056",
+        "sourceId": "",
+        "book": "gojuon",
+        "level": "基础",
+        "kind": "vocabulary",
+        "term": "ぞ / ゾ",
+        "reading": "ぞ",
+        "writtenForms": [
+          "ぞ",
+          "ゾ",
+          "zo"
+        ],
+        "partOfSpeech": [
+          "浊音"
+        ],
+        "sourcePartOfSpeech": [],
+        "meaningZh": "罗马音：zo",
+        "examples": [],
+        "tables": [
+          {
+            "title": "读音对照",
+            "headers": [
+              "平假名",
+              "片假名",
+              "罗马音"
+            ],
+            "rows": [
+              [
+                "ぞ",
+                "ゾ",
+                "zo"
+              ]
+            ]
+          }
+        ],
+        "search": {
+          "meaningZh": [
+            "zo",
+            "浊音"
+          ],
+          "kana": [
+            "ぞ",
+            "ゾ"
+          ],
+          "written": [
+            "ぞ",
+            "ゾ",
+            "zo"
+          ]
+        },
+        "notes": [
+          "在か、さ、た、は行假名的右上方加浊点「゛」，形成浊音。常见读音变化：か行→が行、さ行→ざ行、た行→だ行、は行→ば行。例：か→が、し→じ。"
+        ]
+      },
+      {
+        "id": "gojuon-057",
+        "sourceId": "",
+        "book": "gojuon",
+        "level": "基础",
+        "kind": "vocabulary",
+        "term": "だ / ダ",
+        "reading": "だ",
+        "writtenForms": [
+          "だ",
+          "ダ",
+          "da"
+        ],
+        "partOfSpeech": [
+          "浊音"
+        ],
+        "sourcePartOfSpeech": [],
+        "meaningZh": "罗马音：da",
+        "examples": [],
+        "tables": [
+          {
+            "title": "读音对照",
+            "headers": [
+              "平假名",
+              "片假名",
+              "罗马音"
+            ],
+            "rows": [
+              [
+                "だ",
+                "ダ",
+                "da"
+              ]
+            ]
+          }
+        ],
+        "search": {
+          "meaningZh": [
+            "da",
+            "浊音"
+          ],
+          "kana": [
+            "だ",
+            "ダ"
+          ],
+          "written": [
+            "だ",
+            "ダ",
+            "da"
+          ]
+        },
+        "notes": [
+          "在か、さ、た、は行假名的右上方加浊点「゛」，形成浊音。常见读音变化：か行→が行、さ行→ざ行、た行→だ行、は行→ば行。例：か→が、し→じ。"
+        ]
+      },
+      {
+        "id": "gojuon-058",
+        "sourceId": "",
+        "book": "gojuon",
+        "level": "基础",
+        "kind": "vocabulary",
+        "term": "ぢ / ヂ",
+        "reading": "ぢ",
+        "writtenForms": [
+          "ぢ",
+          "ヂ",
+          "ji*"
+        ],
+        "partOfSpeech": [
+          "浊音"
+        ],
+        "sourcePartOfSpeech": [],
+        "meaningZh": "罗马音：ji*",
+        "examples": [],
+        "tables": [
+          {
+            "title": "读音对照",
+            "headers": [
+              "平假名",
+              "片假名",
+              "罗马音"
+            ],
+            "rows": [
+              [
+                "ぢ",
+                "ヂ",
+                "ji*"
+              ]
+            ]
+          }
+        ],
+        "search": {
+          "meaningZh": [
+            "ji*",
+            "浊音"
+          ],
+          "kana": [
+            "ぢ",
+            "ヂ"
+          ],
+          "written": [
+            "ぢ",
+            "ヂ",
+            "ji*"
+          ]
+        },
+        "notes": [
+          "在か、さ、た、は行假名的右上方加浊点「゛」，形成浊音。常见读音变化：か行→が行、さ行→ざ行、た行→だ行、は行→ば行。例：か→が、し→じ。"
+        ]
+      },
+      {
+        "id": "gojuon-059",
+        "sourceId": "",
+        "book": "gojuon",
+        "level": "基础",
+        "kind": "vocabulary",
+        "term": "づ / ヅ",
+        "reading": "づ",
+        "writtenForms": [
+          "づ",
+          "ヅ",
+          "zu*"
+        ],
+        "partOfSpeech": [
+          "浊音"
+        ],
+        "sourcePartOfSpeech": [],
+        "meaningZh": "罗马音：zu*",
+        "examples": [],
+        "tables": [
+          {
+            "title": "读音对照",
+            "headers": [
+              "平假名",
+              "片假名",
+              "罗马音"
+            ],
+            "rows": [
+              [
+                "づ",
+                "ヅ",
+                "zu*"
+              ]
+            ]
+          }
+        ],
+        "search": {
+          "meaningZh": [
+            "zu*",
+            "浊音"
+          ],
+          "kana": [
+            "づ",
+            "ヅ"
+          ],
+          "written": [
+            "づ",
+            "ヅ",
+            "zu*"
+          ]
+        },
+        "notes": [
+          "在か、さ、た、は行假名的右上方加浊点「゛」，形成浊音。常见读音变化：か行→が行、さ行→ざ行、た行→だ行、は行→ば行。例：か→が、し→じ。"
+        ]
+      },
+      {
+        "id": "gojuon-060",
+        "sourceId": "",
+        "book": "gojuon",
+        "level": "基础",
+        "kind": "vocabulary",
+        "term": "で / デ",
+        "reading": "で",
+        "writtenForms": [
+          "で",
+          "デ",
+          "de"
+        ],
+        "partOfSpeech": [
+          "浊音"
+        ],
+        "sourcePartOfSpeech": [],
+        "meaningZh": "罗马音：de",
+        "examples": [],
+        "tables": [
+          {
+            "title": "读音对照",
+            "headers": [
+              "平假名",
+              "片假名",
+              "罗马音"
+            ],
+            "rows": [
+              [
+                "で",
+                "デ",
+                "de"
+              ]
+            ]
+          }
+        ],
+        "search": {
+          "meaningZh": [
+            "de",
+            "浊音"
+          ],
+          "kana": [
+            "で",
+            "デ"
+          ],
+          "written": [
+            "で",
+            "デ",
+            "de"
+          ]
+        },
+        "notes": [
+          "在か、さ、た、は行假名的右上方加浊点「゛」，形成浊音。常见读音变化：か行→が行、さ行→ざ行、た行→だ行、は行→ば行。例：か→が、し→じ。"
+        ]
+      },
+      {
+        "id": "gojuon-061",
+        "sourceId": "",
+        "book": "gojuon",
+        "level": "基础",
+        "kind": "vocabulary",
+        "term": "ど / ド",
+        "reading": "ど",
+        "writtenForms": [
+          "ど",
+          "ド",
+          "do"
+        ],
+        "partOfSpeech": [
+          "浊音"
+        ],
+        "sourcePartOfSpeech": [],
+        "meaningZh": "罗马音：do",
+        "examples": [],
+        "tables": [
+          {
+            "title": "读音对照",
+            "headers": [
+              "平假名",
+              "片假名",
+              "罗马音"
+            ],
+            "rows": [
+              [
+                "ど",
+                "ド",
+                "do"
+              ]
+            ]
+          }
+        ],
+        "search": {
+          "meaningZh": [
+            "do",
+            "浊音"
+          ],
+          "kana": [
+            "ど",
+            "ド"
+          ],
+          "written": [
+            "ど",
+            "ド",
+            "do"
+          ]
+        },
+        "notes": [
+          "在か、さ、た、は行假名的右上方加浊点「゛」，形成浊音。常见读音变化：か行→が行、さ行→ざ行、た行→だ行、は行→ば行。例：か→が、し→じ。"
+        ]
+      },
+      {
+        "id": "gojuon-062",
+        "sourceId": "",
+        "book": "gojuon",
+        "level": "基础",
+        "kind": "vocabulary",
+        "term": "ば / バ",
+        "reading": "ば",
+        "writtenForms": [
+          "ば",
+          "バ",
+          "ba"
+        ],
+        "partOfSpeech": [
+          "浊音"
+        ],
+        "sourcePartOfSpeech": [],
+        "meaningZh": "罗马音：ba",
+        "examples": [],
+        "tables": [
+          {
+            "title": "读音对照",
+            "headers": [
+              "平假名",
+              "片假名",
+              "罗马音"
+            ],
+            "rows": [
+              [
+                "ば",
+                "バ",
+                "ba"
+              ]
+            ]
+          }
+        ],
+        "search": {
+          "meaningZh": [
+            "ba",
+            "浊音"
+          ],
+          "kana": [
+            "ば",
+            "バ"
+          ],
+          "written": [
+            "ば",
+            "バ",
+            "ba"
+          ]
+        },
+        "notes": [
+          "在か、さ、た、は行假名的右上方加浊点「゛」，形成浊音。常见读音变化：か行→が行、さ行→ざ行、た行→だ行、は行→ば行。例：か→が、し→じ。"
+        ]
+      },
+      {
+        "id": "gojuon-063",
+        "sourceId": "",
+        "book": "gojuon",
+        "level": "基础",
+        "kind": "vocabulary",
+        "term": "び / ビ",
+        "reading": "び",
+        "writtenForms": [
+          "び",
+          "ビ",
+          "bi"
+        ],
+        "partOfSpeech": [
+          "浊音"
+        ],
+        "sourcePartOfSpeech": [],
+        "meaningZh": "罗马音：bi",
+        "examples": [],
+        "tables": [
+          {
+            "title": "读音对照",
+            "headers": [
+              "平假名",
+              "片假名",
+              "罗马音"
+            ],
+            "rows": [
+              [
+                "び",
+                "ビ",
+                "bi"
+              ]
+            ]
+          }
+        ],
+        "search": {
+          "meaningZh": [
+            "bi",
+            "浊音"
+          ],
+          "kana": [
+            "び",
+            "ビ"
+          ],
+          "written": [
+            "び",
+            "ビ",
+            "bi"
+          ]
+        },
+        "notes": [
+          "在か、さ、た、は行假名的右上方加浊点「゛」，形成浊音。常见读音变化：か行→が行、さ行→ざ行、た行→だ行、は行→ば行。例：か→が、し→じ。"
+        ]
+      },
+      {
+        "id": "gojuon-064",
+        "sourceId": "",
+        "book": "gojuon",
+        "level": "基础",
+        "kind": "vocabulary",
+        "term": "ぶ / ブ",
+        "reading": "ぶ",
+        "writtenForms": [
+          "ぶ",
+          "ブ",
+          "bu"
+        ],
+        "partOfSpeech": [
+          "浊音"
+        ],
+        "sourcePartOfSpeech": [],
+        "meaningZh": "罗马音：bu",
+        "examples": [],
+        "tables": [
+          {
+            "title": "读音对照",
+            "headers": [
+              "平假名",
+              "片假名",
+              "罗马音"
+            ],
+            "rows": [
+              [
+                "ぶ",
+                "ブ",
+                "bu"
+              ]
+            ]
+          }
+        ],
+        "search": {
+          "meaningZh": [
+            "bu",
+            "浊音"
+          ],
+          "kana": [
+            "ぶ",
+            "ブ"
+          ],
+          "written": [
+            "ぶ",
+            "ブ",
+            "bu"
+          ]
+        },
+        "notes": [
+          "在か、さ、た、は行假名的右上方加浊点「゛」，形成浊音。常见读音变化：か行→が行、さ行→ざ行、た行→だ行、は行→ば行。例：か→が、し→じ。"
+        ]
+      },
+      {
+        "id": "gojuon-065",
+        "sourceId": "",
+        "book": "gojuon",
+        "level": "基础",
+        "kind": "vocabulary",
+        "term": "べ / ベ",
+        "reading": "べ",
+        "writtenForms": [
+          "べ",
+          "ベ",
+          "be"
+        ],
+        "partOfSpeech": [
+          "浊音"
+        ],
+        "sourcePartOfSpeech": [],
+        "meaningZh": "罗马音：be",
+        "examples": [],
+        "tables": [
+          {
+            "title": "读音对照",
+            "headers": [
+              "平假名",
+              "片假名",
+              "罗马音"
+            ],
+            "rows": [
+              [
+                "べ",
+                "ベ",
+                "be"
+              ]
+            ]
+          }
+        ],
+        "search": {
+          "meaningZh": [
+            "be",
+            "浊音"
+          ],
+          "kana": [
+            "べ",
+            "ベ"
+          ],
+          "written": [
+            "べ",
+            "ベ",
+            "be"
+          ]
+        },
+        "notes": [
+          "在か、さ、た、は行假名的右上方加浊点「゛」，形成浊音。常见读音变化：か行→が行、さ行→ざ行、た行→だ行、は行→ば行。例：か→が、し→じ。"
+        ]
+      },
+      {
+        "id": "gojuon-066",
+        "sourceId": "",
+        "book": "gojuon",
+        "level": "基础",
+        "kind": "vocabulary",
+        "term": "ぼ / ボ",
+        "reading": "ぼ",
+        "writtenForms": [
+          "ぼ",
+          "ボ",
+          "bo"
+        ],
+        "partOfSpeech": [
+          "浊音"
+        ],
+        "sourcePartOfSpeech": [],
+        "meaningZh": "罗马音：bo",
+        "examples": [],
+        "tables": [
+          {
+            "title": "读音对照",
+            "headers": [
+              "平假名",
+              "片假名",
+              "罗马音"
+            ],
+            "rows": [
+              [
+                "ぼ",
+                "ボ",
+                "bo"
+              ]
+            ]
+          }
+        ],
+        "search": {
+          "meaningZh": [
+            "bo",
+            "浊音"
+          ],
+          "kana": [
+            "ぼ",
+            "ボ"
+          ],
+          "written": [
+            "ぼ",
+            "ボ",
+            "bo"
+          ]
+        },
+        "notes": [
+          "在か、さ、た、は行假名的右上方加浊点「゛」，形成浊音。常见读音变化：か行→が行、さ行→ざ行、た行→だ行、は行→ば行。例：か→が、し→じ。"
+        ]
+      },
+      {
+        "id": "gojuon-067",
+        "sourceId": "",
+        "book": "gojuon",
+        "level": "基础",
+        "kind": "vocabulary",
+        "term": "ぱ / パ",
+        "reading": "ぱ",
+        "writtenForms": [
+          "ぱ",
+          "パ",
+          "pa"
+        ],
+        "partOfSpeech": [
+          "半浊音"
+        ],
+        "sourcePartOfSpeech": [],
+        "meaningZh": "罗马音：pa",
+        "examples": [],
+        "tables": [
+          {
+            "title": "读音对照",
+            "headers": [
+              "平假名",
+              "片假名",
+              "罗马音"
+            ],
+            "rows": [
+              [
+                "ぱ",
+                "パ",
+                "pa"
+              ]
+            ]
+          }
+        ],
+        "search": {
+          "meaningZh": [
+            "pa",
+            "半浊音"
+          ],
+          "kana": [
+            "ぱ",
+            "パ"
+          ],
+          "written": [
+            "ぱ",
+            "パ",
+            "pa"
+          ]
+        },
+        "notes": [
+          "在は行假名右上方加半浊点「゜」，形成ぱ行。常见于外来语和拟声词。例：パン（面包）、ぴかぴか（闪闪发亮）。"
+        ]
+      },
+      {
+        "id": "gojuon-068",
+        "sourceId": "",
+        "book": "gojuon",
+        "level": "基础",
+        "kind": "vocabulary",
+        "term": "ぴ / ピ",
+        "reading": "ぴ",
+        "writtenForms": [
+          "ぴ",
+          "ピ",
+          "pi"
+        ],
+        "partOfSpeech": [
+          "半浊音"
+        ],
+        "sourcePartOfSpeech": [],
+        "meaningZh": "罗马音：pi",
+        "examples": [],
+        "tables": [
+          {
+            "title": "读音对照",
+            "headers": [
+              "平假名",
+              "片假名",
+              "罗马音"
+            ],
+            "rows": [
+              [
+                "ぴ",
+                "ピ",
+                "pi"
+              ]
+            ]
+          }
+        ],
+        "search": {
+          "meaningZh": [
+            "pi",
+            "半浊音"
+          ],
+          "kana": [
+            "ぴ",
+            "ピ"
+          ],
+          "written": [
+            "ぴ",
+            "ピ",
+            "pi"
+          ]
+        },
+        "notes": [
+          "在は行假名右上方加半浊点「゜」，形成ぱ行。常见于外来语和拟声词。例：パン（面包）、ぴかぴか（闪闪发亮）。"
+        ]
+      },
+      {
+        "id": "gojuon-069",
+        "sourceId": "",
+        "book": "gojuon",
+        "level": "基础",
+        "kind": "vocabulary",
+        "term": "ぷ / プ",
+        "reading": "ぷ",
+        "writtenForms": [
+          "ぷ",
+          "プ",
+          "pu"
+        ],
+        "partOfSpeech": [
+          "半浊音"
+        ],
+        "sourcePartOfSpeech": [],
+        "meaningZh": "罗马音：pu",
+        "examples": [],
+        "tables": [
+          {
+            "title": "读音对照",
+            "headers": [
+              "平假名",
+              "片假名",
+              "罗马音"
+            ],
+            "rows": [
+              [
+                "ぷ",
+                "プ",
+                "pu"
+              ]
+            ]
+          }
+        ],
+        "search": {
+          "meaningZh": [
+            "pu",
+            "半浊音"
+          ],
+          "kana": [
+            "ぷ",
+            "プ"
+          ],
+          "written": [
+            "ぷ",
+            "プ",
+            "pu"
+          ]
+        },
+        "notes": [
+          "在は行假名右上方加半浊点「゜」，形成ぱ行。常见于外来语和拟声词。例：パン（面包）、ぴかぴか（闪闪发亮）。"
+        ]
+      },
+      {
+        "id": "gojuon-070",
+        "sourceId": "",
+        "book": "gojuon",
+        "level": "基础",
+        "kind": "vocabulary",
+        "term": "ぺ / ペ",
+        "reading": "ぺ",
+        "writtenForms": [
+          "ぺ",
+          "ペ",
+          "pe"
+        ],
+        "partOfSpeech": [
+          "半浊音"
+        ],
+        "sourcePartOfSpeech": [],
+        "meaningZh": "罗马音：pe",
+        "examples": [],
+        "tables": [
+          {
+            "title": "读音对照",
+            "headers": [
+              "平假名",
+              "片假名",
+              "罗马音"
+            ],
+            "rows": [
+              [
+                "ぺ",
+                "ペ",
+                "pe"
+              ]
+            ]
+          }
+        ],
+        "search": {
+          "meaningZh": [
+            "pe",
+            "半浊音"
+          ],
+          "kana": [
+            "ぺ",
+            "ペ"
+          ],
+          "written": [
+            "ぺ",
+            "ペ",
+            "pe"
+          ]
+        },
+        "notes": [
+          "在は行假名右上方加半浊点「゜」，形成ぱ行。常见于外来语和拟声词。例：パン（面包）、ぴかぴか（闪闪发亮）。"
+        ]
+      },
+      {
+        "id": "gojuon-071",
+        "sourceId": "",
+        "book": "gojuon",
+        "level": "基础",
+        "kind": "vocabulary",
+        "term": "ぽ / ポ",
+        "reading": "ぽ",
+        "writtenForms": [
+          "ぽ",
+          "ポ",
+          "po"
+        ],
+        "partOfSpeech": [
+          "半浊音"
+        ],
+        "sourcePartOfSpeech": [],
+        "meaningZh": "罗马音：po",
+        "examples": [],
+        "tables": [
+          {
+            "title": "读音对照",
+            "headers": [
+              "平假名",
+              "片假名",
+              "罗马音"
+            ],
+            "rows": [
+              [
+                "ぽ",
+                "ポ",
+                "po"
+              ]
+            ]
+          }
+        ],
+        "search": {
+          "meaningZh": [
+            "po",
+            "半浊音"
+          ],
+          "kana": [
+            "ぽ",
+            "ポ"
+          ],
+          "written": [
+            "ぽ",
+            "ポ",
+            "po"
+          ]
+        },
+        "notes": [
+          "在は行假名右上方加半浊点「゜」，形成ぱ行。常见于外来语和拟声词。例：パン（面包）、ぴかぴか（闪闪发亮）。"
+        ]
+      },
+      {
+        "id": "gojuon-072",
+        "sourceId": "",
+        "book": "gojuon",
+        "level": "基础",
+        "kind": "vocabulary",
+        "term": "きゃ / キャ",
+        "reading": "きゃ",
+        "writtenForms": [
+          "きゃ",
+          "キャ",
+          "ka"
+        ],
+        "partOfSpeech": [
+          "拗音"
+        ],
+        "sourcePartOfSpeech": [],
+        "meaningZh": "罗马音：ka",
+        "examples": [],
+        "tables": [
+          {
+            "title": "读音对照",
+            "headers": [
+              "平假名",
+              "片假名",
+              "罗马音"
+            ],
+            "rows": [
+              [
+                "きゃ",
+                "キャ",
+                "ka"
+              ]
+            ]
+          }
+        ],
+        "search": {
+          "meaningZh": [
+            "ka",
+            "拗音"
+          ],
+          "kana": [
+            "きゃ",
+            "キャ"
+          ],
+          "written": [
+            "きゃ",
+            "キャ",
+            "ka"
+          ]
+        },
+        "notes": [
+          "由い段假名与小写「ゃ／ゅ／ょ」（片假名「ャ／ュ／ョ」）组合，合起来读一拍。例：き＋ゃ→きゃ（kya），不能读成两个完整音节 ki-ya。"
+        ]
+      },
+      {
+        "id": "gojuon-073",
+        "sourceId": "",
+        "book": "gojuon",
+        "level": "基础",
+        "kind": "vocabulary",
+        "term": "きゅ / キュ",
+        "reading": "きゅ",
+        "writtenForms": [
+          "きゅ",
+          "キュ",
+          "ku"
+        ],
+        "partOfSpeech": [
+          "拗音"
+        ],
+        "sourcePartOfSpeech": [],
+        "meaningZh": "罗马音：ku",
+        "examples": [],
+        "tables": [
+          {
+            "title": "读音对照",
+            "headers": [
+              "平假名",
+              "片假名",
+              "罗马音"
+            ],
+            "rows": [
+              [
+                "きゅ",
+                "キュ",
+                "ku"
+              ]
+            ]
+          }
+        ],
+        "search": {
+          "meaningZh": [
+            "ku",
+            "拗音"
+          ],
+          "kana": [
+            "きゅ",
+            "キュ"
+          ],
+          "written": [
+            "きゅ",
+            "キュ",
+            "ku"
+          ]
+        },
+        "notes": [
+          "由い段假名与小写「ゃ／ゅ／ょ」（片假名「ャ／ュ／ョ」）组合，合起来读一拍。例：き＋ゃ→きゃ（kya），不能读成两个完整音节 ki-ya。"
+        ]
+      },
+      {
+        "id": "gojuon-074",
+        "sourceId": "",
+        "book": "gojuon",
+        "level": "基础",
+        "kind": "vocabulary",
+        "term": "きょ / キョ",
+        "reading": "きょ",
+        "writtenForms": [
+          "きょ",
+          "キョ",
+          "ko"
+        ],
+        "partOfSpeech": [
+          "拗音"
+        ],
+        "sourcePartOfSpeech": [],
+        "meaningZh": "罗马音：ko",
+        "examples": [],
+        "tables": [
+          {
+            "title": "读音对照",
+            "headers": [
+              "平假名",
+              "片假名",
+              "罗马音"
+            ],
+            "rows": [
+              [
+                "きょ",
+                "キョ",
+                "ko"
+              ]
+            ]
+          }
+        ],
+        "search": {
+          "meaningZh": [
+            "ko",
+            "拗音"
+          ],
+          "kana": [
+            "きょ",
+            "キョ"
+          ],
+          "written": [
+            "きょ",
+            "キョ",
+            "ko"
+          ]
+        },
+        "notes": [
+          "由い段假名与小写「ゃ／ゅ／ょ」（片假名「ャ／ュ／ョ」）组合，合起来读一拍。例：き＋ゃ→きゃ（kya），不能读成两个完整音节 ki-ya。"
+        ]
+      },
+      {
+        "id": "gojuon-075",
+        "sourceId": "",
+        "book": "gojuon",
+        "level": "基础",
+        "kind": "vocabulary",
+        "term": "しゃ / シャ",
+        "reading": "しゃ",
+        "writtenForms": [
+          "しゃ",
+          "シャ",
+          "sha"
+        ],
+        "partOfSpeech": [
+          "拗音"
+        ],
+        "sourcePartOfSpeech": [],
+        "meaningZh": "罗马音：sha",
+        "examples": [],
+        "tables": [
+          {
+            "title": "读音对照",
+            "headers": [
+              "平假名",
+              "片假名",
+              "罗马音"
+            ],
+            "rows": [
+              [
+                "しゃ",
+                "シャ",
+                "sha"
+              ]
+            ]
+          }
+        ],
+        "search": {
+          "meaningZh": [
+            "sha",
+            "拗音"
+          ],
+          "kana": [
+            "しゃ",
+            "シャ"
+          ],
+          "written": [
+            "しゃ",
+            "シャ",
+            "sha"
+          ]
+        },
+        "notes": [
+          "由い段假名与小写「ゃ／ゅ／ょ」（片假名「ャ／ュ／ョ」）组合，合起来读一拍。例：き＋ゃ→きゃ（kya），不能读成两个完整音节 ki-ya。"
+        ]
+      },
+      {
+        "id": "gojuon-076",
+        "sourceId": "",
+        "book": "gojuon",
+        "level": "基础",
+        "kind": "vocabulary",
+        "term": "しゅ / シュ",
+        "reading": "しゅ",
+        "writtenForms": [
+          "しゅ",
+          "シュ",
+          "shu"
+        ],
+        "partOfSpeech": [
+          "拗音"
+        ],
+        "sourcePartOfSpeech": [],
+        "meaningZh": "罗马音：shu",
+        "examples": [],
+        "tables": [
+          {
+            "title": "读音对照",
+            "headers": [
+              "平假名",
+              "片假名",
+              "罗马音"
+            ],
+            "rows": [
+              [
+                "しゅ",
+                "シュ",
+                "shu"
+              ]
+            ]
+          }
+        ],
+        "search": {
+          "meaningZh": [
+            "shu",
+            "拗音"
+          ],
+          "kana": [
+            "しゅ",
+            "シュ"
+          ],
+          "written": [
+            "しゅ",
+            "シュ",
+            "shu"
+          ]
+        },
+        "notes": [
+          "由い段假名与小写「ゃ／ゅ／ょ」（片假名「ャ／ュ／ョ」）组合，合起来读一拍。例：き＋ゃ→きゃ（kya），不能读成两个完整音节 ki-ya。"
+        ]
+      },
+      {
+        "id": "gojuon-077",
+        "sourceId": "",
+        "book": "gojuon",
+        "level": "基础",
+        "kind": "vocabulary",
+        "term": "しょ / ショ",
+        "reading": "しょ",
+        "writtenForms": [
+          "しょ",
+          "ショ",
+          "sho"
+        ],
+        "partOfSpeech": [
+          "拗音"
+        ],
+        "sourcePartOfSpeech": [],
+        "meaningZh": "罗马音：sho",
+        "examples": [],
+        "tables": [
+          {
+            "title": "读音对照",
+            "headers": [
+              "平假名",
+              "片假名",
+              "罗马音"
+            ],
+            "rows": [
+              [
+                "しょ",
+                "ショ",
+                "sho"
+              ]
+            ]
+          }
+        ],
+        "search": {
+          "meaningZh": [
+            "sho",
+            "拗音"
+          ],
+          "kana": [
+            "しょ",
+            "ショ"
+          ],
+          "written": [
+            "しょ",
+            "ショ",
+            "sho"
+          ]
+        },
+        "notes": [
+          "由い段假名与小写「ゃ／ゅ／ょ」（片假名「ャ／ュ／ョ」）组合，合起来读一拍。例：き＋ゃ→きゃ（kya），不能读成两个完整音节 ki-ya。"
+        ]
+      },
+      {
+        "id": "gojuon-078",
+        "sourceId": "",
+        "book": "gojuon",
+        "level": "基础",
+        "kind": "vocabulary",
+        "term": "ちゃ / チャ",
+        "reading": "ちゃ",
+        "writtenForms": [
+          "ちゃ",
+          "チャ",
+          "cha"
+        ],
+        "partOfSpeech": [
+          "拗音"
+        ],
+        "sourcePartOfSpeech": [],
+        "meaningZh": "罗马音：cha",
+        "examples": [],
+        "tables": [
+          {
+            "title": "读音对照",
+            "headers": [
+              "平假名",
+              "片假名",
+              "罗马音"
+            ],
+            "rows": [
+              [
+                "ちゃ",
+                "チャ",
+                "cha"
+              ]
+            ]
+          }
+        ],
+        "search": {
+          "meaningZh": [
+            "cha",
+            "拗音"
+          ],
+          "kana": [
+            "ちゃ",
+            "チャ"
+          ],
+          "written": [
+            "ちゃ",
+            "チャ",
+            "cha"
+          ]
+        },
+        "notes": [
+          "由い段假名与小写「ゃ／ゅ／ょ」（片假名「ャ／ュ／ョ」）组合，合起来读一拍。例：き＋ゃ→きゃ（kya），不能读成两个完整音节 ki-ya。"
+        ]
+      },
+      {
+        "id": "gojuon-079",
+        "sourceId": "",
+        "book": "gojuon",
+        "level": "基础",
+        "kind": "vocabulary",
+        "term": "ちゅ / チュ",
+        "reading": "ちゅ",
+        "writtenForms": [
+          "ちゅ",
+          "チュ",
+          "chu"
+        ],
+        "partOfSpeech": [
+          "拗音"
+        ],
+        "sourcePartOfSpeech": [],
+        "meaningZh": "罗马音：chu",
+        "examples": [],
+        "tables": [
+          {
+            "title": "读音对照",
+            "headers": [
+              "平假名",
+              "片假名",
+              "罗马音"
+            ],
+            "rows": [
+              [
+                "ちゅ",
+                "チュ",
+                "chu"
+              ]
+            ]
+          }
+        ],
+        "search": {
+          "meaningZh": [
+            "chu",
+            "拗音"
+          ],
+          "kana": [
+            "ちゅ",
+            "チュ"
+          ],
+          "written": [
+            "ちゅ",
+            "チュ",
+            "chu"
+          ]
+        },
+        "notes": [
+          "由い段假名与小写「ゃ／ゅ／ょ」（片假名「ャ／ュ／ョ」）组合，合起来读一拍。例：き＋ゃ→きゃ（kya），不能读成两个完整音节 ki-ya。"
+        ]
+      },
+      {
+        "id": "gojuon-080",
+        "sourceId": "",
+        "book": "gojuon",
+        "level": "基础",
+        "kind": "vocabulary",
+        "term": "ちょ / チョ",
+        "reading": "ちょ",
+        "writtenForms": [
+          "ちょ",
+          "チョ",
+          "cho"
+        ],
+        "partOfSpeech": [
+          "拗音"
+        ],
+        "sourcePartOfSpeech": [],
+        "meaningZh": "罗马音：cho",
+        "examples": [],
+        "tables": [
+          {
+            "title": "读音对照",
+            "headers": [
+              "平假名",
+              "片假名",
+              "罗马音"
+            ],
+            "rows": [
+              [
+                "ちょ",
+                "チョ",
+                "cho"
+              ]
+            ]
+          }
+        ],
+        "search": {
+          "meaningZh": [
+            "cho",
+            "拗音"
+          ],
+          "kana": [
+            "ちょ",
+            "チョ"
+          ],
+          "written": [
+            "ちょ",
+            "チョ",
+            "cho"
+          ]
+        },
+        "notes": [
+          "由い段假名与小写「ゃ／ゅ／ょ」（片假名「ャ／ュ／ョ」）组合，合起来读一拍。例：き＋ゃ→きゃ（kya），不能读成两个完整音节 ki-ya。"
+        ]
+      },
+      {
+        "id": "gojuon-081",
+        "sourceId": "",
+        "book": "gojuon",
+        "level": "基础",
+        "kind": "vocabulary",
+        "term": "にゃ / ニャ",
+        "reading": "にゃ",
+        "writtenForms": [
+          "にゃ",
+          "ニャ",
+          "na"
+        ],
+        "partOfSpeech": [
+          "拗音"
+        ],
+        "sourcePartOfSpeech": [],
+        "meaningZh": "罗马音：na",
+        "examples": [],
+        "tables": [
+          {
+            "title": "读音对照",
+            "headers": [
+              "平假名",
+              "片假名",
+              "罗马音"
+            ],
+            "rows": [
+              [
+                "にゃ",
+                "ニャ",
+                "na"
+              ]
+            ]
+          }
+        ],
+        "search": {
+          "meaningZh": [
+            "na",
+            "拗音"
+          ],
+          "kana": [
+            "にゃ",
+            "ニャ"
+          ],
+          "written": [
+            "にゃ",
+            "ニャ",
+            "na"
+          ]
+        },
+        "notes": [
+          "由い段假名与小写「ゃ／ゅ／ょ」（片假名「ャ／ュ／ョ」）组合，合起来读一拍。例：き＋ゃ→きゃ（kya），不能读成两个完整音节 ki-ya。"
+        ]
+      },
+      {
+        "id": "gojuon-082",
+        "sourceId": "",
+        "book": "gojuon",
+        "level": "基础",
+        "kind": "vocabulary",
+        "term": "にゅ / ニュ",
+        "reading": "にゅ",
+        "writtenForms": [
+          "にゅ",
+          "ニュ",
+          "nu"
+        ],
+        "partOfSpeech": [
+          "拗音"
+        ],
+        "sourcePartOfSpeech": [],
+        "meaningZh": "罗马音：nu",
+        "examples": [],
+        "tables": [
+          {
+            "title": "读音对照",
+            "headers": [
+              "平假名",
+              "片假名",
+              "罗马音"
+            ],
+            "rows": [
+              [
+                "にゅ",
+                "ニュ",
+                "nu"
+              ]
+            ]
+          }
+        ],
+        "search": {
+          "meaningZh": [
+            "nu",
+            "拗音"
+          ],
+          "kana": [
+            "にゅ",
+            "ニュ"
+          ],
+          "written": [
+            "にゅ",
+            "ニュ",
+            "nu"
+          ]
+        },
+        "notes": [
+          "由い段假名与小写「ゃ／ゅ／ょ」（片假名「ャ／ュ／ョ」）组合，合起来读一拍。例：き＋ゃ→きゃ（kya），不能读成两个完整音节 ki-ya。"
+        ]
+      },
+      {
+        "id": "gojuon-083",
+        "sourceId": "",
+        "book": "gojuon",
+        "level": "基础",
+        "kind": "vocabulary",
+        "term": "にょ / ニョ",
+        "reading": "にょ",
+        "writtenForms": [
+          "にょ",
+          "ニョ",
+          "no"
+        ],
+        "partOfSpeech": [
+          "拗音"
+        ],
+        "sourcePartOfSpeech": [],
+        "meaningZh": "罗马音：no",
+        "examples": [],
+        "tables": [
+          {
+            "title": "读音对照",
+            "headers": [
+              "平假名",
+              "片假名",
+              "罗马音"
+            ],
+            "rows": [
+              [
+                "にょ",
+                "ニョ",
+                "no"
+              ]
+            ]
+          }
+        ],
+        "search": {
+          "meaningZh": [
+            "no",
+            "拗音"
+          ],
+          "kana": [
+            "にょ",
+            "ニョ"
+          ],
+          "written": [
+            "にょ",
+            "ニョ",
+            "no"
+          ]
+        },
+        "notes": [
+          "由い段假名与小写「ゃ／ゅ／ょ」（片假名「ャ／ュ／ョ」）组合，合起来读一拍。例：き＋ゃ→きゃ（kya），不能读成两个完整音节 ki-ya。"
+        ]
+      },
+      {
+        "id": "gojuon-084",
+        "sourceId": "",
+        "book": "gojuon",
+        "level": "基础",
+        "kind": "vocabulary",
+        "term": "ひゃ / ヒャ",
+        "reading": "ひゃ",
+        "writtenForms": [
+          "ひゃ",
+          "ヒャ",
+          "ha"
+        ],
+        "partOfSpeech": [
+          "拗音"
+        ],
+        "sourcePartOfSpeech": [],
+        "meaningZh": "罗马音：ha",
+        "examples": [],
+        "tables": [
+          {
+            "title": "读音对照",
+            "headers": [
+              "平假名",
+              "片假名",
+              "罗马音"
+            ],
+            "rows": [
+              [
+                "ひゃ",
+                "ヒャ",
+                "ha"
+              ]
+            ]
+          }
+        ],
+        "search": {
+          "meaningZh": [
+            "ha",
+            "拗音"
+          ],
+          "kana": [
+            "ひゃ",
+            "ヒャ"
+          ],
+          "written": [
+            "ひゃ",
+            "ヒャ",
+            "ha"
+          ]
+        },
+        "notes": [
+          "由い段假名与小写「ゃ／ゅ／ょ」（片假名「ャ／ュ／ョ」）组合，合起来读一拍。例：き＋ゃ→きゃ（kya），不能读成两个完整音节 ki-ya。"
+        ]
+      },
+      {
+        "id": "gojuon-085",
+        "sourceId": "",
+        "book": "gojuon",
+        "level": "基础",
+        "kind": "vocabulary",
+        "term": "ひゅ / ヒュ",
+        "reading": "ひゅ",
+        "writtenForms": [
+          "ひゅ",
+          "ヒュ",
+          "hu"
+        ],
+        "partOfSpeech": [
+          "拗音"
+        ],
+        "sourcePartOfSpeech": [],
+        "meaningZh": "罗马音：hu",
+        "examples": [],
+        "tables": [
+          {
+            "title": "读音对照",
+            "headers": [
+              "平假名",
+              "片假名",
+              "罗马音"
+            ],
+            "rows": [
+              [
+                "ひゅ",
+                "ヒュ",
+                "hu"
+              ]
+            ]
+          }
+        ],
+        "search": {
+          "meaningZh": [
+            "hu",
+            "拗音"
+          ],
+          "kana": [
+            "ひゅ",
+            "ヒュ"
+          ],
+          "written": [
+            "ひゅ",
+            "ヒュ",
+            "hu"
+          ]
+        },
+        "notes": [
+          "由い段假名与小写「ゃ／ゅ／ょ」（片假名「ャ／ュ／ョ」）组合，合起来读一拍。例：き＋ゃ→きゃ（kya），不能读成两个完整音节 ki-ya。"
+        ]
+      },
+      {
+        "id": "gojuon-086",
+        "sourceId": "",
+        "book": "gojuon",
+        "level": "基础",
+        "kind": "vocabulary",
+        "term": "ひょ / ヒョ",
+        "reading": "ひょ",
+        "writtenForms": [
+          "ひょ",
+          "ヒョ",
+          "ho"
+        ],
+        "partOfSpeech": [
+          "拗音"
+        ],
+        "sourcePartOfSpeech": [],
+        "meaningZh": "罗马音：ho",
+        "examples": [],
+        "tables": [
+          {
+            "title": "读音对照",
+            "headers": [
+              "平假名",
+              "片假名",
+              "罗马音"
+            ],
+            "rows": [
+              [
+                "ひょ",
+                "ヒョ",
+                "ho"
+              ]
+            ]
+          }
+        ],
+        "search": {
+          "meaningZh": [
+            "ho",
+            "拗音"
+          ],
+          "kana": [
+            "ひょ",
+            "ヒョ"
+          ],
+          "written": [
+            "ひょ",
+            "ヒョ",
+            "ho"
+          ]
+        },
+        "notes": [
+          "由い段假名与小写「ゃ／ゅ／ょ」（片假名「ャ／ュ／ョ」）组合，合起来读一拍。例：き＋ゃ→きゃ（kya），不能读成两个完整音节 ki-ya。"
+        ]
+      },
+      {
+        "id": "gojuon-087",
+        "sourceId": "",
+        "book": "gojuon",
+        "level": "基础",
+        "kind": "vocabulary",
+        "term": "みゃ / ミャ",
+        "reading": "みゃ",
+        "writtenForms": [
+          "みゃ",
+          "ミャ",
+          "ma"
+        ],
+        "partOfSpeech": [
+          "拗音"
+        ],
+        "sourcePartOfSpeech": [],
+        "meaningZh": "罗马音：ma",
+        "examples": [],
+        "tables": [
+          {
+            "title": "读音对照",
+            "headers": [
+              "平假名",
+              "片假名",
+              "罗马音"
+            ],
+            "rows": [
+              [
+                "みゃ",
+                "ミャ",
+                "ma"
+              ]
+            ]
+          }
+        ],
+        "search": {
+          "meaningZh": [
+            "ma",
+            "拗音"
+          ],
+          "kana": [
+            "みゃ",
+            "ミャ"
+          ],
+          "written": [
+            "みゃ",
+            "ミャ",
+            "ma"
+          ]
+        },
+        "notes": [
+          "由い段假名与小写「ゃ／ゅ／ょ」（片假名「ャ／ュ／ョ」）组合，合起来读一拍。例：き＋ゃ→きゃ（kya），不能读成两个完整音节 ki-ya。"
+        ]
+      },
+      {
+        "id": "gojuon-088",
+        "sourceId": "",
+        "book": "gojuon",
+        "level": "基础",
+        "kind": "vocabulary",
+        "term": "みゅ / ミュ",
+        "reading": "みゅ",
+        "writtenForms": [
+          "みゅ",
+          "ミュ",
+          "mu"
+        ],
+        "partOfSpeech": [
+          "拗音"
+        ],
+        "sourcePartOfSpeech": [],
+        "meaningZh": "罗马音：mu",
+        "examples": [],
+        "tables": [
+          {
+            "title": "读音对照",
+            "headers": [
+              "平假名",
+              "片假名",
+              "罗马音"
+            ],
+            "rows": [
+              [
+                "みゅ",
+                "ミュ",
+                "mu"
+              ]
+            ]
+          }
+        ],
+        "search": {
+          "meaningZh": [
+            "mu",
+            "拗音"
+          ],
+          "kana": [
+            "みゅ",
+            "ミュ"
+          ],
+          "written": [
+            "みゅ",
+            "ミュ",
+            "mu"
+          ]
+        },
+        "notes": [
+          "由い段假名与小写「ゃ／ゅ／ょ」（片假名「ャ／ュ／ョ」）组合，合起来读一拍。例：き＋ゃ→きゃ（kya），不能读成两个完整音节 ki-ya。"
+        ]
+      },
+      {
+        "id": "gojuon-089",
+        "sourceId": "",
+        "book": "gojuon",
+        "level": "基础",
+        "kind": "vocabulary",
+        "term": "みょ / ミョ",
+        "reading": "みょ",
+        "writtenForms": [
+          "みょ",
+          "ミョ",
+          "mo"
+        ],
+        "partOfSpeech": [
+          "拗音"
+        ],
+        "sourcePartOfSpeech": [],
+        "meaningZh": "罗马音：mo",
+        "examples": [],
+        "tables": [
+          {
+            "title": "读音对照",
+            "headers": [
+              "平假名",
+              "片假名",
+              "罗马音"
+            ],
+            "rows": [
+              [
+                "みょ",
+                "ミョ",
+                "mo"
+              ]
+            ]
+          }
+        ],
+        "search": {
+          "meaningZh": [
+            "mo",
+            "拗音"
+          ],
+          "kana": [
+            "みょ",
+            "ミョ"
+          ],
+          "written": [
+            "みょ",
+            "ミョ",
+            "mo"
+          ]
+        },
+        "notes": [
+          "由い段假名与小写「ゃ／ゅ／ょ」（片假名「ャ／ュ／ョ」）组合，合起来读一拍。例：き＋ゃ→きゃ（kya），不能读成两个完整音节 ki-ya。"
+        ]
+      },
+      {
+        "id": "gojuon-090",
+        "sourceId": "",
+        "book": "gojuon",
+        "level": "基础",
+        "kind": "vocabulary",
+        "term": "りゃ / リャ",
+        "reading": "りゃ",
+        "writtenForms": [
+          "りゃ",
+          "リャ",
+          "ra"
+        ],
+        "partOfSpeech": [
+          "拗音"
+        ],
+        "sourcePartOfSpeech": [],
+        "meaningZh": "罗马音：ra",
+        "examples": [],
+        "tables": [
+          {
+            "title": "读音对照",
+            "headers": [
+              "平假名",
+              "片假名",
+              "罗马音"
+            ],
+            "rows": [
+              [
+                "りゃ",
+                "リャ",
+                "ra"
+              ]
+            ]
+          }
+        ],
+        "search": {
+          "meaningZh": [
+            "ra",
+            "拗音"
+          ],
+          "kana": [
+            "りゃ",
+            "リャ"
+          ],
+          "written": [
+            "りゃ",
+            "リャ",
+            "ra"
+          ]
+        },
+        "notes": [
+          "由い段假名与小写「ゃ／ゅ／ょ」（片假名「ャ／ュ／ョ」）组合，合起来读一拍。例：き＋ゃ→きゃ（kya），不能读成两个完整音节 ki-ya。"
+        ]
+      },
+      {
+        "id": "gojuon-091",
+        "sourceId": "",
+        "book": "gojuon",
+        "level": "基础",
+        "kind": "vocabulary",
+        "term": "りゅ / リュ",
+        "reading": "りゅ",
+        "writtenForms": [
+          "りゅ",
+          "リュ",
+          "ru"
+        ],
+        "partOfSpeech": [
+          "拗音"
+        ],
+        "sourcePartOfSpeech": [],
+        "meaningZh": "罗马音：ru",
+        "examples": [],
+        "tables": [
+          {
+            "title": "读音对照",
+            "headers": [
+              "平假名",
+              "片假名",
+              "罗马音"
+            ],
+            "rows": [
+              [
+                "りゅ",
+                "リュ",
+                "ru"
+              ]
+            ]
+          }
+        ],
+        "search": {
+          "meaningZh": [
+            "ru",
+            "拗音"
+          ],
+          "kana": [
+            "りゅ",
+            "リュ"
+          ],
+          "written": [
+            "りゅ",
+            "リュ",
+            "ru"
+          ]
+        },
+        "notes": [
+          "由い段假名与小写「ゃ／ゅ／ょ」（片假名「ャ／ュ／ョ」）组合，合起来读一拍。例：き＋ゃ→きゃ（kya），不能读成两个完整音节 ki-ya。"
+        ]
+      },
+      {
+        "id": "gojuon-092",
+        "sourceId": "",
+        "book": "gojuon",
+        "level": "基础",
+        "kind": "vocabulary",
+        "term": "りょ / リョ",
+        "reading": "りょ",
+        "writtenForms": [
+          "りょ",
+          "リョ",
+          "ro"
+        ],
+        "partOfSpeech": [
+          "拗音"
+        ],
+        "sourcePartOfSpeech": [],
+        "meaningZh": "罗马音：ro",
+        "examples": [],
+        "tables": [
+          {
+            "title": "读音对照",
+            "headers": [
+              "平假名",
+              "片假名",
+              "罗马音"
+            ],
+            "rows": [
+              [
+                "りょ",
+                "リョ",
+                "ro"
+              ]
+            ]
+          }
+        ],
+        "search": {
+          "meaningZh": [
+            "ro",
+            "拗音"
+          ],
+          "kana": [
+            "りょ",
+            "リョ"
+          ],
+          "written": [
+            "りょ",
+            "リョ",
+            "ro"
+          ]
+        },
+        "notes": [
+          "由い段假名与小写「ゃ／ゅ／ょ」（片假名「ャ／ュ／ョ」）组合，合起来读一拍。例：き＋ゃ→きゃ（kya），不能读成两个完整音节 ki-ya。"
+        ]
+      },
+      {
+        "id": "gojuon-093",
+        "sourceId": "",
+        "book": "gojuon",
+        "level": "基础",
+        "kind": "vocabulary",
+        "term": "ぎゃ / ギャ",
+        "reading": "ぎゃ",
+        "writtenForms": [
+          "ぎゃ",
+          "ギャ",
+          "ga"
+        ],
+        "partOfSpeech": [
+          "拗音"
+        ],
+        "sourcePartOfSpeech": [],
+        "meaningZh": "罗马音：ga",
+        "examples": [],
+        "tables": [
+          {
+            "title": "读音对照",
+            "headers": [
+              "平假名",
+              "片假名",
+              "罗马音"
+            ],
+            "rows": [
+              [
+                "ぎゃ",
+                "ギャ",
+                "ga"
+              ]
+            ]
+          }
+        ],
+        "search": {
+          "meaningZh": [
+            "ga",
+            "拗音"
+          ],
+          "kana": [
+            "ぎゃ",
+            "ギャ"
+          ],
+          "written": [
+            "ぎゃ",
+            "ギャ",
+            "ga"
+          ]
+        },
+        "notes": [
+          "由い段假名与小写「ゃ／ゅ／ょ」（片假名「ャ／ュ／ョ」）组合，合起来读一拍。例：き＋ゃ→きゃ（kya），不能读成两个完整音节 ki-ya。"
+        ]
+      },
+      {
+        "id": "gojuon-094",
+        "sourceId": "",
+        "book": "gojuon",
+        "level": "基础",
+        "kind": "vocabulary",
+        "term": "ぎゅ / ギュ",
+        "reading": "ぎゅ",
+        "writtenForms": [
+          "ぎゅ",
+          "ギュ",
+          "gu"
+        ],
+        "partOfSpeech": [
+          "拗音"
+        ],
+        "sourcePartOfSpeech": [],
+        "meaningZh": "罗马音：gu",
+        "examples": [],
+        "tables": [
+          {
+            "title": "读音对照",
+            "headers": [
+              "平假名",
+              "片假名",
+              "罗马音"
+            ],
+            "rows": [
+              [
+                "ぎゅ",
+                "ギュ",
+                "gu"
+              ]
+            ]
+          }
+        ],
+        "search": {
+          "meaningZh": [
+            "gu",
+            "拗音"
+          ],
+          "kana": [
+            "ぎゅ",
+            "ギュ"
+          ],
+          "written": [
+            "ぎゅ",
+            "ギュ",
+            "gu"
+          ]
+        },
+        "notes": [
+          "由い段假名与小写「ゃ／ゅ／ょ」（片假名「ャ／ュ／ョ」）组合，合起来读一拍。例：き＋ゃ→きゃ（kya），不能读成两个完整音节 ki-ya。"
+        ]
+      },
+      {
+        "id": "gojuon-095",
+        "sourceId": "",
+        "book": "gojuon",
+        "level": "基础",
+        "kind": "vocabulary",
+        "term": "ぎょ / ギョ",
+        "reading": "ぎょ",
+        "writtenForms": [
+          "ぎょ",
+          "ギョ",
+          "go"
+        ],
+        "partOfSpeech": [
+          "拗音"
+        ],
+        "sourcePartOfSpeech": [],
+        "meaningZh": "罗马音：go",
+        "examples": [],
+        "tables": [
+          {
+            "title": "读音对照",
+            "headers": [
+              "平假名",
+              "片假名",
+              "罗马音"
+            ],
+            "rows": [
+              [
+                "ぎょ",
+                "ギョ",
+                "go"
+              ]
+            ]
+          }
+        ],
+        "search": {
+          "meaningZh": [
+            "go",
+            "拗音"
+          ],
+          "kana": [
+            "ぎょ",
+            "ギョ"
+          ],
+          "written": [
+            "ぎょ",
+            "ギョ",
+            "go"
+          ]
+        },
+        "notes": [
+          "由い段假名与小写「ゃ／ゅ／ょ」（片假名「ャ／ュ／ョ」）组合，合起来读一拍。例：き＋ゃ→きゃ（kya），不能读成两个完整音节 ki-ya。"
+        ]
+      },
+      {
+        "id": "gojuon-096",
+        "sourceId": "",
+        "book": "gojuon",
+        "level": "基础",
+        "kind": "vocabulary",
+        "term": "じゃ / ジャ",
+        "reading": "じゃ",
+        "writtenForms": [
+          "じゃ",
+          "ジャ",
+          "ja"
+        ],
+        "partOfSpeech": [
+          "拗音"
+        ],
+        "sourcePartOfSpeech": [],
+        "meaningZh": "罗马音：ja",
+        "examples": [],
+        "tables": [
+          {
+            "title": "读音对照",
+            "headers": [
+              "平假名",
+              "片假名",
+              "罗马音"
+            ],
+            "rows": [
+              [
+                "じゃ",
+                "ジャ",
+                "ja"
+              ]
+            ]
+          }
+        ],
+        "search": {
+          "meaningZh": [
+            "ja",
+            "拗音"
+          ],
+          "kana": [
+            "じゃ",
+            "ジャ"
+          ],
+          "written": [
+            "じゃ",
+            "ジャ",
+            "ja"
+          ]
+        },
+        "notes": [
+          "由い段假名与小写「ゃ／ゅ／ょ」（片假名「ャ／ュ／ョ」）组合，合起来读一拍。例：き＋ゃ→きゃ（kya），不能读成两个完整音节 ki-ya。"
+        ]
+      },
+      {
+        "id": "gojuon-097",
+        "sourceId": "",
+        "book": "gojuon",
+        "level": "基础",
+        "kind": "vocabulary",
+        "term": "じゅ / ジュ",
+        "reading": "じゅ",
+        "writtenForms": [
+          "じゅ",
+          "ジュ",
+          "ju"
+        ],
+        "partOfSpeech": [
+          "拗音"
+        ],
+        "sourcePartOfSpeech": [],
+        "meaningZh": "罗马音：ju",
+        "examples": [],
+        "tables": [
+          {
+            "title": "读音对照",
+            "headers": [
+              "平假名",
+              "片假名",
+              "罗马音"
+            ],
+            "rows": [
+              [
+                "じゅ",
+                "ジュ",
+                "ju"
+              ]
+            ]
+          }
+        ],
+        "search": {
+          "meaningZh": [
+            "ju",
+            "拗音"
+          ],
+          "kana": [
+            "じゅ",
+            "ジュ"
+          ],
+          "written": [
+            "じゅ",
+            "ジュ",
+            "ju"
+          ]
+        },
+        "notes": [
+          "由い段假名与小写「ゃ／ゅ／ょ」（片假名「ャ／ュ／ョ」）组合，合起来读一拍。例：き＋ゃ→きゃ（kya），不能读成两个完整音节 ki-ya。"
+        ]
+      },
+      {
+        "id": "gojuon-098",
+        "sourceId": "",
+        "book": "gojuon",
+        "level": "基础",
+        "kind": "vocabulary",
+        "term": "じょ / ジョ",
+        "reading": "じょ",
+        "writtenForms": [
+          "じょ",
+          "ジョ",
+          "jo"
+        ],
+        "partOfSpeech": [
+          "拗音"
+        ],
+        "sourcePartOfSpeech": [],
+        "meaningZh": "罗马音：jo",
+        "examples": [],
+        "tables": [
+          {
+            "title": "读音对照",
+            "headers": [
+              "平假名",
+              "片假名",
+              "罗马音"
+            ],
+            "rows": [
+              [
+                "じょ",
+                "ジョ",
+                "jo"
+              ]
+            ]
+          }
+        ],
+        "search": {
+          "meaningZh": [
+            "jo",
+            "拗音"
+          ],
+          "kana": [
+            "じょ",
+            "ジョ"
+          ],
+          "written": [
+            "じょ",
+            "ジョ",
+            "jo"
+          ]
+        },
+        "notes": [
+          "由い段假名与小写「ゃ／ゅ／ょ」（片假名「ャ／ュ／ョ」）组合，合起来读一拍。例：き＋ゃ→きゃ（kya），不能读成两个完整音节 ki-ya。"
+        ]
+      },
+      {
+        "id": "gojuon-099",
+        "sourceId": "",
+        "book": "gojuon",
+        "level": "基础",
+        "kind": "vocabulary",
+        "term": "びゃ / ビャ",
+        "reading": "びゃ",
+        "writtenForms": [
+          "びゃ",
+          "ビャ",
+          "ba"
+        ],
+        "partOfSpeech": [
+          "拗音"
+        ],
+        "sourcePartOfSpeech": [],
+        "meaningZh": "罗马音：ba",
+        "examples": [],
+        "tables": [
+          {
+            "title": "读音对照",
+            "headers": [
+              "平假名",
+              "片假名",
+              "罗马音"
+            ],
+            "rows": [
+              [
+                "びゃ",
+                "ビャ",
+                "ba"
+              ]
+            ]
+          }
+        ],
+        "search": {
+          "meaningZh": [
+            "ba",
+            "拗音"
+          ],
+          "kana": [
+            "びゃ",
+            "ビャ"
+          ],
+          "written": [
+            "びゃ",
+            "ビャ",
+            "ba"
+          ]
+        },
+        "notes": [
+          "由い段假名与小写「ゃ／ゅ／ょ」（片假名「ャ／ュ／ョ」）组合，合起来读一拍。例：き＋ゃ→きゃ（kya），不能读成两个完整音节 ki-ya。"
+        ]
+      },
+      {
+        "id": "gojuon-100",
+        "sourceId": "",
+        "book": "gojuon",
+        "level": "基础",
+        "kind": "vocabulary",
+        "term": "びゅ / ビュ",
+        "reading": "びゅ",
+        "writtenForms": [
+          "びゅ",
+          "ビュ",
+          "bu"
+        ],
+        "partOfSpeech": [
+          "拗音"
+        ],
+        "sourcePartOfSpeech": [],
+        "meaningZh": "罗马音：bu",
+        "examples": [],
+        "tables": [
+          {
+            "title": "读音对照",
+            "headers": [
+              "平假名",
+              "片假名",
+              "罗马音"
+            ],
+            "rows": [
+              [
+                "びゅ",
+                "ビュ",
+                "bu"
+              ]
+            ]
+          }
+        ],
+        "search": {
+          "meaningZh": [
+            "bu",
+            "拗音"
+          ],
+          "kana": [
+            "びゅ",
+            "ビュ"
+          ],
+          "written": [
+            "びゅ",
+            "ビュ",
+            "bu"
+          ]
+        },
+        "notes": [
+          "由い段假名与小写「ゃ／ゅ／ょ」（片假名「ャ／ュ／ョ」）组合，合起来读一拍。例：き＋ゃ→きゃ（kya），不能读成两个完整音节 ki-ya。"
+        ]
+      },
+      {
+        "id": "gojuon-101",
+        "sourceId": "",
+        "book": "gojuon",
+        "level": "基础",
+        "kind": "vocabulary",
+        "term": "びょ / ビョ",
+        "reading": "びょ",
+        "writtenForms": [
+          "びょ",
+          "ビョ",
+          "bo"
+        ],
+        "partOfSpeech": [
+          "拗音"
+        ],
+        "sourcePartOfSpeech": [],
+        "meaningZh": "罗马音：bo",
+        "examples": [],
+        "tables": [
+          {
+            "title": "读音对照",
+            "headers": [
+              "平假名",
+              "片假名",
+              "罗马音"
+            ],
+            "rows": [
+              [
+                "びょ",
+                "ビョ",
+                "bo"
+              ]
+            ]
+          }
+        ],
+        "search": {
+          "meaningZh": [
+            "bo",
+            "拗音"
+          ],
+          "kana": [
+            "びょ",
+            "ビョ"
+          ],
+          "written": [
+            "びょ",
+            "ビョ",
+            "bo"
+          ]
+        },
+        "notes": [
+          "由い段假名与小写「ゃ／ゅ／ょ」（片假名「ャ／ュ／ョ」）组合，合起来读一拍。例：き＋ゃ→きゃ（kya），不能读成两个完整音节 ki-ya。"
+        ]
+      },
+      {
+        "id": "gojuon-102",
+        "sourceId": "",
+        "book": "gojuon",
+        "level": "基础",
+        "kind": "vocabulary",
+        "term": "ぴゃ / ピャ",
+        "reading": "ぴゃ",
+        "writtenForms": [
+          "ぴゃ",
+          "ピャ",
+          "pa"
+        ],
+        "partOfSpeech": [
+          "拗音"
+        ],
+        "sourcePartOfSpeech": [],
+        "meaningZh": "罗马音：pa",
+        "examples": [],
+        "tables": [
+          {
+            "title": "读音对照",
+            "headers": [
+              "平假名",
+              "片假名",
+              "罗马音"
+            ],
+            "rows": [
+              [
+                "ぴゃ",
+                "ピャ",
+                "pa"
+              ]
+            ]
+          }
+        ],
+        "search": {
+          "meaningZh": [
+            "pa",
+            "拗音"
+          ],
+          "kana": [
+            "ぴゃ",
+            "ピャ"
+          ],
+          "written": [
+            "ぴゃ",
+            "ピャ",
+            "pa"
+          ]
+        },
+        "notes": [
+          "由い段假名与小写「ゃ／ゅ／ょ」（片假名「ャ／ュ／ョ」）组合，合起来读一拍。例：き＋ゃ→きゃ（kya），不能读成两个完整音节 ki-ya。"
+        ]
+      },
+      {
+        "id": "gojuon-103",
+        "sourceId": "",
+        "book": "gojuon",
+        "level": "基础",
+        "kind": "vocabulary",
+        "term": "ぴゅ / ピュ",
+        "reading": "ぴゅ",
+        "writtenForms": [
+          "ぴゅ",
+          "ピュ",
+          "pu"
+        ],
+        "partOfSpeech": [
+          "拗音"
+        ],
+        "sourcePartOfSpeech": [],
+        "meaningZh": "罗马音：pu",
+        "examples": [],
+        "tables": [
+          {
+            "title": "读音对照",
+            "headers": [
+              "平假名",
+              "片假名",
+              "罗马音"
+            ],
+            "rows": [
+              [
+                "ぴゅ",
+                "ピュ",
+                "pu"
+              ]
+            ]
+          }
+        ],
+        "search": {
+          "meaningZh": [
+            "pu",
+            "拗音"
+          ],
+          "kana": [
+            "ぴゅ",
+            "ピュ"
+          ],
+          "written": [
+            "ぴゅ",
+            "ピュ",
+            "pu"
+          ]
+        },
+        "notes": [
+          "由い段假名与小写「ゃ／ゅ／ょ」（片假名「ャ／ュ／ョ」）组合，合起来读一拍。例：き＋ゃ→きゃ（kya），不能读成两个完整音节 ki-ya。"
+        ]
+      },
+      {
+        "id": "gojuon-104",
+        "sourceId": "",
+        "book": "gojuon",
+        "level": "基础",
+        "kind": "vocabulary",
+        "term": "ぴょ / ピョ",
+        "reading": "ぴょ",
+        "writtenForms": [
+          "ぴょ",
+          "ピョ",
+          "po"
+        ],
+        "partOfSpeech": [
+          "拗音"
+        ],
+        "sourcePartOfSpeech": [],
+        "meaningZh": "罗马音：po",
+        "examples": [],
+        "tables": [
+          {
+            "title": "读音对照",
+            "headers": [
+              "平假名",
+              "片假名",
+              "罗马音"
+            ],
+            "rows": [
+              [
+                "ぴょ",
+                "ピョ",
+                "po"
+              ]
+            ]
+          }
+        ],
+        "search": {
+          "meaningZh": [
+            "po",
+            "拗音"
+          ],
+          "kana": [
+            "ぴょ",
+            "ピョ"
+          ],
+          "written": [
+            "ぴょ",
+            "ピョ",
+            "po"
+          ]
+        },
+        "notes": [
+          "由い段假名与小写「ゃ／ゅ／ょ」（片假名「ャ／ュ／ョ」）组合，合起来读一拍。例：き＋ゃ→きゃ（kya），不能读成两个完整音节 ki-ya。"
+        ]
+      },
+      {
+        "id": "gojuon-105",
+        "sourceId": "",
+        "book": "gojuon",
+        "level": "基础",
+        "kind": "vocabulary",
+        "term": "ぁ / ァ",
+        "reading": "ぁ",
+        "writtenForms": [
+          "ぁ",
+          "ァ",
+          "a"
+        ],
+        "partOfSpeech": [
+          "小假名"
+        ],
+        "sourcePartOfSpeech": [],
+        "meaningZh": "罗马音：a",
+        "examples": [
+          {
+            "ja": "ファ（fa）",
+            "zh": "小ァ参与外来语组合音。"
+          }
+        ],
+        "tables": [
+          {
+            "title": "读音对照",
+            "headers": [
+              "平假名",
+              "片假名",
+              "罗马音"
+            ],
+            "rows": [
+              [
+                "ぁ",
+                "ァ",
+                "a"
+              ]
+            ]
+          }
+        ],
+        "search": {
+          "meaningZh": [
+            "a",
+            "小假名"
+          ],
+          "kana": [
+            "ぁ",
+            "ァ"
+          ],
+          "written": [
+            "ぁ",
+            "ァ",
+            "a"
+          ]
+        },
+        "notes": [
+          "小ァ参与外来语组合音。"
+        ]
+      },
+      {
+        "id": "gojuon-106",
+        "sourceId": "",
+        "book": "gojuon",
+        "level": "基础",
+        "kind": "vocabulary",
+        "term": "ぃ / ィ",
+        "reading": "ぃ",
+        "writtenForms": [
+          "ぃ",
+          "ィ",
+          "i"
+        ],
+        "partOfSpeech": [
+          "小假名"
+        ],
+        "sourcePartOfSpeech": [],
+        "meaningZh": "罗马音：i",
+        "examples": [
+          {
+            "ja": "ウィ（wi）",
+            "zh": "小ィ参与外来语组合音。"
+          }
+        ],
+        "tables": [
+          {
+            "title": "读音对照",
+            "headers": [
+              "平假名",
+              "片假名",
+              "罗马音"
+            ],
+            "rows": [
+              [
+                "ぃ",
+                "ィ",
+                "i"
+              ]
+            ]
+          }
+        ],
+        "search": {
+          "meaningZh": [
+            "i",
+            "小假名"
+          ],
+          "kana": [
+            "ぃ",
+            "ィ"
+          ],
+          "written": [
+            "ぃ",
+            "ィ",
+            "i"
+          ]
+        },
+        "notes": [
+          "小ィ参与外来语组合音。"
+        ]
+      },
+      {
+        "id": "gojuon-107",
+        "sourceId": "",
+        "book": "gojuon",
+        "level": "基础",
+        "kind": "vocabulary",
+        "term": "ぅ / ゥ",
+        "reading": "ぅ",
+        "writtenForms": [
+          "ぅ",
+          "ゥ",
+          "u"
+        ],
+        "partOfSpeech": [
+          "小假名"
+        ],
+        "sourcePartOfSpeech": [],
+        "meaningZh": "罗马音：u",
+        "examples": [
+          {
+            "ja": "トゥ（tu）",
+            "zh": "小ゥ参与外来语组合音。"
+          }
+        ],
+        "tables": [
+          {
+            "title": "读音对照",
+            "headers": [
+              "平假名",
+              "片假名",
+              "罗马音"
+            ],
+            "rows": [
+              [
+                "ぅ",
+                "ゥ",
+                "u"
+              ]
+            ]
+          }
+        ],
+        "search": {
+          "meaningZh": [
+            "u",
+            "小假名"
+          ],
+          "kana": [
+            "ぅ",
+            "ゥ"
+          ],
+          "written": [
+            "ぅ",
+            "ゥ",
+            "u"
+          ]
+        },
+        "notes": [
+          "小ゥ参与外来语组合音。"
+        ]
+      },
+      {
+        "id": "gojuon-108",
+        "sourceId": "",
+        "book": "gojuon",
+        "level": "基础",
+        "kind": "vocabulary",
+        "term": "ぇ / ェ",
+        "reading": "ぇ",
+        "writtenForms": [
+          "ぇ",
+          "ェ",
+          "e"
+        ],
+        "partOfSpeech": [
+          "小假名"
+        ],
+        "sourcePartOfSpeech": [],
+        "meaningZh": "罗马音：e",
+        "examples": [
+          {
+            "ja": "シェ（she）",
+            "zh": "小ェ参与外来语组合音。"
+          }
+        ],
+        "tables": [
+          {
+            "title": "读音对照",
+            "headers": [
+              "平假名",
+              "片假名",
+              "罗马音"
+            ],
+            "rows": [
+              [
+                "ぇ",
+                "ェ",
+                "e"
+              ]
+            ]
+          }
+        ],
+        "search": {
+          "meaningZh": [
+            "e",
+            "小假名"
+          ],
+          "kana": [
+            "ぇ",
+            "ェ"
+          ],
+          "written": [
+            "ぇ",
+            "ェ",
+            "e"
+          ]
+        },
+        "notes": [
+          "小ェ参与外来语组合音。"
+        ]
+      },
+      {
+        "id": "gojuon-109",
+        "sourceId": "",
+        "book": "gojuon",
+        "level": "基础",
+        "kind": "vocabulary",
+        "term": "ぉ / ォ",
+        "reading": "ぉ",
+        "writtenForms": [
+          "ぉ",
+          "ォ",
+          "o"
+        ],
+        "partOfSpeech": [
+          "小假名"
+        ],
+        "sourcePartOfSpeech": [],
+        "meaningZh": "罗马音：o",
+        "examples": [
+          {
+            "ja": "ウォ（wo）",
+            "zh": "小ォ参与外来语组合音。"
+          }
+        ],
+        "tables": [
+          {
+            "title": "读音对照",
+            "headers": [
+              "平假名",
+              "片假名",
+              "罗马音"
+            ],
+            "rows": [
+              [
+                "ぉ",
+                "ォ",
+                "o"
+              ]
+            ]
+          }
+        ],
+        "search": {
+          "meaningZh": [
+            "o",
+            "小假名"
+          ],
+          "kana": [
+            "ぉ",
+            "ォ"
+          ],
+          "written": [
+            "ぉ",
+            "ォ",
+            "o"
+          ]
+        },
+        "notes": [
+          "小ォ参与外来语组合音。"
+        ]
+      },
+      {
+        "id": "gojuon-110",
+        "sourceId": "",
+        "book": "gojuon",
+        "level": "基础",
+        "kind": "vocabulary",
+        "term": "ゃ / ャ",
+        "reading": "ゃ",
+        "writtenForms": [
+          "ゃ",
+          "ャ",
+          "ya"
+        ],
+        "partOfSpeech": [
+          "小假名"
+        ],
+        "sourcePartOfSpeech": [],
+        "meaningZh": "罗马音：ya",
+        "examples": [
+          {
+            "ja": "请结合原词或专名记忆。",
+            "zh": "ゃ／ャ为较少见的假名形式，按具体词语和约定读法使用。"
+          }
+        ],
+        "tables": [
+          {
+            "title": "读音对照",
+            "headers": [
+              "平假名",
+              "片假名",
+              "罗马音"
+            ],
+            "rows": [
+              [
+                "ゃ",
+                "ャ",
+                "ya"
+              ]
+            ]
+          }
+        ],
+        "search": {
+          "meaningZh": [
+            "ya",
+            "小假名"
+          ],
+          "kana": [
+            "ゃ",
+            "ャ"
+          ],
+          "written": [
+            "ゃ",
+            "ャ",
+            "ya"
+          ]
+        },
+        "notes": [
+          "ゃ／ャ为较少见的假名形式，按具体词语和约定读法使用。",
+          "例：请结合原词或专名记忆。"
+        ]
+      },
+      {
+        "id": "gojuon-111",
+        "sourceId": "",
+        "book": "gojuon",
+        "level": "基础",
+        "kind": "vocabulary",
+        "term": "ゅ / ュ",
+        "reading": "ゅ",
+        "writtenForms": [
+          "ゅ",
+          "ュ",
+          "yu"
+        ],
+        "partOfSpeech": [
+          "小假名"
+        ],
+        "sourcePartOfSpeech": [],
+        "meaningZh": "罗马音：yu",
+        "examples": [
+          {
+            "ja": "请结合原词或专名记忆。",
+            "zh": "ゅ／ュ为较少见的假名形式，按具体词语和约定读法使用。"
+          }
+        ],
+        "tables": [
+          {
+            "title": "读音对照",
+            "headers": [
+              "平假名",
+              "片假名",
+              "罗马音"
+            ],
+            "rows": [
+              [
+                "ゅ",
+                "ュ",
+                "yu"
+              ]
+            ]
+          }
+        ],
+        "search": {
+          "meaningZh": [
+            "yu",
+            "小假名"
+          ],
+          "kana": [
+            "ゅ",
+            "ュ"
+          ],
+          "written": [
+            "ゅ",
+            "ュ",
+            "yu"
+          ]
+        },
+        "notes": [
+          "ゅ／ュ为较少见的假名形式，按具体词语和约定读法使用。",
+          "例：请结合原词或专名记忆。"
+        ]
+      },
+      {
+        "id": "gojuon-112",
+        "sourceId": "",
+        "book": "gojuon",
+        "level": "基础",
+        "kind": "vocabulary",
+        "term": "ょ / ョ",
+        "reading": "ょ",
+        "writtenForms": [
+          "ょ",
+          "ョ",
+          "yo"
+        ],
+        "partOfSpeech": [
+          "小假名"
+        ],
+        "sourcePartOfSpeech": [],
+        "meaningZh": "罗马音：yo",
+        "examples": [
+          {
+            "ja": "请结合原词或专名记忆。",
+            "zh": "ょ／ョ为较少见的假名形式，按具体词语和约定读法使用。"
+          }
+        ],
+        "tables": [
+          {
+            "title": "读音对照",
+            "headers": [
+              "平假名",
+              "片假名",
+              "罗马音"
+            ],
+            "rows": [
+              [
+                "ょ",
+                "ョ",
+                "yo"
+              ]
+            ]
+          }
+        ],
+        "search": {
+          "meaningZh": [
+            "yo",
+            "小假名"
+          ],
+          "kana": [
+            "ょ",
+            "ョ"
+          ],
+          "written": [
+            "ょ",
+            "ョ",
+            "yo"
+          ]
+        },
+        "notes": [
+          "ょ／ョ为较少见的假名形式，按具体词语和约定读法使用。",
+          "例：请结合原词或专名记忆。"
+        ]
+      },
+      {
+        "id": "gojuon-113",
+        "sourceId": "",
+        "book": "gojuon",
+        "level": "基础",
+        "kind": "vocabulary",
+        "term": "っ / ッ",
+        "reading": "っ",
+        "writtenForms": [
+          "っ",
+          "ッ",
+          "促音"
+        ],
+        "partOfSpeech": [
+          "小假名"
+        ],
+        "sourcePartOfSpeech": [],
+        "meaningZh": "罗马音：促音",
+        "examples": [
+          {
+            "ja": "きって（切手）",
+            "zh": "促音使后续辅音短暂停顿并加倍，如 kitte。"
+          }
+        ],
+        "tables": [
+          {
+            "title": "读音对照",
+            "headers": [
+              "平假名",
+              "片假名",
+              "罗马音"
+            ],
+            "rows": [
+              [
+                "っ",
+                "ッ",
+                "促音"
+              ]
+            ]
+          }
+        ],
+        "search": {
+          "meaningZh": [
+            "促音",
+            "小假名"
+          ],
+          "kana": [
+            "っ",
+            "ッ"
+          ],
+          "written": [
+            "っ",
+            "ッ",
+            "促音"
+          ]
+        },
+        "notes": [
+          "促音使后续辅音短暂停顿并加倍，如 kitte。"
+        ]
+      },
+      {
+        "id": "gojuon-114",
+        "sourceId": "",
+        "book": "gojuon",
+        "level": "基础",
+        "kind": "vocabulary",
+        "term": "ゎ / ヮ",
+        "reading": "ゎ",
+        "writtenForms": [
+          "ゎ",
+          "ヮ",
+          "wa"
+        ],
+        "partOfSpeech": [
+          "小假名"
+        ],
+        "sourcePartOfSpeech": [],
+        "meaningZh": "罗马音：wa",
+        "examples": [
+          {
+            "ja": "くゎ（旧写，现代多写か）。",
+            "zh": "ゎ：旧式/少见小假名，多见历史资料或专名。"
+          }
+        ],
+        "tables": [
+          {
+            "title": "读音对照",
+            "headers": [
+              "平假名",
+              "片假名",
+              "罗马音"
+            ],
+            "rows": [
+              [
+                "ゎ",
+                "ヮ",
+                "wa"
+              ]
+            ]
+          }
+        ],
+        "search": {
+          "meaningZh": [
+            "wa",
+            "小假名"
+          ],
+          "kana": [
+            "ゎ",
+            "ヮ"
+          ],
+          "written": [
+            "ゎ",
+            "ヮ",
+            "wa"
+          ]
+        },
+        "notes": [
+          "ゎ：旧式/少见小假名，多见历史资料或专名。",
+          "例：くゎ（旧写，现代多写か）。"
+        ]
+      },
+      {
+        "id": "gojuon-115",
+        "sourceId": "",
+        "book": "gojuon",
+        "level": "基础",
+        "kind": "vocabulary",
+        "term": "ゐ / ヰ",
+        "reading": "ゐ",
+        "writtenForms": [
+          "ゐ",
+          "ヰ",
+          "wi"
+        ],
+        "partOfSpeech": [
+          "历史假名"
+        ],
+        "sourcePartOfSpeech": [],
+        "meaningZh": "罗马音：wi",
+        "examples": [
+          {
+            "ja": "ゐる（いる）",
+            "zh": "历史假名ゐ现代通常写作い。"
+          }
+        ],
+        "tables": [
+          {
+            "title": "读音对照",
+            "headers": [
+              "平假名",
+              "片假名",
+              "罗马音"
+            ],
+            "rows": [
+              [
+                "ゐ",
+                "ヰ",
+                "wi"
+              ]
+            ]
+          }
+        ],
+        "search": {
+          "meaningZh": [
+            "wi",
+            "历史假名"
+          ],
+          "kana": [
+            "ゐ",
+            "ヰ"
+          ],
+          "written": [
+            "ゐ",
+            "ヰ",
+            "wi"
+          ]
+        },
+        "notes": [
+          "历史假名ゐ现代通常写作い。"
+        ]
+      },
+      {
+        "id": "gojuon-116",
+        "sourceId": "",
+        "book": "gojuon",
+        "level": "基础",
+        "kind": "vocabulary",
+        "term": "ゑ / ヱ",
+        "reading": "ゑ",
+        "writtenForms": [
+          "ゑ",
+          "ヱ",
+          "we"
+        ],
+        "partOfSpeech": [
+          "历史假名"
+        ],
+        "sourcePartOfSpeech": [],
+        "meaningZh": "罗马音：we",
+        "examples": [
+          {
+            "ja": "ゑびす（えびす）",
+            "zh": "历史假名ゑ现代通常写作え。"
+          }
+        ],
+        "tables": [
+          {
+            "title": "读音对照",
+            "headers": [
+              "平假名",
+              "片假名",
+              "罗马音"
+            ],
+            "rows": [
+              [
+                "ゑ",
+                "ヱ",
+                "we"
+              ]
+            ]
+          }
+        ],
+        "search": {
+          "meaningZh": [
+            "we",
+            "历史假名"
+          ],
+          "kana": [
+            "ゑ",
+            "ヱ"
+          ],
+          "written": [
+            "ゑ",
+            "ヱ",
+            "we"
+          ]
+        },
+        "notes": [
+          "历史假名ゑ现代通常写作え。"
+        ]
+      },
+      {
+        "id": "gojuon-117",
+        "sourceId": "",
+        "book": "gojuon",
+        "level": "基础",
+        "kind": "vocabulary",
+        "term": "ゔ / ヴ",
+        "reading": "ゔ",
+        "writtenForms": [
+          "ゔ",
+          "ヴ",
+          "vu"
+        ],
+        "partOfSpeech": [
+          "外来语扩展"
+        ],
+        "sourcePartOfSpeech": [],
+        "meaningZh": "罗马音：vu",
+        "examples": [
+          {
+            "ja": "ヴァイオリン",
+            "zh": "ヴ用于外来语 v 音，也常以バ行近似。"
+          }
+        ],
+        "tables": [
+          {
+            "title": "读音对照",
+            "headers": [
+              "平假名",
+              "片假名",
+              "罗马音"
+            ],
+            "rows": [
+              [
+                "ゔ",
+                "ヴ",
+                "vu"
+              ]
+            ]
+          }
+        ],
+        "search": {
+          "meaningZh": [
+            "vu",
+            "外来语扩展"
+          ],
+          "kana": [
+            "ゔ",
+            "ヴ"
+          ],
+          "written": [
+            "ゔ",
+            "ヴ",
+            "vu"
+          ]
+        },
+        "notes": [
+          "ヴ用于外来语 v 音，也常以バ行近似。"
+        ]
+      },
+      {
+        "id": "gojuon-118",
+        "sourceId": "",
+        "book": "gojuon",
+        "level": "基础",
+        "kind": "vocabulary",
+        "term": "ゕ / ヵ",
+        "reading": "ゕ",
+        "writtenForms": [
+          "ゕ",
+          "ヵ",
+          "ka"
+        ],
+        "partOfSpeech": [
+          "小假名"
+        ],
+        "sourcePartOfSpeech": [],
+        "meaningZh": "罗马音：ka",
+        "examples": [
+          {
+            "ja": "ヵ月（かげつ）",
+            "zh": "小ヵ用于少数固定助数表达。"
+          }
+        ],
+        "tables": [
+          {
+            "title": "读音对照",
+            "headers": [
+              "平假名",
+              "片假名",
+              "罗马音"
+            ],
+            "rows": [
+              [
+                "ゕ",
+                "ヵ",
+                "ka"
+              ]
+            ]
+          }
+        ],
+        "search": {
+          "meaningZh": [
+            "ka",
+            "小假名"
+          ],
+          "kana": [
+            "ゕ",
+            "ヵ"
+          ],
+          "written": [
+            "ゕ",
+            "ヵ",
+            "ka"
+          ]
+        },
+        "notes": [
+          "小ヵ用于少数固定助数表达。"
+        ]
+      },
+      {
+        "id": "gojuon-119",
+        "sourceId": "",
+        "book": "gojuon",
+        "level": "基础",
+        "kind": "vocabulary",
+        "term": "ゖ / ヶ",
+        "reading": "ゖ",
+        "writtenForms": [
+          "ゖ",
+          "ヶ",
+          "ke"
+        ],
+        "partOfSpeech": [
+          "小假名"
+        ],
+        "sourcePartOfSpeech": [],
+        "meaningZh": "罗马音：ke",
+        "examples": [
+          {
+            "ja": "一ヶ月（いっかげつ）",
+            "zh": "ヶ在「ヶ月」等固定写法中读作か/が。"
+          }
+        ],
+        "tables": [
+          {
+            "title": "读音对照",
+            "headers": [
+              "平假名",
+              "片假名",
+              "罗马音"
+            ],
+            "rows": [
+              [
+                "ゖ",
+                "ヶ",
+                "ke"
+              ]
+            ]
+          }
+        ],
+        "search": {
+          "meaningZh": [
+            "ke",
+            "小假名"
+          ],
+          "kana": [
+            "ゖ",
+            "ヶ"
+          ],
+          "written": [
+            "ゖ",
+            "ヶ",
+            "ke"
+          ]
+        },
+        "notes": [
+          "ヶ在「ヶ月」等固定写法中读作か/が。"
+        ]
+      }
+    ]
+  }
+}
