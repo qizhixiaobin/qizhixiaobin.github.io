@@ -3261,7 +3261,7 @@
     "level": "N5",
     "kind": "grammar",
     "term": "誰[だれ]/どの 人[ひと]/どなた/どの 方[かた]",
-    "reading": "",
+    "reading": "かた",
     "writtenForms": [
       "誰[だれ]/どの 人[ひと]/どなた/どの 方[かた]"
     ],
@@ -3516,7 +3516,7 @@
     "level": "N5",
     "kind": "grammar",
     "term": "何[なに/なん]",
-    "reading": "",
+    "reading": "なに/なん",
     "writtenForms": [
       "何[なに/なん]"
     ],
@@ -7996,7 +7996,7 @@
     "level": "N5",
     "kind": "grammar",
     "term": "～ 中[ちゅう/じゅう]",
-    "reading": "",
+    "reading": "ちゅう/じゅう",
     "writtenForms": [
       "～ 中[ちゅう/じゅう]"
     ],
@@ -8091,7 +8091,7 @@
     "level": "N5",
     "kind": "grammar",
     "term": "～ 人[にん/じん/ひと]",
-    "reading": "",
+    "reading": "にん/じん/ひと",
     "writtenForms": [
       "～ 人[にん/じん/ひと]"
     ],
@@ -10691,7 +10691,7 @@
     "level": "N5",
     "kind": "grammar",
     "term": "場[ば] 合[あい]",
-    "reading": "",
+    "reading": "あい",
     "writtenForms": [
       "場[ば] 合[あい]"
     ],

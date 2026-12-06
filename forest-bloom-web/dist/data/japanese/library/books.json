@@ -1,0 +1,67 @@
+{
+  "version": 1,
+  "books": [
+    {
+      "id": "redbook",
+      "name": "红宝书",
+      "subtitle": "词汇学习",
+      "cover": "images/book/redbookface.png",
+      "data": "books/redbook.json",
+      "levels": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ]
+    },
+    {
+      "id": "greenbook",
+      "name": "绿宝书",
+      "subtitle": "词汇学习",
+      "cover": null,
+      "data": "books/greenbook.json",
+      "levels": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "coverTitle": "緑宝書",
+      "coverSubtitle": "日本語能力試験",
+      "coverColor": "#e4ead8"
+    },
+    {
+      "id": "bluebook",
+      "name": "蓝宝书",
+      "subtitle": "语法汇总",
+      "cover": "images/book/bluebookface.png",
+      "data": "books/bluebook.json",
+      "levels": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ]
+    },
+    {
+      "id": "gojuon",
+      "name": "五十音",
+      "subtitle": "平假名 · 片假名 · 罗马音",
+      "cover": null,
+      "coverTitle": "五十音",
+      "coverSubtitle": "ひらがな · カタカナ",
+      "coverColor": "#e8e3f2",
+      "data": "books/gojuon.json",
+      "levels": [
+        1
+      ],
+      "levelCaption": "学习范围",
+      "levelLabels": {
+        "1": "五十音基础"
+      }
+    }
+  ]
+}
