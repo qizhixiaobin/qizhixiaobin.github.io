@@ -258,7 +258,9 @@ def normalize_grammar(record: dict[str, Any], level: str) -> dict[str, Any] | No
         "level": level,
         "kind": "grammar",
         "term": term,
-        "reading": "",
+        # Grammar headwords usually have no standalone reading. Preserve a reading
+        # when the headword itself explicitly contains furigana.
+        "reading": split_term(term)[1],
         "writtenForms": unique([term]),
         "partOfSpeech": ["语法"],
         "sourcePartOfSpeech": [],

@@ -54,7 +54,10 @@ function annotateKanji(text: string, reading: string): RubyPart[] | undefined {
       trailingKanaIndex + nextKanaText.length === normalizedReading.length
       ? trailingKanaIndex
       : nextKanaText
-      ? normalizedReading.indexOf(nextKanaText, readingIndex)
+      // A kana anchor immediately following kanji is usually also part of that
+      // kanji's reading (言い -> いい). Skip the same kana at the current offset
+      // so it stays as okurigana instead of being consumed as the ruby boundary.
+      ? normalizedReading.indexOf(nextKanaText, readingIndex + 1)
       : -1
     if (nextKanaText && nextKanaIndex === -1) {
       result.push({ text: run[0] })
