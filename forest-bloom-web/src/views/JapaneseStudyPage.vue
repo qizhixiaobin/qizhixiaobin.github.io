@@ -4,7 +4,8 @@ import { RouterLink } from 'vue-router'
 import JapaneseRubyText from '../components/JapaneseRubyText.vue'
 import { profile } from '../data/profile'
 
-type BookId = 'redbook' | 'greenbook' | 'bluebook'
+type BookId = string
+type BookOption = { id: BookId; name: string; subtitle: string; cover?: string; coverTitle?: string; coverSubtitle?: string; coverColor?: string; data: string; levels: number[] }
 type RecordKind = 'vocabulary' | 'grammar'
 type StudyExample = { text?: string; ja?: string; zh?: string; tag?: string }
 type StudyRecord = {
@@ -42,12 +43,8 @@ function validateDeck(payload: unknown): StudyRecord[] {
 const STORAGE_KEY = 'forest-bloom-japanese-study-progress-v1'
 const SELECTION_STORAGE_KEY = 'forest-bloom-japanese-study-selection-v1'
 const baseUrl = import.meta.env.BASE_URL
-const bookOptions: Array<{ id: BookId; label: string }> = [
-  { id: 'redbook', label: '红宝书' },
-  { id: 'greenbook', label: '绿宝书' },
-  { id: 'bluebook', label: '蓝宝书' },
-]
-const levelOptions = [1, 2, 3, 4, 5]
+const bookOptions = ref<BookOption[]>([])
+const levelOptions = computed(() => bookOptions.value.find(book => book.id === selectedBook.value)?.levels ?? [])
 const selectedBook = ref<BookId>('redbook')
 const bookSelectionExpanded = ref(true)
 const selectedLevel = ref(1)
@@ -115,8 +112,9 @@ const studySearchModeForFiltering = computed(() =>
     ? '通配符'
     : studySearchMode.value
 )
-const selectedBookOption = computed(() => bookOptions.find(book => book.id === selectedBook.value)!)
-const selectedStudyBookOption = computed(() => bookOptions.find(book => book.id === studyBook.value)!)
+const emptyBookOption: BookOption = { id: '', name: '', subtitle: '', data: '', levels: [] }
+const selectedBookOption = computed(() => bookOptions.value.find(book => book.id === selectedBook.value) ?? bookOptions.value[0] ?? emptyBookOption)
+const selectedStudyBookOption = computed(() => bookOptions.value.find(book => book.id === studyBook.value) ?? bookOptions.value[0] ?? emptyBookOption)
 const studyPartOfSpeechOptions = computed(() => [
   '全部',
   ...[...new Set(studySearchRecords.value.flatMap(record => record.partOfSpeech))]
@@ -211,9 +209,9 @@ const allStudyCandidatesKnown = computed(() =>
   studyCandidates.value.every(record => knownIds.value.includes(record.id))
 )
 
-loadSelection()
-
-watch([selectedBook, selectedLevel], () => void loadDeck(), { immediate: true })
+watch([selectedBook, selectedLevel], () => {
+  if (bookOptions.value.length) void loadDeck()
+})
 watch([selectedBook, selectedLevel, studyBook, studyLevel], saveSelection)
 watch([filteredRecords, selectedRecordId], () => {
   if (!filteredRecords.value.some(record => record.id === selectedRecordId.value)) {
@@ -248,9 +246,29 @@ function refreshJapaneseVoices() {
   }
 }
 
-onMounted(() => {
+onMounted(async () => {
   refreshJapaneseVoices()
   window.speechSynthesis?.addEventListener('voiceschanged', refreshJapaneseVoices)
+  try {
+    const response = await fetch(`${baseUrl}data/japanese/library/books.json`)
+    if (!response.ok) throw new Error(`Catalog request failed: ${response.status}`)
+    const catalog = await response.json() as { version: number; books: BookOption[] }
+    if (catalog.version !== 1 || !Array.isArray(catalog.books) || !catalog.books.length) {
+      throw new Error('Catalog format is invalid.')
+    }
+    bookOptions.value = catalog.books
+    loadSelection()
+    const firstBook = bookOptions.value[0]
+    if (!firstBook) throw new Error('Catalog contains no books.')
+    if (!bookOptions.value.some(book => book.id === selectedBook.value)) selectedBook.value = firstBook.id
+    if (!levelOptions.value.includes(selectedLevel.value)) selectedLevel.value = levelOptions.value[0] ?? 1
+    if (!bookOptions.value.some(book => book.id === studyBook.value)) studyBook.value = firstBook.id
+    await loadDeck()
+  } catch (cause) {
+    console.error('Unable to load Japanese book catalog.', cause)
+    error.value = '教材目录加载失败，请检查 public/data/japanese/library/books.json。'
+    isLoading.value = false
+  }
 })
 
 function isSpeechActive(key: string) {
@@ -403,10 +421,14 @@ async function loadDeck() {
   partOfSpeechFilter.value = '全部'
   searchQuery.value = ''
   try {
-    const path = `${import.meta.env.BASE_URL}data/japanese/cleaned/${selectedBook.value}/N${selectedLevel.value}.json`
+    const book = bookOptions.value.find(item => item.id === selectedBook.value)
+    if (!book || !book.levels.includes(selectedLevel.value)) throw new Error('Book or level is not registered.')
+    const path = `${baseUrl}data/japanese/library/${book.data}`
     const response = await fetch(path)
     if (!response.ok) throw new Error(`Deck request failed with status ${response.status}.`)
-    const payload = validateDeck(await response.json())
+    const bookData = await response.json() as { version: number; id: string; levels: Record<string, unknown> }
+    if (bookData.version !== 1 || bookData.id !== book.id) throw new Error('Book data does not match catalog.')
+    const payload = validateDeck(bookData.levels[String(selectedLevel.value)])
     if (requestId !== deckRequestId) return
     records.value = payload
   } catch (cause) {
@@ -437,7 +459,7 @@ function isStudyRecord(value: unknown): value is StudyRecord {
 }
 
 function isBookId(value: unknown): value is BookId {
-  return bookOptions.some(book => book.id === value)
+  return bookOptions.value.some(book => book.id === value)
 }
 
 function isStringArray(value: unknown): value is string[] {
@@ -561,10 +583,10 @@ function loadSelection() {
       !('version' in parsed) || parsed.version !== 1 ||
       !('selectedBook' in parsed) || !isBookId(parsed.selectedBook) ||
       !('selectedLevel' in parsed) || typeof parsed.selectedLevel !== 'number' ||
-      !levelOptions.includes(parsed.selectedLevel) ||
+      !levelOptions.value.includes(parsed.selectedLevel) ||
       !('studyBook' in parsed) || !isBookId(parsed.studyBook) ||
       !('studyLevel' in parsed) || typeof parsed.studyLevel !== 'number' ||
-      !levelOptions.includes(parsed.studyLevel)
+      !levelOptions.value.includes(parsed.studyLevel)
     ) {
       throw new Error('Saved Japanese study selection has an unsupported format.')
     }
@@ -638,7 +660,7 @@ function clearBookProgress() {
   const bookPrefix = `${selectedBook.value}-n`
   const bookIds = new Set([...knownIds.value, ...unsureIds.value].filter(id => id.startsWith(bookPrefix)))
   if (!bookIds.size) return
-  const bookLabel = bookOptions.find(book => book.id === selectedBook.value)?.label ?? selectedBook.value
+  const bookLabel = bookOptions.value.find(book => book.id === selectedBook.value)?.name ?? selectedBook.value
   if (!window.confirm(`确定清除${bookLabel}所有等级的 ${bookIds.size} 条学习状态吗？其他教材不受影响。`)) return
   knownIds.value = knownIds.value.filter(id => !bookIds.has(id))
   unsureIds.value = unsureIds.value.filter(id => !bookIds.has(id))
@@ -649,7 +671,7 @@ function clearCurrentLevelProgress() {
   const levelPrefix = `${selectedBook.value}-n${selectedLevel.value}-`
   const levelIds = new Set([...knownIds.value, ...unsureIds.value].filter(id => id.startsWith(levelPrefix)))
   if (!levelIds.size) return
-  const bookLabel = bookOptions.find(book => book.id === selectedBook.value)?.label ?? selectedBook.value
+  const bookLabel = bookOptions.value.find(book => book.id === selectedBook.value)?.name ?? selectedBook.value
   if (!window.confirm(`确定清除${bookLabel} N${selectedLevel.value}的 ${levelIds.size} 条学习状态吗？其他教材和等级不受影响。`)) return
   knownIds.value = knownIds.value.filter(id => !levelIds.has(id))
   unsureIds.value = unsureIds.value.filter(id => !levelIds.has(id))
@@ -766,7 +788,7 @@ function selectStudyBook(book: BookId) {
 
 function onStudyLevelChange(event: Event) {
   const level = Number((event.currentTarget as HTMLSelectElement).value)
-  if (levelOptions.includes(level) && level !== studyLevel.value) {
+  if (levelOptions.value.includes(level) && level !== studyLevel.value) {
     void loadStudyDeck(studyBook.value, level)
   }
 }
@@ -776,10 +798,14 @@ async function loadStudyDeck(book: BookId, level: number): Promise<boolean> {
   studyBookLoading.value = true
   studyError.value = ''
   try {
-    const path = `${import.meta.env.BASE_URL}data/japanese/cleaned/${book}/N${level}.json`
+    const option = bookOptions.value.find(item => item.id === book)
+    if (!option || !option.levels.includes(level)) throw new Error('Book or level is not registered.')
+    const path = `${baseUrl}data/japanese/library/${option.data}`
     const response = await fetch(path)
     if (!response.ok) throw new Error(`Deck request failed with status ${response.status}.`)
-    const payload = validateDeck(await response.json())
+    const bookData = await response.json() as { version: number; id: string; levels: Record<string, unknown> }
+    if (bookData.version !== 1 || bookData.id !== option.id) throw new Error('Book data does not match catalog.')
+    const payload = validateDeck(bookData.levels[String(level)])
     if (requestId !== studyDeckRequestId) return false
     studySearchRecords.value = payload
     if (!studyPartOfSpeechOptions.value.includes(studyPartOfSpeechFilter.value)) {
@@ -857,7 +883,7 @@ function exportBackup() {
     ['ID', '书籍', '等级', '类型', '词条', '读音', '词义', '已掌握'],
     ...records.value.map(record => [
       record.id,
-      bookOptions.find(book => book.id === record.book)?.label ?? record.book,
+      bookOptions.value.find(book => book.id === record.book)?.name ?? record.book,
       record.level,
       record.kind === 'grammar' ? '语法' : '词汇',
       record.term,
@@ -909,11 +935,12 @@ function exportBackup() {
       </nav>
       <label class="voice-picker">
         <span><span class="voice-picker-icon" aria-hidden="true">♫</span>朗读音色</span>
-        <select v-model="selectedVoiceURI" :disabled="!japaneseVoices.length" aria-label="选择日语朗读音色">
+        <select v-if="japaneseVoices.length" v-model="selectedVoiceURI" aria-label="选择日语朗读音色">
           <option value="">浏览器默认声音</option>
           <option v-for="voice in japaneseVoices" :key="voice.voiceURI" :value="voice.voiceURI">{{ voice.name }} · {{ voice.lang }}</option>
         </select>
-        <small>{{ japaneseVoices.length ? `可选 ${japaneseVoices.length} 种日语声音` : '由浏览器提供可用声音' }}</small>
+        <small v-if="japaneseVoices.length">已检测到 {{ japaneseVoices.length }} 种日语语音，朗读按钮已启用。</small>
+        <small v-else>未检测到日语语音</small>
       </label>
 
       <section v-if="pageMode === 'browse'" class="browse-panel">
@@ -935,17 +962,19 @@ function exportBackup() {
               :aria-pressed="selectedBook === book.id"
               @click="selectBook(book.id)"
             >
-              <img v-if="book.id !== 'greenbook'" :src="`${baseUrl}images/book/${book.id}face.png`" :alt="`${book.label}封面`" />
-              <span v-else class="greenbook-cover" aria-hidden="true"><b>緑宝書</b><small>日本語能力試験</small></span>
-              <span class="book-card-caption"><strong>{{ book.label }}</strong><small>{{ book.id === 'bluebook' ? '语法汇总' : '词汇学习' }}</small></span>
+              <img v-if="book.cover" :src="`${baseUrl}${book.cover}`" :alt="`${book.name}封面`" />
+              <span v-else class="book-cover-placeholder" :style="{ '--cover-color': book.coverColor || '#e7eee8' }" aria-hidden="true"><b>{{ book.coverTitle || book.name }}</b><small>{{ book.coverSubtitle || book.subtitle }}</small></span>
+
+              <span class="book-card-caption"><strong>{{ book.name }}</strong><small>{{ book.subtitle }}</small></span>
               <span v-if="selectedBook === book.id" class="book-selected-mark" aria-label="当前选择">✓</span>
             </button>
           </div>
         </div>
         <div v-else class="selected-book-bar">
-          <img v-if="selectedBook !== 'greenbook'" :src="`${baseUrl}images/book/${selectedBook}face.png`" :alt="`${selectedBookOption.label}封面`" />
-          <span v-else class="selected-greenbook-mark" aria-hidden="true">緑</span>
-          <span><small>当前教材</small><strong>{{ selectedBookOption.label }}</strong></span>
+          <img v-if="selectedBookOption.cover" :src="`${baseUrl}${selectedBookOption.cover}`" :alt="`${selectedBookOption.name}封面`" />
+          <span v-else class="selected-book-cover-placeholder" :style="{ '--cover-color': selectedBookOption.coverColor || '#e7eee8' }" aria-hidden="true">{{ selectedBookOption.coverTitle || selectedBookOption.name }}</span>
+
+          <span><small>当前教材</small><strong>{{ selectedBookOption.name }}</strong></span>
           <button type="button" class="clear-study-progress" :disabled="!selectedBookProgressIds.length" @click="clearBookProgress">清除本书进度</button>
           <button type="button" @click="bookSelectionExpanded = true">更换教材</button>
         </div>
@@ -1021,17 +1050,19 @@ function exportBackup() {
                   :disabled="studyBookLoading"
                   @click="selectStudyBook(book.id)"
                 >
-                  <img v-if="book.id !== 'greenbook'" :src="`${baseUrl}images/book/${book.id}face.png`" :alt="`${book.label}封面`" />
-                  <span v-else class="greenbook-cover" aria-hidden="true"><b>緑宝書</b><small>日本語能力試験</small></span>
-                  <span class="book-card-caption"><strong>{{ book.label }}</strong><small>{{ book.id === 'bluebook' ? '语法汇总' : '词汇学习' }}</small></span>
+                  <img v-if="book.cover" :src="`${baseUrl}${book.cover}`" :alt="`${book.name}封面`" />
+                  <span v-else class="book-cover-placeholder" :style="{ '--cover-color': book.coverColor || '#e7eee8' }" aria-hidden="true"><b>{{ book.coverTitle || book.name }}</b><small>{{ book.coverSubtitle || book.subtitle }}</small></span>
+
+                  <span class="book-card-caption"><strong>{{ book.name }}</strong><small>{{ book.subtitle }}</small></span>
                   <span v-if="studyBook === book.id" class="book-selected-mark" aria-label="当前选择">✓</span>
                 </button>
               </div>
             </div>
             <div v-else class="selected-book-bar">
-              <img v-if="studyBook !== 'greenbook'" :src="`${baseUrl}images/book/${studyBook}face.png`" :alt="`${selectedStudyBookOption.label}封面`" />
-              <span v-else class="selected-greenbook-mark" aria-hidden="true">緑</span>
-              <span><small>练习教材</small><strong>{{ selectedStudyBookOption.label }}</strong></span>
+              <img v-if="selectedStudyBookOption.cover" :src="`${baseUrl}${selectedStudyBookOption.cover}`" :alt="`${selectedStudyBookOption.name}封面`" />
+              <span v-else class="selected-book-cover-placeholder" :style="{ '--cover-color': selectedStudyBookOption.coverColor || '#e7eee8' }" aria-hidden="true">{{ selectedStudyBookOption.coverTitle || selectedStudyBookOption.name }}</span>
+
+              <span><small>练习教材</small><strong>{{ selectedStudyBookOption.name }}</strong></span>
               <button type="button" :disabled="studyBookLoading" @click="studyBookSelectionExpanded = true">更换教材</button>
             </div>
           </div>
@@ -1115,7 +1146,7 @@ function exportBackup() {
             <div class="speech-row">
               <p class="memorize-term" lang="ja">{{ getStudyTerm(currentStudyRecord) }}</p>
               <span class="speech-control">
-                <button class="speech-button" :class="{ active: isSpeechActive(`record:${currentStudyRecord.id}`) }" :aria-label="isSpeechActive(`record:${currentStudyRecord.id}`) ? '停止朗读' : `朗读 ${currentStudyRecord.term}`" @click="speakRecord(currentStudyRecord)"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="speaker-body" d="M4 10v4h4l5 4V6l-5 4H4Z" /><path class="speaker-wave" d="M16 9a5 5 0 0 1 0 6m2-9a9 9 0 0 1 0 12" /><rect class="speaker-stop" x="16" y="8" width="3" height="8" rx="1" /></svg></button>
+                <button v-if="japaneseVoices.length" class="speech-button" :class="{ active: isSpeechActive(`record:${currentStudyRecord.id}`) }" :aria-label="isSpeechActive(`record:${currentStudyRecord.id}`) ? '停止朗读' : `朗读 ${currentStudyRecord.term}`" @click="speakRecord(currentStudyRecord)"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="speaker-body" d="M4 10v4h4l5 4V6l-5 4H4Z" /><path class="speaker-wave" d="M16 9a5 5 0 0 1 0 6m2-9a9 9 0 0 1 0 12" /><rect class="speaker-stop" x="16" y="8" width="3" height="8" rx="1" /></svg></button>
                 <span v-if="isSpeechActive(`record:${currentStudyRecord.id}`)" class="speech-playing" role="status"><i></i>{{ speechStatus === 'starting' ? '正在启动' : '播放中' }}</span>
               </span>
             </div>
@@ -1130,7 +1161,7 @@ function exportBackup() {
                 <div v-if="example.ja || example.text" class="example-japanese-row">
                   <p lang="ja"><JapaneseRubyText :text="example.ja || example.text || ''" /></p>
                   <span class="speech-control">
-                    <button class="speech-button" :class="{ active: isSpeechActive(`example:${currentStudyRecord.id}:${index}`) }" :aria-label="isSpeechActive(`example:${currentStudyRecord.id}:${index}`) ? '停止朗读例句' : `朗读例句 ${index + 1}`" @click="speakExample(example, `example:${currentStudyRecord.id}:${index}`)"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="speaker-body" d="M4 10v4h4l5 4V6l-5 4H4Z" /><path class="speaker-wave" d="M16 9a5 5 0 0 1 0 6m2-9a9 9 0 0 1 0 12" /><rect class="speaker-stop" x="16" y="8" width="3" height="8" rx="1" /></svg></button>
+                    <button v-if="japaneseVoices.length" class="speech-button" :class="{ active: isSpeechActive(`example:${currentStudyRecord.id}:${index}`) }" :aria-label="isSpeechActive(`example:${currentStudyRecord.id}:${index}`) ? '停止朗读例句' : `朗读例句 ${index + 1}`" @click="speakExample(example, `example:${currentStudyRecord.id}:${index}`)"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="speaker-body" d="M4 10v4h4l5 4V6l-5 4H4Z" /><path class="speaker-wave" d="M16 9a5 5 0 0 1 0 6m2-9a9 9 0 0 1 0 12" /><rect class="speaker-stop" x="16" y="8" width="3" height="8" rx="1" /></svg></button>
                     <span v-if="isSpeechActive(`example:${currentStudyRecord.id}:${index}`)" class="speech-playing" role="status"><i></i>{{ speechStatus === 'starting' ? '正在启动' : '播放中' }}</span>
                   </span>
                 </div>
@@ -1161,7 +1192,7 @@ function exportBackup() {
       <template v-else>
       <div class="results-heading">
         <div>
-          <p class="panel-kicker">{{ bookOptions.find(book => book.id === selectedBook)?.label }} · N{{ selectedLevel }}</p>
+          <p class="panel-kicker">{{ bookOptions.find(book => book.id === selectedBook)?.name }} · N{{ selectedLevel }}</p>
           <h2>{{ searchQuery ? '搜索结果' : '词库浏览' }} <span>{{ filteredRecords.length }}</span></h2>
         </div>
         <p v-if="searchQuery">搜索内容：<strong>{{ searchQuery }}</strong></p>
@@ -1185,7 +1216,7 @@ function exportBackup() {
               <span class="result-meaning">{{ meaningHidden ? '释义已隐藏 · 先试着回想一下' : previewMeaning(record) }}</span>
             </button>
             <span class="speech-control">
-              <button class="speech-button" :class="{ active: isSpeechActive(`record:${record.id}`) }" :aria-label="isSpeechActive(`record:${record.id}`) ? '停止朗读' : `朗读 ${record.term}`" @click="speakRecord(record)"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="speaker-body" d="M4 10v4h4l5 4V6l-5 4H4Z" /><path class="speaker-wave" d="M16 9a5 5 0 0 1 0 6m2-9a9 9 0 0 1 0 12" /><rect class="speaker-stop" x="16" y="8" width="3" height="8" rx="1" /></svg></button>
+              <button v-if="japaneseVoices.length" class="speech-button" :class="{ active: isSpeechActive(`record:${record.id}`) }" :aria-label="isSpeechActive(`record:${record.id}`) ? '停止朗读' : `朗读 ${record.term}`" @click="speakRecord(record)"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="speaker-body" d="M4 10v4h4l5 4V6l-5 4H4Z" /><path class="speaker-wave" d="M16 9a5 5 0 0 1 0 6m2-9a9 9 0 0 1 0 12" /><rect class="speaker-stop" x="16" y="8" width="3" height="8" rx="1" /></svg></button>
               <span v-if="isSpeechActive(`record:${record.id}`)" class="speech-playing" role="status"><i></i>{{ speechStatus === 'starting' ? '正在启动' : '播放中' }}</span>
             </span>
             <button class="known-toggle" :class="{ known: knownIds.includes(record.id) }" :aria-label="knownIds.includes(record.id) ? '标记为待复习' : '标记为已掌握'" @click="toggleKnown(record)">
@@ -1210,7 +1241,7 @@ function exportBackup() {
               <div class="mobile-detail-title-row">
                 <h2 lang="ja"><JapaneseRubyText :text="record.term" :reading="record.reading" /></h2>
                 <span class="speech-control">
-                  <button class="speech-button" :class="{ active: isSpeechActive(`record:${record.id}`) }" :aria-label="isSpeechActive(`record:${record.id}`) ? '停止朗读' : `朗读 ${record.term}`" @click="speakRecord(record)"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="speaker-body" d="M4 10v4h4l5 4V6l-5 4H4Z" /><path class="speaker-wave" d="M16 9a5 5 0 0 1 0 6m2-9a9 9 0 0 1 0 12" /><rect class="speaker-stop" x="16" y="8" width="3" height="8" rx="1" /></svg></button>
+                  <button v-if="japaneseVoices.length" class="speech-button" :class="{ active: isSpeechActive(`record:${record.id}`) }" :aria-label="isSpeechActive(`record:${record.id}`) ? '停止朗读' : `朗读 ${record.term}`" @click="speakRecord(record)"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="speaker-body" d="M4 10v4h4l5 4V6l-5 4H4Z" /><path class="speaker-wave" d="M16 9a5 5 0 0 1 0 6m2-9a9 9 0 0 1 0 12" /><rect class="speaker-stop" x="16" y="8" width="3" height="8" rx="1" /></svg></button>
                   <span v-if="isSpeechActive(`record:${record.id}`)" class="speech-playing" role="status"><i></i>{{ speechStatus === 'starting' ? '正在启动' : '播放中' }}</span>
                 </span>
               </div>
@@ -1236,7 +1267,7 @@ function exportBackup() {
                 <article v-for="(example, index) in record.examples" :key="index" class="example-item">
                   <div v-if="example.ja || example.text" class="example-japanese-row">
                     <p class="example-japanese" lang="ja"><JapaneseRubyText :text="example.ja || example.text || ''" /></p>
-                    <button class="speech-button" :class="{ active: isSpeechActive(`example:${record.id}:${index}`) }" :aria-label="isSpeechActive(`example:${record.id}:${index}`) ? '停止朗读例句' : `朗读例句 ${index + 1}`" @click="speakExample(example, `example:${record.id}:${index}`)"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="speaker-body" d="M4 10v4h4l5 4V6l-5 4H4Z" /><path class="speaker-wave" d="M16 9a5 5 0 0 1 0 6m2-9a9 9 0 0 1 0 12" /><rect class="speaker-stop" x="16" y="8" width="3" height="8" rx="1" /></svg></button>
+                    <button v-if="japaneseVoices.length" class="speech-button" :class="{ active: isSpeechActive(`example:${record.id}:${index}`) }" :aria-label="isSpeechActive(`example:${record.id}:${index}`) ? '停止朗读例句' : `朗读例句 ${index + 1}`" @click="speakExample(example, `example:${record.id}:${index}`)"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="speaker-body" d="M4 10v4h4l5 4V6l-5 4H4Z" /><path class="speaker-wave" d="M16 9a5 5 0 0 1 0 6m2-9a9 9 0 0 1 0 12" /><rect class="speaker-stop" x="16" y="8" width="3" height="8" rx="1" /></svg></button>
                   </div>
                   <p v-if="example.zh && !meaningHidden" class="example-chinese">{{ example.zh }}</p>
                   <small v-if="example.tag">{{ example.tag }}</small>
@@ -1263,7 +1294,7 @@ function exportBackup() {
             <div class="detail-actions">
               <button class="self-test-toggle" @click="meaningHidden = !meaningHidden">{{ meaningHidden ? '显示释义' : '遮住释义自测' }}</button>
               <span class="speech-control">
-                <button class="speech-button" :class="{ active: isSpeechActive(`record:${selectedRecord.id}`) }" :aria-label="isSpeechActive(`record:${selectedRecord.id}`) ? '停止朗读' : `朗读 ${selectedRecord.term}`" @click="speakRecord(selectedRecord)"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="speaker-body" d="M4 10v4h4l5 4V6l-5 4H4Z" /><path class="speaker-wave" d="M16 9a5 5 0 0 1 0 6m2-9a9 9 0 0 1 0 12" /><rect class="speaker-stop" x="16" y="8" width="3" height="8" rx="1" /></svg></button>
+                <button v-if="japaneseVoices.length" class="speech-button" :class="{ active: isSpeechActive(`record:${selectedRecord.id}`) }" :aria-label="isSpeechActive(`record:${selectedRecord.id}`) ? '停止朗读' : `朗读 ${selectedRecord.term}`" @click="speakRecord(selectedRecord)"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="speaker-body" d="M4 10v4h4l5 4V6l-5 4H4Z" /><path class="speaker-wave" d="M16 9a5 5 0 0 1 0 6m2-9a9 9 0 0 1 0 12" /><rect class="speaker-stop" x="16" y="8" width="3" height="8" rx="1" /></svg></button>
                 <span v-if="isSpeechActive(`record:${selectedRecord.id}`)" class="speech-playing" role="status"><i></i>{{ speechStatus === 'starting' ? '正在启动' : '播放中' }}</span>
               </span>
               <button class="known-toggle detail-known" :class="{ known: knownIds.includes(selectedRecord.id) }" @click="toggleKnown(selectedRecord)">
@@ -1296,7 +1327,7 @@ function exportBackup() {
               <div v-if="example.ja || example.text" class="example-japanese-row">
                 <p class="example-japanese" lang="ja"><JapaneseRubyText :text="example.ja || example.text || ''" /></p>
                 <span class="speech-control">
-                  <button class="speech-button" :class="{ active: isSpeechActive(`example:${selectedRecord.id}:${index}`) }" :aria-label="isSpeechActive(`example:${selectedRecord.id}:${index}`) ? '停止朗读例句' : `朗读例句 ${index + 1}`" @click="speakExample(example, `example:${selectedRecord.id}:${index}`)"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="speaker-body" d="M4 10v4h4l5 4V6l-5 4H4Z" /><path class="speaker-wave" d="M16 9a5 5 0 0 1 0 6m2-9a9 9 0 0 1 0 12" /><rect class="speaker-stop" x="16" y="8" width="3" height="8" rx="1" /></svg></button>
+                  <button v-if="japaneseVoices.length" class="speech-button" :class="{ active: isSpeechActive(`example:${selectedRecord.id}:${index}`) }" :aria-label="isSpeechActive(`example:${selectedRecord.id}:${index}`) ? '停止朗读例句' : `朗读例句 ${index + 1}`" @click="speakExample(example, `example:${selectedRecord.id}:${index}`)"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="speaker-body" d="M4 10v4h4l5 4V6l-5 4H4Z" /><path class="speaker-wave" d="M16 9a5 5 0 0 1 0 6m2-9a9 9 0 0 1 0 12" /><rect class="speaker-stop" x="16" y="8" width="3" height="8" rx="1" /></svg></button>
                   <span v-if="isSpeechActive(`example:${selectedRecord.id}:${index}`)" class="speech-playing" role="status"><i></i>{{ speechStatus === 'starting' ? '正在启动' : '播放中' }}</span>
                 </span>
               </div>
@@ -1412,4 +1443,8 @@ function exportBackup() {
   .study-progress { width: 100%; }
   .study-progress-legend { justify-content: flex-start; }
 }
+.book-cover-placeholder{width:min(100%,126px);aspect-ratio:2/3;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:10px;padding:10px;border-radius:5px;color:#405861;background:var(--cover-color,#e7eee8);text-align:center;box-shadow:0 4px 10px #263b4720}.book-cover-placeholder b{font:700 20px 'Noto Serif SC',serif;writing-mode:vertical-rl;letter-spacing:.12em}.book-cover-placeholder small{font-size:8px}.selected-book-cover-placeholder{width:27px;height:38px;display:grid;place-items:center;overflow:hidden;border-radius:3px;color:#405861;background:var(--cover-color,#e7eee8);font:600 11px 'Noto Serif SC',serif;writing-mode:vertical-rl}
 </style>
+
+
+
