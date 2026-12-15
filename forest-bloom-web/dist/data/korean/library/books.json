@@ -1,0 +1,22 @@
+{
+  "version": 1,
+  "books": [
+    {
+      "id": "hangul",
+      "name": "韩文字母入门",
+      "subtitle": "基础辅音与元音",
+      "cover": null,
+      "coverTitle": "한글",
+      "coverSubtitle": "辅音 · 元音",
+      "coverColor": "#e4eee8",
+      "data": "books/hangul.json",
+      "levels": [
+        1
+      ],
+      "levelCaption": "学习范围",
+      "levelLabels": {
+        "1": "基础字母"
+      }
+    }
+  ]
+}

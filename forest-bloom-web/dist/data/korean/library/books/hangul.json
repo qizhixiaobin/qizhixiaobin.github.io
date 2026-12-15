@@ -1,0 +1,1240 @@
+{
+  "version": 1,
+  "id": "hangul",
+  "levels": {
+    "1": [
+      {
+        "id": "hangul-syllable-chart",
+        "sourceId": "",
+        "book": "hangul",
+        "level": "基础",
+        "kind": "vocabulary",
+        "term": "辅音 + 元音组合表",
+        "reading": "",
+        "writtenForms": [
+          "韩文音节表",
+          "辅音元音组合"
+        ],
+        "partOfSpeech": [
+          "汇总"
+        ],
+        "sourcePartOfSpeech": [],
+        "meaningZh": "韩文音节由初声（辅音）与中声（元音）组合成方块字；可在下方表格中按行列查找。",
+        "examples": [
+          {
+            "ja": "ㄱ + ㅏ = 가",
+            "zh": "辅音ㄱ与元音ㅏ组合成音节가。"
+          },
+          {
+            "ja": "ㄱ + ㅏ + ㅁ = 감",
+            "zh": "在元音后加入收尾辅音（받침）ㅁ，组成감。"
+          }
+        ],
+        "notes": [
+          "本表展示14个基础辅音与10个基础元音组成的140个基础音节，不含双辅音、复合元音和收尾辅音变化。韩语发音会受音节位置及连音、鼻音化等音变影响，罗马化仅作入门提示。"
+        ],
+        "tables": [
+          {
+            "title": "基础音节组合",
+            "headers": [
+              "辅音\\元音",
+              "ㅏ",
+              "ㅑ",
+              "ㅓ",
+              "ㅕ",
+              "ㅗ",
+              "ㅛ",
+              "ㅜ",
+              "ㅠ",
+              "ㅡ",
+              "ㅣ"
+            ],
+            "rows": [
+              [
+                "ㄱ",
+                "가\nga",
+                "갸\ngya",
+                "거\ngeo",
+                "겨\ngyeo",
+                "고\ngo",
+                "교\ngyo",
+                "구\ngu",
+                "규\ngyu",
+                "그\ngeu",
+                "기\ngi"
+              ],
+              [
+                "ㄴ",
+                "나\nna",
+                "냐\nnya",
+                "너\nneo",
+                "녀\nnyeo",
+                "노\nno",
+                "뇨\nnyo",
+                "누\nnu",
+                "뉴\nnyu",
+                "느\nneu",
+                "니\nni"
+              ],
+              [
+                "ㄷ",
+                "다\nda",
+                "댜\ndya",
+                "더\ndeo",
+                "뎌\ndyeo",
+                "도\ndo",
+                "됴\ndyo",
+                "두\ndu",
+                "듀\ndyu",
+                "드\ndeu",
+                "디\ndi"
+              ],
+              [
+                "ㄹ",
+                "라\nra",
+                "랴\nrya",
+                "러\nreo",
+                "려\nryeo",
+                "로\nro",
+                "료\nryo",
+                "루\nru",
+                "류\nryu",
+                "르\nreu",
+                "리\nri"
+              ],
+              [
+                "ㅁ",
+                "마\nma",
+                "먀\nmya",
+                "머\nmeo",
+                "며\nmyeo",
+                "모\nmo",
+                "묘\nmyo",
+                "무\nmu",
+                "뮤\nmyu",
+                "므\nmeu",
+                "미\nmi"
+              ],
+              [
+                "ㅂ",
+                "바\nba",
+                "뱌\nbya",
+                "버\nbeo",
+                "벼\nbyeo",
+                "보\nbo",
+                "뵤\nbyo",
+                "부\nbu",
+                "뷰\nbyu",
+                "브\nbeu",
+                "비\nbi"
+              ],
+              [
+                "ㅅ",
+                "사\nsa",
+                "샤\nsya",
+                "서\nseo",
+                "셔\nsyeo",
+                "소\nso",
+                "쇼\nsyo",
+                "수\nsu",
+                "슈\nsyu",
+                "스\nseu",
+                "시\nsi"
+              ],
+              [
+                "ㅇ",
+                "아\na",
+                "야\nya",
+                "어\neo",
+                "여\nyeo",
+                "오\no",
+                "요\nyo",
+                "우\nu",
+                "유\nyu",
+                "으\neu",
+                "이\ni"
+              ],
+              [
+                "ㅈ",
+                "자\nja",
+                "쟈\njya",
+                "저\njeo",
+                "져\njyeo",
+                "조\njo",
+                "죠\njyo",
+                "주\nju",
+                "쥬\njyu",
+                "즈\njeu",
+                "지\nji"
+              ],
+              [
+                "ㅊ",
+                "차\ncha",
+                "챠\nchya",
+                "처\ncheo",
+                "쳐\nchyeo",
+                "초\ncho",
+                "쵸\nchyo",
+                "추\nchu",
+                "츄\nchyu",
+                "츠\ncheu",
+                "치\nchi"
+              ],
+              [
+                "ㅋ",
+                "카\nka",
+                "캬\nkya",
+                "커\nkeo",
+                "켜\nkyeo",
+                "코\nko",
+                "쿄\nkyo",
+                "쿠\nku",
+                "큐\nkyu",
+                "크\nkeu",
+                "키\nki"
+              ],
+              [
+                "ㅌ",
+                "타\nta",
+                "탸\ntya",
+                "터\nteo",
+                "텨\ntyeo",
+                "토\nto",
+                "툐\ntyo",
+                "투\ntu",
+                "튜\ntyu",
+                "트\nteu",
+                "티\nti"
+              ],
+              [
+                "ㅍ",
+                "파\npa",
+                "퍄\npya",
+                "퍼\npeo",
+                "펴\npyeo",
+                "포\npo",
+                "표\npyo",
+                "푸\npu",
+                "퓨\npyu",
+                "프\npeu",
+                "피\npi"
+              ],
+              [
+                "ㅎ",
+                "하\nha",
+                "햐\nhya",
+                "허\nheo",
+                "혀\nhyeo",
+                "호\nho",
+                "효\nhyo",
+                "후\nhu",
+                "휴\nhyu",
+                "흐\nheu",
+                "히\nhi"
+              ]
+            ]
+          }
+        ],
+        "studyEligible": false,
+        "search": {
+          "meaningZh": [
+            "韩文音节表",
+            "组合",
+            "初声",
+            "中声",
+            "받침"
+          ],
+          "kana": [],
+          "written": [
+            "辅音元音组合表",
+            "韩文音节表"
+          ]
+        }
+      },
+      {
+        "id": "hangul-basic-01",
+        "sourceId": "",
+        "book": "hangul",
+        "level": "基础",
+        "kind": "vocabulary",
+        "term": "ㄱ",
+        "reading": "g/k",
+        "writtenForms": [
+          "ㄱ",
+          "g/k"
+        ],
+        "partOfSpeech": [
+          "辅音"
+        ],
+        "sourcePartOfSpeech": [],
+        "meaningZh": "辅音 · g/k\n介于 g 与 k 之间",
+        "examples": [
+          {
+            "ja": "ㄱ",
+            "zh": "辅音字母，常用罗马化：g/k。介于 g 与 k 之间。"
+          }
+        ],
+        "notes": [
+          "介于 g 与 k 之间"
+        ],
+        "search": {
+          "meaningZh": [
+            "辅音",
+            "g/k",
+            "介于 g 与 k 之间"
+          ],
+          "kana": [
+            "g/k"
+          ],
+          "written": [
+            "ㄱ",
+            "g/k"
+          ]
+        }
+      },
+      {
+        "id": "hangul-basic-02",
+        "sourceId": "",
+        "book": "hangul",
+        "level": "基础",
+        "kind": "vocabulary",
+        "term": "ㄴ",
+        "reading": "n",
+        "writtenForms": [
+          "ㄴ",
+          "n"
+        ],
+        "partOfSpeech": [
+          "辅音"
+        ],
+        "sourcePartOfSpeech": [],
+        "meaningZh": "辅音 · n\nn 音",
+        "examples": [
+          {
+            "ja": "ㄴ",
+            "zh": "辅音字母，常用罗马化：n。n 音。"
+          }
+        ],
+        "notes": [
+          "n 音"
+        ],
+        "search": {
+          "meaningZh": [
+            "辅音",
+            "n",
+            "n 音"
+          ],
+          "kana": [
+            "n"
+          ],
+          "written": [
+            "ㄴ",
+            "n"
+          ]
+        }
+      },
+      {
+        "id": "hangul-basic-03",
+        "sourceId": "",
+        "book": "hangul",
+        "level": "基础",
+        "kind": "vocabulary",
+        "term": "ㄷ",
+        "reading": "d/t",
+        "writtenForms": [
+          "ㄷ",
+          "d/t"
+        ],
+        "partOfSpeech": [
+          "辅音"
+        ],
+        "sourcePartOfSpeech": [],
+        "meaningZh": "辅音 · d/t\n介于 d 与 t 之间",
+        "examples": [
+          {
+            "ja": "ㄷ",
+            "zh": "辅音字母，常用罗马化：d/t。介于 d 与 t 之间。"
+          }
+        ],
+        "notes": [
+          "介于 d 与 t 之间"
+        ],
+        "search": {
+          "meaningZh": [
+            "辅音",
+            "d/t",
+            "介于 d 与 t 之间"
+          ],
+          "kana": [
+            "d/t"
+          ],
+          "written": [
+            "ㄷ",
+            "d/t"
+          ]
+        }
+      },
+      {
+        "id": "hangul-basic-04",
+        "sourceId": "",
+        "book": "hangul",
+        "level": "基础",
+        "kind": "vocabulary",
+        "term": "ㄹ",
+        "reading": "r/l",
+        "writtenForms": [
+          "ㄹ",
+          "r/l"
+        ],
+        "partOfSpeech": [
+          "辅音"
+        ],
+        "sourcePartOfSpeech": [],
+        "meaningZh": "辅音 · r/l\n音节首近似 r，音节末近似 l",
+        "examples": [
+          {
+            "ja": "ㄹ",
+            "zh": "辅音字母，常用罗马化：r/l。音节首近似 r，音节末近似 l。"
+          }
+        ],
+        "notes": [
+          "音节首近似 r，音节末近似 l"
+        ],
+        "search": {
+          "meaningZh": [
+            "辅音",
+            "r/l",
+            "音节首近似 r，音节末近似 l"
+          ],
+          "kana": [
+            "r/l"
+          ],
+          "written": [
+            "ㄹ",
+            "r/l"
+          ]
+        }
+      },
+      {
+        "id": "hangul-basic-05",
+        "sourceId": "",
+        "book": "hangul",
+        "level": "基础",
+        "kind": "vocabulary",
+        "term": "ㅁ",
+        "reading": "m",
+        "writtenForms": [
+          "ㅁ",
+          "m"
+        ],
+        "partOfSpeech": [
+          "辅音"
+        ],
+        "sourcePartOfSpeech": [],
+        "meaningZh": "辅音 · m\nm 音",
+        "examples": [
+          {
+            "ja": "ㅁ",
+            "zh": "辅音字母，常用罗马化：m。m 音。"
+          }
+        ],
+        "notes": [
+          "m 音"
+        ],
+        "search": {
+          "meaningZh": [
+            "辅音",
+            "m",
+            "m 音"
+          ],
+          "kana": [
+            "m"
+          ],
+          "written": [
+            "ㅁ",
+            "m"
+          ]
+        }
+      },
+      {
+        "id": "hangul-basic-06",
+        "sourceId": "",
+        "book": "hangul",
+        "level": "基础",
+        "kind": "vocabulary",
+        "term": "ㅂ",
+        "reading": "b/p",
+        "writtenForms": [
+          "ㅂ",
+          "b/p"
+        ],
+        "partOfSpeech": [
+          "辅音"
+        ],
+        "sourcePartOfSpeech": [],
+        "meaningZh": "辅音 · b/p\n介于 b 与 p 之间",
+        "examples": [
+          {
+            "ja": "ㅂ",
+            "zh": "辅音字母，常用罗马化：b/p。介于 b 与 p 之间。"
+          }
+        ],
+        "notes": [
+          "介于 b 与 p 之间"
+        ],
+        "search": {
+          "meaningZh": [
+            "辅音",
+            "b/p",
+            "介于 b 与 p 之间"
+          ],
+          "kana": [
+            "b/p"
+          ],
+          "written": [
+            "ㅂ",
+            "b/p"
+          ]
+        }
+      },
+      {
+        "id": "hangul-basic-07",
+        "sourceId": "",
+        "book": "hangul",
+        "level": "基础",
+        "kind": "vocabulary",
+        "term": "ㅅ",
+        "reading": "s",
+        "writtenForms": [
+          "ㅅ",
+          "s"
+        ],
+        "partOfSpeech": [
+          "辅音"
+        ],
+        "sourcePartOfSpeech": [],
+        "meaningZh": "辅音 · s\ns 音；遇 ㅣ 等元音常接近 sh",
+        "examples": [
+          {
+            "ja": "ㅅ",
+            "zh": "辅音字母，常用罗马化：s。s 音；遇 ㅣ 等元音常接近 sh。"
+          }
+        ],
+        "notes": [
+          "s 音；遇 ㅣ 等元音常接近 sh"
+        ],
+        "search": {
+          "meaningZh": [
+            "辅音",
+            "s",
+            "s 音；遇 ㅣ 等元音常接近 sh"
+          ],
+          "kana": [
+            "s"
+          ],
+          "written": [
+            "ㅅ",
+            "s"
+          ]
+        }
+      },
+      {
+        "id": "hangul-basic-08",
+        "sourceId": "",
+        "book": "hangul",
+        "level": "基础",
+        "kind": "vocabulary",
+        "term": "ㅇ",
+        "reading": "ng / 不发音",
+        "writtenForms": [
+          "ㅇ",
+          "ng / 不发音"
+        ],
+        "partOfSpeech": [
+          "辅音"
+        ],
+        "sourcePartOfSpeech": [],
+        "meaningZh": "辅音 · ng / 不发音\n音节首不发音，音节末读 ng",
+        "examples": [
+          {
+            "ja": "ㅇ",
+            "zh": "辅音字母，常用罗马化：ng / 不发音。音节首不发音，音节末读 ng。"
+          }
+        ],
+        "notes": [
+          "音节首不发音，音节末读 ng"
+        ],
+        "search": {
+          "meaningZh": [
+            "辅音",
+            "ng / 不发音",
+            "音节首不发音，音节末读 ng"
+          ],
+          "kana": [
+            "ng / 不发音"
+          ],
+          "written": [
+            "ㅇ",
+            "ng / 不发音"
+          ]
+        }
+      },
+      {
+        "id": "hangul-basic-09",
+        "sourceId": "",
+        "book": "hangul",
+        "level": "基础",
+        "kind": "vocabulary",
+        "term": "ㅈ",
+        "reading": "j",
+        "writtenForms": [
+          "ㅈ",
+          "j"
+        ],
+        "partOfSpeech": [
+          "辅音"
+        ],
+        "sourcePartOfSpeech": [],
+        "meaningZh": "辅音 · j\n近似 j",
+        "examples": [
+          {
+            "ja": "ㅈ",
+            "zh": "辅音字母，常用罗马化：j。近似 j。"
+          }
+        ],
+        "notes": [
+          "近似 j"
+        ],
+        "search": {
+          "meaningZh": [
+            "辅音",
+            "j",
+            "近似 j"
+          ],
+          "kana": [
+            "j"
+          ],
+          "written": [
+            "ㅈ",
+            "j"
+          ]
+        }
+      },
+      {
+        "id": "hangul-basic-10",
+        "sourceId": "",
+        "book": "hangul",
+        "level": "基础",
+        "kind": "vocabulary",
+        "term": "ㅊ",
+        "reading": "ch",
+        "writtenForms": [
+          "ㅊ",
+          "ch"
+        ],
+        "partOfSpeech": [
+          "辅音"
+        ],
+        "sourcePartOfSpeech": [],
+        "meaningZh": "辅音 · ch\n送气 ch",
+        "examples": [
+          {
+            "ja": "ㅊ",
+            "zh": "辅音字母，常用罗马化：ch。送气 ch。"
+          }
+        ],
+        "notes": [
+          "送气 ch"
+        ],
+        "search": {
+          "meaningZh": [
+            "辅音",
+            "ch",
+            "送气 ch"
+          ],
+          "kana": [
+            "ch"
+          ],
+          "written": [
+            "ㅊ",
+            "ch"
+          ]
+        }
+      },
+      {
+        "id": "hangul-basic-11",
+        "sourceId": "",
+        "book": "hangul",
+        "level": "基础",
+        "kind": "vocabulary",
+        "term": "ㅋ",
+        "reading": "k",
+        "writtenForms": [
+          "ㅋ",
+          "k"
+        ],
+        "partOfSpeech": [
+          "辅音"
+        ],
+        "sourcePartOfSpeech": [],
+        "meaningZh": "辅音 · k\n送气 k",
+        "examples": [
+          {
+            "ja": "ㅋ",
+            "zh": "辅音字母，常用罗马化：k。送气 k。"
+          }
+        ],
+        "notes": [
+          "送气 k"
+        ],
+        "search": {
+          "meaningZh": [
+            "辅音",
+            "k",
+            "送气 k"
+          ],
+          "kana": [
+            "k"
+          ],
+          "written": [
+            "ㅋ",
+            "k"
+          ]
+        }
+      },
+      {
+        "id": "hangul-basic-12",
+        "sourceId": "",
+        "book": "hangul",
+        "level": "基础",
+        "kind": "vocabulary",
+        "term": "ㅌ",
+        "reading": "t",
+        "writtenForms": [
+          "ㅌ",
+          "t"
+        ],
+        "partOfSpeech": [
+          "辅音"
+        ],
+        "sourcePartOfSpeech": [],
+        "meaningZh": "辅音 · t\n送气 t",
+        "examples": [
+          {
+            "ja": "ㅌ",
+            "zh": "辅音字母，常用罗马化：t。送气 t。"
+          }
+        ],
+        "notes": [
+          "送气 t"
+        ],
+        "search": {
+          "meaningZh": [
+            "辅音",
+            "t",
+            "送气 t"
+          ],
+          "kana": [
+            "t"
+          ],
+          "written": [
+            "ㅌ",
+            "t"
+          ]
+        }
+      },
+      {
+        "id": "hangul-basic-13",
+        "sourceId": "",
+        "book": "hangul",
+        "level": "基础",
+        "kind": "vocabulary",
+        "term": "ㅍ",
+        "reading": "p",
+        "writtenForms": [
+          "ㅍ",
+          "p"
+        ],
+        "partOfSpeech": [
+          "辅音"
+        ],
+        "sourcePartOfSpeech": [],
+        "meaningZh": "辅音 · p\n送气 p",
+        "examples": [
+          {
+            "ja": "ㅍ",
+            "zh": "辅音字母，常用罗马化：p。送气 p。"
+          }
+        ],
+        "notes": [
+          "送气 p"
+        ],
+        "search": {
+          "meaningZh": [
+            "辅音",
+            "p",
+            "送气 p"
+          ],
+          "kana": [
+            "p"
+          ],
+          "written": [
+            "ㅍ",
+            "p"
+          ]
+        }
+      },
+      {
+        "id": "hangul-basic-14",
+        "sourceId": "",
+        "book": "hangul",
+        "level": "基础",
+        "kind": "vocabulary",
+        "term": "ㅎ",
+        "reading": "h",
+        "writtenForms": [
+          "ㅎ",
+          "h"
+        ],
+        "partOfSpeech": [
+          "辅音"
+        ],
+        "sourcePartOfSpeech": [],
+        "meaningZh": "辅音 · h\nh 音",
+        "examples": [
+          {
+            "ja": "ㅎ",
+            "zh": "辅音字母，常用罗马化：h。h 音。"
+          }
+        ],
+        "notes": [
+          "h 音"
+        ],
+        "search": {
+          "meaningZh": [
+            "辅音",
+            "h",
+            "h 音"
+          ],
+          "kana": [
+            "h"
+          ],
+          "written": [
+            "ㅎ",
+            "h"
+          ]
+        }
+      },
+      {
+        "id": "hangul-basic-15",
+        "sourceId": "",
+        "book": "hangul",
+        "level": "基础",
+        "kind": "vocabulary",
+        "term": "ㅏ",
+        "reading": "a",
+        "writtenForms": [
+          "ㅏ",
+          "a"
+        ],
+        "partOfSpeech": [
+          "元音"
+        ],
+        "sourcePartOfSpeech": [],
+        "meaningZh": "元音 · a\n类似 a",
+        "examples": [
+          {
+            "ja": "ㅏ",
+            "zh": "元音字母，常用罗马化：a。类似 a。"
+          }
+        ],
+        "notes": [
+          "类似 a"
+        ],
+        "search": {
+          "meaningZh": [
+            "元音",
+            "a",
+            "类似 a"
+          ],
+          "kana": [
+            "a"
+          ],
+          "written": [
+            "ㅏ",
+            "a"
+          ]
+        }
+      },
+      {
+        "id": "hangul-basic-16",
+        "sourceId": "",
+        "book": "hangul",
+        "level": "基础",
+        "kind": "vocabulary",
+        "term": "ㅑ",
+        "reading": "ya",
+        "writtenForms": [
+          "ㅑ",
+          "ya"
+        ],
+        "partOfSpeech": [
+          "元音"
+        ],
+        "sourcePartOfSpeech": [],
+        "meaningZh": "元音 · ya\nya",
+        "examples": [
+          {
+            "ja": "ㅑ",
+            "zh": "元音字母，常用罗马化：ya。ya。"
+          }
+        ],
+        "notes": [
+          "ya"
+        ],
+        "search": {
+          "meaningZh": [
+            "元音",
+            "ya",
+            "ya"
+          ],
+          "kana": [
+            "ya"
+          ],
+          "written": [
+            "ㅑ",
+            "ya"
+          ]
+        }
+      },
+      {
+        "id": "hangul-basic-17",
+        "sourceId": "",
+        "book": "hangul",
+        "level": "基础",
+        "kind": "vocabulary",
+        "term": "ㅓ",
+        "reading": "eo",
+        "writtenForms": [
+          "ㅓ",
+          "eo"
+        ],
+        "partOfSpeech": [
+          "元音"
+        ],
+        "sourcePartOfSpeech": [],
+        "meaningZh": "元音 · eo\n介于 o 与 aw 之间，不等同英语长 o",
+        "examples": [
+          {
+            "ja": "ㅓ",
+            "zh": "元音字母，常用罗马化：eo。介于 o 与 aw 之间，不等同英语长 o。"
+          }
+        ],
+        "notes": [
+          "介于 o 与 aw 之间，不等同英语长 o"
+        ],
+        "search": {
+          "meaningZh": [
+            "元音",
+            "eo",
+            "介于 o 与 aw 之间，不等同英语长 o"
+          ],
+          "kana": [
+            "eo"
+          ],
+          "written": [
+            "ㅓ",
+            "eo"
+          ]
+        }
+      },
+      {
+        "id": "hangul-basic-18",
+        "sourceId": "",
+        "book": "hangul",
+        "level": "基础",
+        "kind": "vocabulary",
+        "term": "ㅕ",
+        "reading": "yeo",
+        "writtenForms": [
+          "ㅕ",
+          "yeo"
+        ],
+        "partOfSpeech": [
+          "元音"
+        ],
+        "sourcePartOfSpeech": [],
+        "meaningZh": "元音 · yeo\nyeo",
+        "examples": [
+          {
+            "ja": "ㅕ",
+            "zh": "元音字母，常用罗马化：yeo。yeo。"
+          }
+        ],
+        "notes": [
+          "yeo"
+        ],
+        "search": {
+          "meaningZh": [
+            "元音",
+            "yeo",
+            "yeo"
+          ],
+          "kana": [
+            "yeo"
+          ],
+          "written": [
+            "ㅕ",
+            "yeo"
+          ]
+        }
+      },
+      {
+        "id": "hangul-basic-19",
+        "sourceId": "",
+        "book": "hangul",
+        "level": "基础",
+        "kind": "vocabulary",
+        "term": "ㅗ",
+        "reading": "o",
+        "writtenForms": [
+          "ㅗ",
+          "o"
+        ],
+        "partOfSpeech": [
+          "元音"
+        ],
+        "sourcePartOfSpeech": [],
+        "meaningZh": "元音 · o\n较圆的 o",
+        "examples": [
+          {
+            "ja": "ㅗ",
+            "zh": "元音字母，常用罗马化：o。较圆的 o。"
+          }
+        ],
+        "notes": [
+          "较圆的 o"
+        ],
+        "search": {
+          "meaningZh": [
+            "元音",
+            "o",
+            "较圆的 o"
+          ],
+          "kana": [
+            "o"
+          ],
+          "written": [
+            "ㅗ",
+            "o"
+          ]
+        }
+      },
+      {
+        "id": "hangul-basic-20",
+        "sourceId": "",
+        "book": "hangul",
+        "level": "基础",
+        "kind": "vocabulary",
+        "term": "ㅛ",
+        "reading": "yo",
+        "writtenForms": [
+          "ㅛ",
+          "yo"
+        ],
+        "partOfSpeech": [
+          "元音"
+        ],
+        "sourcePartOfSpeech": [],
+        "meaningZh": "元音 · yo\nyo",
+        "examples": [
+          {
+            "ja": "ㅛ",
+            "zh": "元音字母，常用罗马化：yo。yo。"
+          }
+        ],
+        "notes": [
+          "yo"
+        ],
+        "search": {
+          "meaningZh": [
+            "元音",
+            "yo",
+            "yo"
+          ],
+          "kana": [
+            "yo"
+          ],
+          "written": [
+            "ㅛ",
+            "yo"
+          ]
+        }
+      },
+      {
+        "id": "hangul-basic-21",
+        "sourceId": "",
+        "book": "hangul",
+        "level": "基础",
+        "kind": "vocabulary",
+        "term": "ㅜ",
+        "reading": "u",
+        "writtenForms": [
+          "ㅜ",
+          "u"
+        ],
+        "partOfSpeech": [
+          "元音"
+        ],
+        "sourcePartOfSpeech": [],
+        "meaningZh": "元音 · u\n类似 u",
+        "examples": [
+          {
+            "ja": "ㅜ",
+            "zh": "元音字母，常用罗马化：u。类似 u。"
+          }
+        ],
+        "notes": [
+          "类似 u"
+        ],
+        "search": {
+          "meaningZh": [
+            "元音",
+            "u",
+            "类似 u"
+          ],
+          "kana": [
+            "u"
+          ],
+          "written": [
+            "ㅜ",
+            "u"
+          ]
+        }
+      },
+      {
+        "id": "hangul-basic-22",
+        "sourceId": "",
+        "book": "hangul",
+        "level": "基础",
+        "kind": "vocabulary",
+        "term": "ㅠ",
+        "reading": "yu",
+        "writtenForms": [
+          "ㅠ",
+          "yu"
+        ],
+        "partOfSpeech": [
+          "元音"
+        ],
+        "sourcePartOfSpeech": [],
+        "meaningZh": "元音 · yu\nyu",
+        "examples": [
+          {
+            "ja": "ㅠ",
+            "zh": "元音字母，常用罗马化：yu。yu。"
+          }
+        ],
+        "notes": [
+          "yu"
+        ],
+        "search": {
+          "meaningZh": [
+            "元音",
+            "yu",
+            "yu"
+          ],
+          "kana": [
+            "yu"
+          ],
+          "written": [
+            "ㅠ",
+            "yu"
+          ]
+        }
+      },
+      {
+        "id": "hangul-basic-23",
+        "sourceId": "",
+        "book": "hangul",
+        "level": "基础",
+        "kind": "vocabulary",
+        "term": "ㅡ",
+        "reading": "eu",
+        "writtenForms": [
+          "ㅡ",
+          "eu"
+        ],
+        "partOfSpeech": [
+          "元音"
+        ],
+        "sourcePartOfSpeech": [],
+        "meaningZh": "元音 · eu\n不圆唇的 eu",
+        "examples": [
+          {
+            "ja": "ㅡ",
+            "zh": "元音字母，常用罗马化：eu。不圆唇的 eu。"
+          }
+        ],
+        "notes": [
+          "不圆唇的 eu"
+        ],
+        "search": {
+          "meaningZh": [
+            "元音",
+            "eu",
+            "不圆唇的 eu"
+          ],
+          "kana": [
+            "eu"
+          ],
+          "written": [
+            "ㅡ",
+            "eu"
+          ]
+        }
+      },
+      {
+        "id": "hangul-basic-24",
+        "sourceId": "",
+        "book": "hangul",
+        "level": "基础",
+        "kind": "vocabulary",
+        "term": "ㅣ",
+        "reading": "i",
+        "writtenForms": [
+          "ㅣ",
+          "i"
+        ],
+        "partOfSpeech": [
+          "元音"
+        ],
+        "sourcePartOfSpeech": [],
+        "meaningZh": "元音 · i\n类似 i",
+        "examples": [
+          {
+            "ja": "ㅣ",
+            "zh": "元音字母，常用罗马化：i。类似 i。"
+          }
+        ],
+        "notes": [
+          "类似 i"
+        ],
+        "search": {
+          "meaningZh": [
+            "元音",
+            "i",
+            "类似 i"
+          ],
+          "kana": [
+            "i"
+          ],
+          "written": [
+            "ㅣ",
+            "i"
+          ]
+        }
+      }
+    ]
+  }
+}
