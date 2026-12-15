@@ -2,6 +2,7 @@ import { createRouter, createWebHashHistory } from 'vue-router'
 import ChristmasTreePage from '../views/ChristmasTreePage.vue'
 import ChristmasTreeMakerPage from '../views/ChristmasTreeMakerPage.vue'
 import JapaneseStudyPage from '../views/JapaneseStudyPage.vue'
+import KoreanStudyPage from '../views/KoreanStudyPage.vue'
 import ToolFeaturePage from '../views/ToolFeaturePage.vue'
 
 const router = createRouter({
@@ -13,6 +14,7 @@ const router = createRouter({
     { path: '/diy/christmas-tree', name: 'christmas-tree', component: ChristmasTreePage },
     { path: '/diy/christmas-tree-maker', name: 'christmas-tree-maker', component: ChristmasTreeMakerPage },
     { path: '/diy/japanese-study', name: 'japanese-study', component: JapaneseStudyPage },
+    { path: '/diy/korean-study', name: 'korean-study', component: KoreanStudyPage },
   ],
   scrollBehavior(_to, _from, savedPosition) {
     return savedPosition ?? { top: 0 }

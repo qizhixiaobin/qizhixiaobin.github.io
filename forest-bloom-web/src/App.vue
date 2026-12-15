@@ -4,6 +4,7 @@ import { RouterLink, useRoute } from 'vue-router'
 import ChristmasTreePage from './views/ChristmasTreePage.vue'
 import ChristmasTreeMakerPage from './views/ChristmasTreeMakerPage.vue'
 import JapaneseStudyPage from './views/JapaneseStudyPage.vue'
+import KoreanStudyPage from './views/KoreanStudyPage.vue'
 import ToolFeaturePage from './views/ToolFeaturePage.vue'
 import { profile } from './data/profile'
 import QRCode from 'qrcode'
@@ -92,6 +93,7 @@ async function copyQrValue() {
   <ChristmasTreePage v-else-if="route.name === 'christmas-tree'" />
   <ChristmasTreeMakerPage v-else-if="route.name === 'christmas-tree-maker'" />
   <JapaneseStudyPage v-else-if="route.name === 'japanese-study'" />
+  <KoreanStudyPage v-else-if="route.name === 'korean-study'" />
   <div v-else class="app-shell">
     <header class="site-header">
       <div class="profile-hero" :style="profile.coverImage ? { backgroundImage: `url(${profile.coverImage})` } : undefined">
@@ -201,8 +203,15 @@ async function copyQrValue() {
                 <p>按汉字、假名或中文意思查词，浏览词汇与语法并记录学习状态。</p>
                 <span class="diy-card-link">开始学习 <b>↗</b></span>
               </RouterLink>
+              <RouterLink class="diy-card" to="/diy/korean-study">
+                <span class="diy-card-index">03 / LANGUAGE</span>
+                <span class="diy-card-icon" aria-hidden="true">한</span>
+                <h2>韩语入门</h2>
+                <p>从韩文字母、发音到基础词汇，浏览学习并记录掌握进度。</p>
+                <span class="diy-card-link">开始学习 <b>↗</b></span>
+              </RouterLink>
               <RouterLink class="diy-card" to="/diy/christmas-tree-maker">
-                <span class="diy-card-index">03 / SEASONAL</span>
+                <span class="diy-card-index">04 / SEASONAL</span>
                 <span class="diy-card-icon" aria-hidden="true">🎄</span>
                 <h2>圣诞树制作器</h2>
                 <p>挂上照片、调整装饰，并制作一份可以分享的圣诞祝福。</p>
